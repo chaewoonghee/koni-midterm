@@ -1,0 +1,5 @@
+Logo source: user-provided codex-clipboard-c7e3e443-38d7-4a77-92a6-17f0495f6ac5.png, 2026-10-16.
+Mode: built-in OpenAI ImageGen edit; referenced user image; transparent_background=true.
+Original preserved in assets/brand-logo-original.png. Final header asset: assets/brand-logo.png.
+Prompt:
+Edit this exact supplied app logo asset for production use. Remove ONLY the fake gray/white checkerboard background outside the logo and make that area genuinely transparent (alpha=0). Preserve the exact existing blue Korean signboard, its white interior with blue ㄱ mark, the blue location pin with its white circular center, all blue accent strokes, proportions, geometry, colors and soft dimensional shading. Keep the white interior of the signboard and pin hole opaque white as part of the design; do not make these interior white shapes transparent. No redesign, no added text, no extra elements, no mockup, no new border, no recoloring. Trim excessive empty outer margins while keeping every logo stroke intact and small consistent transparent padding. Output one clean transparent PNG of the same logo, centered, suitable for displaying at 40px in a mobile app header.

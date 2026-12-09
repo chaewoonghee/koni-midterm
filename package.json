@@ -1,0 +1,18 @@
+{
+  "name": "side-street-prototype",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "test:community": "node --test tests/community.test.mjs",
+    "test": "node --test tests/model.test.cjs tests/locales.test.cjs tests/i18n-runtime.test.cjs tests/translation.test.cjs tests/daily-sign.test.cjs tests/korean-inference.test.cjs tests/sign-expansion.test.cjs",
+    "audio:voices": "node scripts/typecast-audio.mjs --voices",
+    "audio:generate": "node scripts/typecast-audio.mjs",
+    "test:i18n:browser": "node tests/i18n-browser.cjs && node tests/i18n-services.cjs && node tests/i18n-auxiliary.cjs",
+    "test:signs:100": "node --test tests/sign-expansion.test.cjs && node tests/sign-expansion-browser.cjs"
+  },
+  "devDependencies": {
+    "@neosapience/typecast-js": "0.4.15"
+  }
+}

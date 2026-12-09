@@ -1,0 +1,4 @@
+android/gradlew text eol=lf
+android/adapters/src/main/assets/koni/catalog.json text eol=lf
+android/adapters/bundle-files.tsv text eol=lf
+android/core/src/test/resources/*.tsv text eol=lf

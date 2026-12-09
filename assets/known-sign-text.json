@@ -1,0 +1,26 @@
+[
+  {
+    "asset": "metroexit",
+    "ko": "성신여대입구",
+    "en": "Sungshin Women’s University station",
+    "region": [
+      0.466,
+      0.268,
+      0.062,
+      0.267
+    ],
+    "note": "사진의 왼쪽 세로 열을 위에서 아래로 읽어요. 역 이름이에요."
+  },
+  {
+    "asset": "metroexit",
+    "ko": "돈암",
+    "en": "Donam · an alternate station name",
+    "region": [
+      0.527,
+      0.268,
+      0.044,
+      0.091
+    ],
+    "note": "역 이름 오른쪽 괄호 안의 이름이에요."
+  }
+]

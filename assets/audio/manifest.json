@@ -1,0 +1,631 @@
+{
+  "provider": "Typecast",
+  "source": "api-page",
+  "generated_by": "codex",
+  "voice_id": "tc_691d49ccc47926d741f15913",
+  "voice_name": {
+    "eng": "Hyoeun",
+    "kor": "효은"
+  },
+  "model": "ssfm-v30",
+  "language": "kor",
+  "output": {
+    "audio_format": "mp3",
+    "audio_tempo": 0.9,
+    "target_lufs": -18
+  },
+  "clips": {
+    "pharmacy-word": {
+      "text": "약국",
+      "file": "pharmacy-word.wav",
+      "format": "wav",
+      "bytes": 38704,
+      "sha256": "a10c2afbd542a91b400f62cfee2861ce164a73387bf07eb815a42eb832c18c6d",
+      "fingerprint": "a528dd402adb10a9396c275fe0351b5738e28e0faea9ec881864fdfe45172aba",
+      "generated_at": "2026-10-20T13:25:02.414Z"
+    },
+    "exchange-word": {
+      "text": "환전",
+      "file": "exchange-word.wav",
+      "format": "wav",
+      "bytes": 49153,
+      "sha256": "08578de7868c2883fc2ebd0ba2ae4e7c0650014c0edc342e6b12c4c53bdd86ac",
+      "fingerprint": "be5963f115f17f0b4aec31b8a132a6311dfa5c007979f2fb6033e5288802adcd",
+      "generated_at": "2026-10-20T13:25:02.771Z"
+    },
+    "entrance-word": {
+      "text": "출입구",
+      "file": "entrance-word.wav",
+      "format": "wav",
+      "bytes": 56467,
+      "sha256": "b355fa6a6dbe33b46f6cb65d3472d6eed0014a985409048a74d3db3e14e2b5c6",
+      "fingerprint": "967b9464519a01c8abf6fe641d1bdb1bfd72d196ba9b65ebc839563daa47b929",
+      "generated_at": "2026-10-20T13:25:03.158Z"
+    },
+    "no-smoking": {
+      "text": "금연구역",
+      "file": "no-smoking.wav",
+      "format": "wav",
+      "bytes": 60647,
+      "sha256": "b06ccf026a20f3e81d40aa7f345409b843af6675f914ff5b1f36cef73704691a",
+      "fingerprint": "85579dd253650b4a5702a6b7ec438cd00f05387ef87598fee790551b06ce38e5",
+      "generated_at": "2026-10-20T13:25:03.533Z"
+    },
+    "pull-door": {
+      "text": "당기세요",
+      "file": "pull-door.wav",
+      "format": "wav",
+      "bytes": 60647,
+      "sha256": "f6b589176bc7cf5aab982a343a48f7203a15d35f470be7276291cfdd30eba19f",
+      "fingerprint": "7cf7123f5effd5576398805dea742a958c7f5e768357ee036cd8dabb7091fed9",
+      "generated_at": "2026-10-20T13:25:03.922Z"
+    },
+    "sold-out": {
+      "text": "품절",
+      "file": "sold-out.wav",
+      "format": "wav",
+      "bytes": 60647,
+      "sha256": "544e5f4726277dd24ae49e95a2b70a41031a5f43cd7893cff14cdb0bde608764",
+      "fingerprint": "4237e1d7d9344977a2c8d3a6f5b62f915fc21fa3b5eb2c9d62e796f09ebd42f0",
+      "generated_at": "2026-10-20T13:25:04.324Z"
+    },
+    "smoking-area": {
+      "text": "흡연구역",
+      "file": "smoking-area.wav",
+      "format": "wav",
+      "bytes": 49153,
+      "sha256": "4a145020a1b487ac06a437d3457a1ba9c0c6839400eb6194f2ac68616b50582a",
+      "fingerprint": "de487cfb07d73b9c8edd1f4b54447d5d86089f955be8a6d0979acd1c7c3910a3",
+      "generated_at": "2026-10-20T13:25:04.648Z"
+    },
+    "bank-word": {
+      "text": "은행",
+      "file": "bank-word.wav",
+      "format": "wav",
+      "bytes": 69006,
+      "sha256": "741965321b18d5286bea25f76da500e92f4c6ce8cd787c6f8fe31d1b4ed5e8b7",
+      "fingerprint": "f5cc245dee30dc4e45fc8fce74bb3ae1f35b6b435e6f0afc362bd74196304967",
+      "generated_at": "2026-10-20T13:25:05.050Z"
+    },
+    "rest-area": {
+      "text": "휴게소",
+      "file": "rest-area.wav",
+      "format": "wav",
+      "bytes": 58557,
+      "sha256": "583dd4c7bbfc93179699c2fb02cf972ba5112b4599f2d45786d4f0bff138291e",
+      "fingerprint": "f74ef63ed1480bf03250f7a1fbec4031a6e6aec03d7dab9448c6779c82c2d780",
+      "generated_at": "2026-10-20T13:25:05.448Z"
+    },
+    "line-four": {
+      "text": "4호선",
+      "file": "line-four.wav",
+      "format": "wav",
+      "bytes": 69006,
+      "sha256": "0a4f000b3d12b950c27ba995021d065af71001c581bd5dd21e511af34e100837",
+      "fingerprint": "ff38bcab479ef5be0aedc0dc6f628265fb04f5ca955309a7c07643faa5edf60b",
+      "generated_at": "2026-10-20T13:25:05.861Z"
+    },
+    "takeout": {
+      "text": "포장 가능",
+      "file": "takeout.wav",
+      "format": "wav",
+      "bytes": 76320,
+      "sha256": "0838455fb71a17f8e9963e8dc9bba921ffc95fd8c2e103471ee4dcc677c6d68e",
+      "fingerprint": "3308e521f2f63283def84e7aab2960dafe7995157600f484fad5718cb2b8a408",
+      "generated_at": "2026-10-20T13:25:06.347Z"
+    },
+    "exit": {
+      "text": "출구",
+      "file": "exit.wav",
+      "format": "wav",
+      "bytes": 56467,
+      "sha256": "1161f5b5a2bcb9727671e1d32516c7be342b93ab68e733508ef701455b6a7b60",
+      "fingerprint": "8b8255a2f69ad6c069a7f8b8f3014a05b14883474cc344572edeb98339154fba",
+      "generated_at": "2026-10-20T13:25:06.701Z"
+    },
+    "laundry": {
+      "text": "세탁소",
+      "file": "laundry.wav",
+      "format": "wav",
+      "bytes": 71096,
+      "sha256": "c535b44116f149fab5be9f5ef69f964eab8e4d2c30e980467ab075e80224aa2f",
+      "fingerprint": "e43823e4669d1b554665b4bf3c927228fe25f23bd140a5a6baa91b92fdb2c8ea",
+      "generated_at": "2026-10-20T13:25:07.128Z"
+    },
+    "open": {
+      "text": "영업 중",
+      "file": "open.wav",
+      "format": "wav",
+      "bytes": 56467,
+      "sha256": "ec5a397dd7ac5e0616ea67980f22d1aef03ac9f625b4dadc853e4d60f750fcac",
+      "fingerprint": "c396fb334b28fa83f5a7ca7e00f0d0dab2c08528b41aef29f43517fdd72a1d6e",
+      "generated_at": "2026-10-20T13:25:07.513Z"
+    },
+    "restroom": {
+      "text": "화장실",
+      "file": "restroom.wav",
+      "format": "wav",
+      "bytes": 56467,
+      "sha256": "bf7d7a80ce305c9aa4e5bb1bd8d9f8b8f8879302c9fc07a9448d673be50d80d6",
+      "fingerprint": "edd2e92dcc79d642208b58f96daa4b02ad20ee57154fac34674ec16bf87245b4",
+      "generated_at": "2026-10-20T13:25:07.883Z"
+    },
+    "repairs": {
+      "text": "수선",
+      "file": "repairs.wav",
+      "format": "wav",
+      "bytes": 40794,
+      "sha256": "fd91e09b5a3f6ab65a321e85782beb0d83273a9af42ac54e09cd7790aa061cbc",
+      "fingerprint": "91ab1ab4e219b4e12c078f5989206d92bbebcabc6f6de51582b777105b12899c",
+      "generated_at": "2026-10-20T13:25:08.173Z"
+    },
+    "snacks": {
+      "text": "분식",
+      "file": "snacks.wav",
+      "format": "wav",
+      "bytes": 53332,
+      "sha256": "3cbf510bd0e5a7fc102e95220f838bcd64e5fa7ae30fc2d60c45e98b81766a2f",
+      "fingerprint": "e3339a17c3488c8f31223e8ae0e599647abf35bd414f4ae1d84cd0ff08e7fea8",
+      "generated_at": "2026-10-20T13:25:09.113Z"
+    },
+    "elevator": {
+      "text": "엘리베이터",
+      "file": "elevator.wav",
+      "format": "wav",
+      "bytes": 47063,
+      "sha256": "5e25161569bcd0150a0408dff350de647d50e8f3aa233601df138d25daba8aee",
+      "fingerprint": "64d092987e78407f9934980f1268fdcff705187aaf4c40da98300df048840f1a",
+      "generated_at": "2026-10-20T13:25:09.469Z"
+    },
+    "closed": {
+      "text": "오늘 휴무",
+      "file": "closed.wav",
+      "format": "wav",
+      "bytes": 60647,
+      "sha256": "d653f54fb72764236b8231bce2c380ba0c64cb855b97577045386c2030c6f7e4",
+      "fingerprint": "22aadd3c5603e455f5e0b765d98f30b7458f74a5a39ee851506eb0f8a8645076",
+      "generated_at": "2026-10-20T13:25:09.877Z"
+    },
+    "cash": {
+      "text": "현금 결제",
+      "file": "cash.wav",
+      "format": "wav",
+      "bytes": 69006,
+      "sha256": "7a0a73919b6b6b5b9b6b435be2b69fbf165ccd5d8d8fa18edcd5cac289fb857c",
+      "fingerprint": "136fe1d7647b929d7c8c023f33fcdb3ce47180b1c0b04f3b918b050a27019503",
+      "generated_at": "2026-10-20T13:25:12.688Z"
+    },
+    "entrance-sign": {
+      "text": "입구",
+      "file": "entrance-sign.wav",
+      "format": "wav",
+      "bytes": 49153,
+      "sha256": "eced463c93d904d9c4303c0354d0a11d0ca88c980f9d4d52c609ae53102791b1",
+      "fingerprint": "9751af7adbcc55be64578e26107b4deba4e95e469620aebbf0c966cb37b1e54a",
+      "generated_at": "2026-10-20T13:25:13.036Z"
+    },
+    "transfer-sign": {
+      "text": "환승",
+      "file": "transfer-sign.wav",
+      "format": "wav",
+      "bytes": 74230,
+      "sha256": "294066cc207fa020f03bc6467d1d75d7f400b27d934f5bbc791f2088f85d9f89",
+      "fingerprint": "4c10c2ecf9c3cc8f9c9c1799ec8b106f3e880d16a06fec5a8177bf576a80670e",
+      "generated_at": "2026-10-20T13:25:13.482Z"
+    },
+    "boarding-sign": {
+      "text": "타는 곳",
+      "file": "boarding-sign.wav",
+      "format": "wav",
+      "bytes": 51243,
+      "sha256": "6aa349fc746f720668fa135323b01d37c3517f8966a2e2ddede38442000a2a9a",
+      "fingerprint": "78aaae093719a19ff6867ec407359886f01dea8a907ac79ec7529ef031f497e6",
+      "generated_at": "2026-10-20T13:25:13.827Z"
+    },
+    "alighting-sign": {
+      "text": "내리는 곳",
+      "file": "alighting-sign.wav",
+      "format": "wav",
+      "bytes": 56467,
+      "sha256": "38d5e8958c75e7048eacc79086d4008c22a566abed7c8385f4109c452daa1c2b",
+      "fingerprint": "802fba884575759927f9c78897d10db71592a133ab969107aa6784dd6d6e6bad",
+      "generated_at": "2026-10-20T13:25:14.203Z"
+    },
+    "ticket-office-sign": {
+      "text": "매표소",
+      "file": "ticket-office-sign.wav",
+      "format": "wav",
+      "bytes": 49153,
+      "sha256": "ced085a7af975c5a90c1c6021cd73e02ca64b130bb8133b96a39562e138e338b",
+      "fingerprint": "afdb96cb52d9d9ac389457288d97668a29c7746080475054bd9ea31aba073953",
+      "generated_at": "2026-10-20T13:25:14.544Z"
+    },
+    "last-train-sign": {
+      "text": "막차",
+      "file": "last-train-sign.wav",
+      "format": "wav",
+      "bytes": 44973,
+      "sha256": "1260006128704f2c9a7757ff2fd44108864b31a2cc7ee6726cfd1bbf8d4263ea",
+      "fingerprint": "97eb8c05df86b89f0c36adce0c696fdc953e0424937f5bec6a50f7f304bbf9d0",
+      "generated_at": "2026-10-20T13:25:14.848Z"
+    },
+    "service-ended-sign": {
+      "text": "운행 종료",
+      "file": "service-ended-sign.wav",
+      "format": "wav",
+      "bytes": 71096,
+      "sha256": "e8010e959453d6ec84c597058ad09daed84ccf2fb480b72f34495fdbbd81a14c",
+      "fingerprint": "a3f0226ee2600f09611ba017cc3eda90f888c96d604c5757c1cfeb41a7c94111",
+      "generated_at": "2026-10-20T13:25:15.284Z"
+    },
+    "business-closed-sign": {
+      "text": "영업 종료",
+      "file": "business-closed-sign.wav",
+      "format": "wav",
+      "bytes": 69006,
+      "sha256": "a5d9a00947d95a44e8a43a5a133dfa04398d50fe04d2be4e8353b493fd6c295e",
+      "fingerprint": "64344a24743d238bed3ee97371cca2b1afe7a52595d0619caf0739669fa1b9ea",
+      "generated_at": "2026-10-20T13:25:15.697Z"
+    },
+    "break-time-sign": {
+      "text": "브레이크 타임",
+      "file": "break-time-sign.wav",
+      "format": "wav",
+      "bytes": 53332,
+      "sha256": "8301065392c562aca3cb387a5d29fda9d98a70fa83fe3ce9d0ea8f88890fb097",
+      "fingerprint": "c259212933bc06eb2fae9e358ed19233382dcf87b45fb359325821da1613062b",
+      "generated_at": "2026-10-20T13:25:16.071Z"
+    },
+    "prepay-sign": {
+      "text": "선불",
+      "file": "prepay-sign.wav",
+      "format": "wav",
+      "bytes": 49153,
+      "sha256": "3ae8132ff8ca61e510aa82ff58ee2541364baaa6b3f1c8b65dc79c1365cd04d3",
+      "fingerprint": "a83aa16727928dbe7696dd4024ad63fe11f21bba8b89278ab97c7ea0484600ee",
+      "generated_at": "2026-10-20T13:25:16.439Z"
+    },
+    "postpay-sign": {
+      "text": "후불",
+      "file": "postpay-sign.wav",
+      "format": "wav",
+      "bytes": 66916,
+      "sha256": "ed83a163ce2ee95cb15ee3f50729e47c73876d2c952f3e220a653c27d34a2ea1",
+      "fingerprint": "711faac7c1f09c4a063d65f74091b244eb857b8685c3478fa390b3e09a1c8904",
+      "generated_at": "2026-10-20T13:25:16.862Z"
+    },
+    "self-service-sign": {
+      "text": "셀프바",
+      "file": "self-service-sign.wav",
+      "format": "wav",
+      "bytes": 66916,
+      "sha256": "e2a2c6ec346ffcd450f7f3c242f01aeffa3205f8322484a6d8f6eb9429bd5842",
+      "fingerprint": "a7420b96ed7268995dbe976c3fdf0a64a782c40b0cee6bbca4f1376aeb9a7f5e",
+      "generated_at": "2026-10-20T13:25:17.278Z"
+    },
+    "unmanned-sign": {
+      "text": "무인",
+      "file": "unmanned-sign.wav",
+      "format": "wav",
+      "bytes": 58557,
+      "sha256": "31f8cae813e9be4a614b13daf7caf6fc60ea508e4684b214de5b796274a6ebfc",
+      "fingerprint": "703f3c8f10471473c0ff276b2b7553f92534034dfd074f24caf75e5a07d86c9b",
+      "generated_at": "2026-10-20T13:25:17.659Z"
+    },
+    "no-entry-sign": {
+      "text": "출입금지",
+      "file": "no-entry-sign.wav",
+      "format": "wav",
+      "bytes": 49153,
+      "sha256": "43f343b1b2e684e96f07e80dac89041d64fd44c9c990170e607af93245811adb",
+      "fingerprint": "c411ff4b6069e4befc91b2d52d53a8d88da221893332ec7c6d88509c2a9dae89",
+      "generated_at": "2026-10-20T13:25:18.037Z"
+    },
+    "staff-only-sign": {
+      "text": "관계자 외 출입금지",
+      "file": "staff-only-sign.wav",
+      "format": "wav",
+      "bytes": 104532,
+      "sha256": "9f7d2ff54501c157cd46fb5c4fba985bf342bcd1f18108fa5c9673f6b508a977",
+      "fingerprint": "c04af5c422c29166dfb1358f3fbc890cbbe3ac1328b9af598925a0e1c64b440c",
+      "generated_at": "2026-10-20T13:25:18.632Z"
+    },
+    "no-outside-food-sign": {
+      "text": "외부 음식 반입금지",
+      "file": "no-outside-food-sign.wav",
+      "format": "wav",
+      "bytes": 86769,
+      "sha256": "86f9a1d70cb9a53730837f260b68dbe8f5103abdd5be0d4e7a2ebeaed86ac1d6",
+      "fingerprint": "3c2f365d85d6a0089df7a025d2cf885902d41ae8ab212d38f65702120cded4a7",
+      "generated_at": "2026-10-20T13:25:19.112Z"
+    },
+    "remove-shoes-sign": {
+      "text": "신발을 벗고 들어오세요",
+      "file": "remove-shoes-sign.wav",
+      "format": "wav",
+      "bytes": 91994,
+      "sha256": "01438fe830c3909062edf2b2161d5c38669ffac863d7fbed86f4778914f80bb6",
+      "fingerprint": "b906504cf87818a2be63a3da7dfc72444ef44622e7e95b8670a7fd6453ae823c",
+      "generated_at": "2026-10-20T13:25:19.635Z"
+    },
+    "brand-starbucks-word": {
+      "text": "스타벅스",
+      "file": "brand-starbucks-word.wav",
+      "format": "wav",
+      "bytes": 56467,
+      "sha256": "0c278f41498f03cc50a0c7991d9a77bc08f35dafba516391b4882dd513ef53ee",
+      "fingerprint": "0b244df65228aa1a2404a7a909bbbf104508540e65ee2623e9ff15a30f60257e",
+      "generated_at": "2026-10-20T13:25:20.032Z"
+    },
+    "brand-ediya-word": {
+      "text": "이디야커피",
+      "file": "brand-ediya-word.wav",
+      "format": "wav",
+      "bytes": 82590,
+      "sha256": "1bd4a30dc37d08ad21ae117b8d432971a1fd79838584c9eca38e9f440185905e",
+      "fingerprint": "ef7cf31db68af8a3a9fbc3a3ebf30241e727f2a5430397e53e43f30e737ee4be",
+      "generated_at": "2026-10-20T13:25:20.803Z"
+    },
+    "brand-compose-word": {
+      "text": "컴포즈커피",
+      "file": "brand-compose-word.wav",
+      "format": "wav",
+      "bytes": 71096,
+      "sha256": "58e9eb12d77b2c09169c161041332b211f62c3b8e493e1912c3a6713b2726a6a",
+      "fingerprint": "f5b9e22f989bc500a3c1bcd5a0b558adc9c1639015948bc3a0d5078ff14a539a",
+      "generated_at": "2026-10-20T13:25:21.217Z"
+    },
+    "brand-paik-word": {
+      "text": "빽다방",
+      "file": "brand-paik-word.wav",
+      "format": "wav",
+      "bytes": 44973,
+      "sha256": "b1d152477349afdacb1f0479c674a42b0393469315891cc71529d4dc092e9b25",
+      "fingerprint": "dfda666594781f6a2be02760a788256fb88f9a1f858839b2d2da6071a1091000",
+      "generated_at": "2026-10-20T13:25:21.642Z"
+    },
+    "brand-touslesjours-word": {
+      "text": "뚜레쥬르",
+      "file": "brand-touslesjours-word.wav",
+      "format": "wav",
+      "bytes": 56467,
+      "sha256": "ebb922255485de7463f91f5d6e93370f82419349c401ade219da9486b1cd352e",
+      "fingerprint": "1f2c37dc8db70b8b9b1744860ed3bb9b16abcd3266383cdafcee7b35cb30831c",
+      "generated_at": "2026-10-20T13:25:22.086Z"
+    },
+    "brand-subway-word": {
+      "text": "써브웨이",
+      "file": "brand-subway-word.wav",
+      "format": "wav",
+      "bytes": 71096,
+      "sha256": "910f8fb381790615c6ff0ea11483a5ba35a4325e62dc39b09100df2f8d059774",
+      "fingerprint": "102f8c0c8cd0361eaf1f007b8fbf2f65d3ca2683cf02ab1ea62e207217bd32fd",
+      "generated_at": "2026-10-20T13:25:22.519Z"
+    },
+    "brand-mcdonalds-word": {
+      "text": "맥도날드",
+      "file": "brand-mcdonalds-word.wav",
+      "format": "wav",
+      "bytes": 51243,
+      "sha256": "23110dccd55140ae4d3d6a76651ebb4d63554fa0b795544eb11eb48340fd9f8f",
+      "fingerprint": "87fb872568d504d9a854fb81fc0c1c1566922bb1871b773a6a0c4aa9719453e7",
+      "generated_at": "2026-10-20T13:25:22.883Z"
+    },
+    "brand-lotteria-word": {
+      "text": "롯데리아",
+      "file": "brand-lotteria-word.wav",
+      "format": "wav",
+      "bytes": 47063,
+      "sha256": "e5fd061c03b3d686af3f08d693986ec6533ba8e797ae7fc99cc2f479cb293e44",
+      "fingerprint": "7f1296635b67696b9e799aa836d32509e377af2154c8afbacb530932a364e58a",
+      "generated_at": "2026-10-20T13:25:23.219Z"
+    },
+    "brand-seveneleven-word": {
+      "text": "세븐일레븐",
+      "file": "brand-seveneleven-word.wav",
+      "format": "wav",
+      "bytes": 60647,
+      "sha256": "fd37174edb9ee27d2dd031f575bc958f119c2549f000dc062638a893df6c7cf0",
+      "fingerprint": "e1a7ce20bea95a10f300a9cdb7131c3d221f947505c63be303539b21f87060e7",
+      "generated_at": "2026-10-20T13:25:23.602Z"
+    },
+    "platform-sign": {
+      "text": "승강장",
+      "file": "platform-sign.wav",
+      "format": "wav",
+      "bytes": 71096,
+      "sha256": "10423a335ca3efdf005206f43ad53b0d2d9db2351b9457de7b24d4b660a3a72a",
+      "fingerprint": "9fce40ce5a14626fe4ffd8d8fc613d7de2d9c29bcb47f7f893fc38287ed812c6",
+      "generated_at": "2026-10-20T13:25:24.025Z"
+    },
+    "express-sign": {
+      "text": "급행",
+      "file": "express-sign.wav",
+      "format": "wav",
+      "bytes": 44973,
+      "sha256": "895fd2759cd2048398cb90539acdd1738475beac6471b82e4ecefb2a2bceb7a1",
+      "fingerprint": "65e81f218419331c3a1861a83a2fa5e16ac1e148279cfb46e49c362417e1084d",
+      "generated_at": "2026-10-20T13:25:24.399Z"
+    },
+    "card-recharge-sign": {
+      "text": "교통카드 충전",
+      "file": "card-recharge-sign.wav",
+      "format": "wav",
+      "bytes": 69006,
+      "sha256": "3dadb8161e6c0dca47caca048150ac7c496ac8513982c3c56feba75deed748fb",
+      "fingerprint": "10c7317060ee7aa38586679d3e3063b4c1c7e3e5437f5c218a75355269e2afe3",
+      "generated_at": "2026-10-20T13:25:24.821Z"
+    },
+    "taxi-stand-sign": {
+      "text": "택시 승강장",
+      "file": "taxi-stand-sign.wav",
+      "format": "wav",
+      "bytes": 69006,
+      "sha256": "f89c99d4fdcbbdc73548c2d5e8fcd48000b4b96425dc325cf7e943c1fab81960",
+      "fingerprint": "d2140c39a8e0704a1b03a484d62e37dcbc40c5b6ee67ab65b1dd952b0021c953",
+      "generated_at": "2026-10-20T13:25:25.224Z"
+    },
+    "ingredients-sold-out-sign": {
+      "text": "재료 소진",
+      "file": "ingredients-sold-out-sign.wav",
+      "format": "wav",
+      "bytes": 69006,
+      "sha256": "b3a4b7bf17a8d0957a6525a3643b831b5bf793bda6d7d324fde5ded91a0c126c",
+      "fingerprint": "f8a15a80d554630c219115ce3703034b982b79b18bf3e41e6bcf03cbe2efbd88",
+      "generated_at": "2026-10-20T13:25:25.730Z"
+    },
+    "waitlist-sign": {
+      "text": "대기 등록",
+      "file": "waitlist-sign.wav",
+      "format": "wav",
+      "bytes": 60647,
+      "sha256": "9b874335d915085e9605ea47d6d79201256fd5a2b74d92cc63ef935ebaab9c7b",
+      "fingerprint": "bb374d4732b54fbf3dbaf310cc038dcd10086764b379df898256c345790fd43f",
+      "generated_at": "2026-10-20T13:25:26.128Z"
+    },
+    "one-menu-sign": {
+      "text": "1인 1메뉴",
+      "file": "one-menu-sign.wav",
+      "format": "wav",
+      "bytes": 71096,
+      "sha256": "0d1dc4427b1fca02c6e2cca513658e0ef10528574cc5be5c3e2af22c6d43fb98",
+      "fingerprint": "a7a1b374547e38d3373487d5c85e06b3e349e4ae498e15a38fa949a97d5aa0c0",
+      "generated_at": "2026-10-20T13:25:26.580Z"
+    },
+    "self-water-sign": {
+      "text": "물은 셀프",
+      "file": "self-water-sign.wav",
+      "format": "wav",
+      "bytes": 69006,
+      "sha256": "872d49dbb1c024b5f3a094a53c1931741fda2be6cdb57784dfc9e2b538fedf4f",
+      "fingerprint": "e87aea0e625e7a012d4956f1696e3068601d47d55a8d40e824e4c3003a69193d",
+      "generated_at": "2026-10-20T13:25:27.010Z"
+    },
+    "checkout-sign": {
+      "text": "계산대",
+      "file": "checkout-sign.wav",
+      "format": "wav",
+      "bytes": 71096,
+      "sha256": "7567d890088aa5774b679d3af85ecd6318ee423e5fb0614bd225d32dbabd4811",
+      "fingerprint": "3ac48c45711dcdb8412b0cd733646315b3e9b060601938c10e0c13e66b3fcd62",
+      "generated_at": "2026-10-20T13:25:27.436Z"
+    },
+    "tax-free-sign": {
+      "text": "면세",
+      "file": "tax-free-sign.wav",
+      "format": "wav",
+      "bytes": 71096,
+      "sha256": "f6402e2ef566f40808a6fb867c15fb69f58dc1e699539c51b05013eff830d42c",
+      "fingerprint": "866586e1b7209d2f3ddf5cc540965eea6668ba5e143248e1401754fc5e8d04c3",
+      "generated_at": "2026-10-20T13:25:27.864Z"
+    },
+    "atm-sign": {
+      "text": "현금인출기",
+      "file": "atm-sign.wav",
+      "format": "wav",
+      "bytes": 69006,
+      "sha256": "149db7a6f82c6c323cfa478c47451821beef0041a5539f52ccc0e5d9fa1755f6",
+      "fingerprint": "2e92383373124c81050ba3b82631d7597f1dc7d083faa0f69e081e427e86292f",
+      "generated_at": "2026-10-20T13:25:28.278Z"
+    },
+    "emergency-exit-sign": {
+      "text": "비상구",
+      "file": "emergency-exit-sign.wav",
+      "format": "wav",
+      "bytes": 58557,
+      "sha256": "e5d4773b5fad5125ea4e6c1391d1aeba00193b990a5fcd45d0a4d5d83ba1e10a",
+      "fingerprint": "a3cccb19fa96e5c9807e3215278f7525dc5048006538cc78ba77d55779f6aa41",
+      "generated_at": "2026-10-20T13:25:28.942Z"
+    },
+    "slippery-sign": {
+      "text": "미끄럼 주의",
+      "file": "slippery-sign.wav",
+      "format": "wav",
+      "bytes": 71096,
+      "sha256": "2900a07db164e4fa0f7c0bd50598b7b109bee512095c47f8f0d08f03b5cd76a9",
+      "fingerprint": "53d92c154f296f0826878d932dc74cbea836e01a7c997e523142dae26c3cd7ab",
+      "generated_at": "2026-10-20T13:25:29.360Z"
+    },
+    "temporarily-closed-sign": {
+      "text": "임시휴무",
+      "file": "temporarily-closed-sign.wav",
+      "format": "wav",
+      "bytes": 69006,
+      "sha256": "a025424c2b9778bdd78f4e773af65a00087ea4655eb6c0f6b3a5128951587017",
+      "fingerprint": "c1ab51d5fdceeb54a0eed7d69b57877ba630ada5fb4781b629bdce535ed2fcc2",
+      "generated_at": "2026-10-20T13:25:29.791Z"
+    },
+    "brand-oliveyoung-word": {
+      "text": "올리브영",
+      "file": "brand-oliveyoung-word.wav",
+      "format": "wav",
+      "bytes": 47063,
+      "sha256": "3be15eafd1af6ea5b540618603698cfefb0c00b526077e83592f6c97f19ba92f",
+      "fingerprint": "c5a7e324ad8ae8b608452254102ed0526ffc14be2807d603cd0159748406cb51",
+      "generated_at": "2026-10-20T13:25:30.173Z"
+    },
+    "brand-daiso-word": {
+      "text": "다이소",
+      "file": "brand-daiso-word.wav",
+      "format": "wav",
+      "bytes": 69006,
+      "sha256": "633adddf31e0987bef735931ead1cda7df4e746acc259a6c23fc5d60f6f016b4",
+      "fingerprint": "5bd4aba9eebb8fcdad5c37c34d76136bee43ae152b35ad8bddb59905fa03c5ca",
+      "generated_at": "2026-10-20T13:25:30.610Z"
+    },
+    "brand-cu-word": {
+      "text": "CU",
+      "file": "brand-cu-word.wav",
+      "format": "wav",
+      "bytes": 51243,
+      "sha256": "ffe60275e3905f54738ee164a864d7b3051b8fca076ad3fdbf0a1f5137214eac",
+      "fingerprint": "65c7cd0f369de4a65adcd4e5588fb11679b3b8098d9ecdec0302455bd3d8ff3f",
+      "generated_at": "2026-10-20T13:25:30.963Z"
+    },
+    "brand-gs25-word": {
+      "text": "GS25",
+      "file": "brand-gs25-word.wav",
+      "format": "wav",
+      "bytes": 78410,
+      "sha256": "14fed929a03b6ab3e38380dc9c6a92ba40047ddff46021c4a1a302ad4302f15f",
+      "fingerprint": "6f1defcd487f4ffe5a90b7fa9f9563e5cc636c6e981c14fbea1ffd1664e9c310",
+      "generated_at": "2026-10-20T13:25:31.400Z"
+    },
+    "brand-uniqlo-word": {
+      "text": "유니클로",
+      "file": "brand-uniqlo-word.wav",
+      "format": "wav",
+      "bytes": 47063,
+      "sha256": "b299c08d9b9cc6233db9c5c74ad932ce34379d3bd4b486db108a94e3a2c743ac",
+      "fingerprint": "5988fbbcaadd9b7a4926e708e7ee7c1e5c6243952c64a62d3fbd51984be8f16c",
+      "generated_at": "2026-10-20T13:25:31.776Z"
+    },
+    "brand-megacoffee-word": {
+      "text": "메가커피",
+      "file": "brand-megacoffee-word.wav",
+      "format": "wav",
+      "bytes": 76320,
+      "sha256": "9d2ae4a0b05f167d187ef24fb6d35b7fe28c8a7d275e4f19e68d963114dbaa71",
+      "fingerprint": "078e833e3f7e3b74d168412d44282f9b9d5e7c162c54be7defab2b73b72ea4c6",
+      "generated_at": "2026-10-20T13:25:32.628Z"
+    },
+    "brand-parisbaguette-word": {
+      "text": "파리바게뜨",
+      "file": "brand-parisbaguette-word.wav",
+      "format": "wav",
+      "bytes": 58557,
+      "sha256": "f2f5e7447f7e6e08aa0c7a59ed1874b52e213ff481f3a1f12953f1a063ef594e",
+      "fingerprint": "5cb2059f7cb0b6bf29610cc6e6a19c520ca0bb42483f5c7af7cdc29bcf32f9c7",
+      "generated_at": "2026-10-20T13:25:33.005Z"
+    },
+    "storage-lockers-sign": {
+      "text": "물품보관함",
+      "file": "storage-lockers-sign.wav",
+      "format": "wav",
+      "bytes": 71096,
+      "sha256": "1eed97b083612847e4e98f6812174f768735cfa0a457e7c1305317e068d3a1a8",
+      "fingerprint": "942ade0b90b311476ed5b0b6c8e9a72a96cffc61e006b9dedb1ebca7a5f20954",
+      "generated_at": "2026-10-20T13:25:33.446Z"
+    }
+  }
+}

@@ -1,0 +1,1011 @@
+{
+  "name": "English",
+  "ui": {
+    "home": "Home",
+    "learn": "Learn",
+    "photo": "Read a sign",
+    "saved": "Trip notebook",
+    "more": "More",
+    "settings": "Settings",
+    "tagline": "Learn travel Korean from signs",
+    "intro_eyebrow": "KOREA, IN YOUR WORDS",
+    "home_eyebrow": "Read the signs. Speak Korean.",
+    "home_title": "Read the signs before",
+    "home_title_2": "you travel.",
+    "home_description": "Turn the signs around you into useful Korean.",
+    "home_description_2": "Learn a phrase, then try it on your trip.",
+    "today_sign": "Today's sign · changes daily",
+    "choose_place": "Where shall we go today?",
+    "choose_place_hint": "Korean for everyday travel",
+    "choose_topic": "Choose a topic",
+    "learn_title": "Which signs",
+    "learn_title_2": "would you like to learn?",
+    "learn_hint": "Choose a topic to get started.",
+    "quiz": "Fill-in-the-blank quiz",
+    "quiz_hint": "Complete sentences with words you've learned. Up to 10 questions.",
+    "all_signs": "All signs",
+    "food": "Restaurants & cafés",
+    "shops": "Shops",
+    "transport": "Transit & directions",
+    "places": "Everyday places",
+    "notices": "Hours & notices",
+    "brands": "Useful brands",
+    "study_start": "Start learning these signs",
+    "study_start_brand": "Learn brand names",
+    "study_progress": "Progress counts signs you've rated at least once.",
+    "all_signs_hint": "Signs you'll see around Korea",
+    "learn_all_hint": "Learn every sign in this topic at your own pace.",
+    "korean_sign": "Korean sign",
+    "english_meaning": "Meaning",
+    "read_as": "Pronunciation",
+    "look_sign": "Take a closer look at the sign",
+    "image_notice": "The example image may look different from a real sign.",
+    "photo_zoom": "Zoom in",
+    "pronounce": "Listen",
+    "pronounce_stop": "Stop audio",
+    "typecast_voice": "Typecast · Hyoeun",
+    "travel_tip": "Travel tip",
+    "know_more": "Good to know",
+    "travel_tip_view": "Travel tip ↓",
+    "compare": "Compare expressions ↔",
+    "remaining_signs": "Signs left",
+    "current_card": "including this card",
+    "swipe_hint": "Scroll down for the meaning, then swipe left or right to rate it.",
+    "review_again": "Review again",
+    "know_it": "I know this",
+    "study_close": "Close learning",
+    "undo_last": "Undo last rating",
+    "completed": "complete",
+    "camera_title": "Take or review a sign photo",
+    "capture_heading": "Take a photo to read a sign",
+    "capture_hint": "For best results, fill the frame with the sign and hold your phone straight on.",
+    "take_photo": "Take photo",
+    "choose_photo": "Choose photo",
+    "photo_library": "My saved photos",
+    "capture_read": "Read the text in this photo",
+    "capture_reading": "Reading the sign…",
+    "capture_translate": "Translate to English",
+    "capture_translating": "Translating to English…",
+    "capture_check": "Compare with learned phrases",
+    "capture_retry": "Please try again.",
+    "capture_fail": "We couldn't read the sign. Move closer so the lettering is clear, then try again.",
+    "camera_denied": "Camera access is off. Allow it in your browser settings, or choose a photo instead.",
+    "location_denied": "We couldn't get your location. Allow location access in your browser settings, or search for a place by name.",
+    "offline_error": "You're offline. Check your connection and try again.",
+    "map_error": "The map couldn't load. Please try again in a moment.",
+    "nearby_error": "No nearby places found. Check your location permission and internet connection.",
+    "quiz_start": "Start quiz",
+    "quiz_next": "Next question",
+    "quiz_result": "See results",
+    "quiz_blank_prompt": "Choose the word that completes the sentence.",
+    "quiz_correct": "That's right!",
+    "quiz_try_again": "Let's review that one.",
+    "quiz_answer": "Correct",
+    "quiz_my_choice": "Your answer",
+    "quiz_progress": "Quiz progress",
+    "quiz_no_signs": "Learn at least two signs to unlock the quiz.",
+    "quiz_saved": "Quiz scores don't affect your sign-learning progress or review schedule.",
+    "settings_title": "Make learning",
+    "settings_title_2": "work for you",
+    "language": "App language",
+    "rating_position": "Answer button order",
+    "learning_settings": "Learning",
+    "travel_prep": "Trip prep",
+    "app_info": "About",
+    "rating_standard": "Review on the left · I know this on the right",
+    "rating_reversed": "I know this on the left · Review on the right",
+    "saved_on_device": "Saved on this device",
+    "offline_download": "Download for offline learning",
+    "photo_credits": "Photo credits",
+    "more_title": "Trip prep & your notes",
+    "more_hint": "Find the tools you need in one place.",
+    "back": "Back",
+    "home_back": "Back to home",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "search": "Search",
+    "loading": "Loading…",
+    "permission": "Permission",
+    "no_results": "No results found.",
+    "translation_failed": "Couldn't load the translation. Check your connection and try again.",
+    "intro_title": "Korean signs,",
+    "intro_title_2": "in your words.",
+    "intro_description": "Read a sign and learn what it means,",
+    "intro_description_2": "then try the phrase on your trip.",
+    "intro_greeting": "Hello!",
+    "intro_start": "Start learning signs",
+    "intro_helper": "No sign-up · 3 minutes a day · Korean for your trip",
+    "home_title_3": "Start with Korean signs",
+    "home_title_4": "before your trip.",
+    "home_description_3": "Turn the signs around you into useful Korean.",
+    "home_description_4": "Learn a phrase, then try it on your trip.",
+    "no_review_now": "You have no signs to review right now.",
+    "lesson_question": "Read the sign",
+    "tip_phrase": "Try saying this",
+    "lesson_skip_hint": "Scroll down for the meaning, then swipe left or right to rate it.",
+    "quiz_intro_badge": "Practice words you have learned",
+    "quiz_intro_title": "Fill in the blank",
+    "quiz_intro_title_2": "to complete the sentence.",
+    "quiz_intro_description": "Choose the word you learned that best completes the sentence.",
+    "quiz_words_learned": "Words learned so far",
+    "quiz_limit": "Up to 10 questions per round",
+    "quiz_too_few": "Learn at least two signs to start.",
+    "quiz_score_good": "Well done!",
+    "quiz_wrong_description": "Review the sentences you missed and try again.",
+    "quiz_all_correct": "You got every question right!",
+    "quiz_wrong_answer": "Your answer",
+    "quiz_correct_answer": "Correct answer",
+    "quiz_retry_wrong": "Retry missed questions",
+    "quiz_new_set": "Start a new quiz",
+    "quiz_return": "Back to learning",
+    "quiz_select_one": "Choose one answer to continue.",
+    "quiz_score_label": "points",
+    "quiz_lesson_done": "Learning complete",
+    "quiz_resume_review": "Signs marked for review",
+    "quiz_next_appearance": "will appear again at the scheduled time.",
+    "capture_disclosure": "When you translate, the text above is sent to MyMemory. Your photo is not uploaded.",
+    "capture_result_note": "Check the photo to make sure the recognized or suggested text is correct.",
+    "capture_privacy": "Photos are processed in your browser and are not sent to a server.",
+    "settings_storage": "Your progress is saved in this browser. It may be lost if browser data is cleared, private browsing is used, or you change devices.",
+    "settings_typecast": "Pronunciation uses the Typecast Hyoeun voice.",
+    "settings_photo_note": "Sign photos include learning examples and photos taken in Korea.",
+    "settings_reset_note": "This resets learning progress only; sign content stays.",
+    "capture_auto_save_note": "Photos taken with the camera are saved to your library automatically. Save gallery photos with the button below.",
+    "capture_select_region": "Drag over the lettering to select an area. Leave it unselected to read the whole photo.",
+    "capture_reset_region": "Reset selection and adjustments",
+    "capture_adjust": "Straighten and adjust lighting",
+    "capture_direction": "Reading order",
+    "capture_order_hint": "We detect lines and vertical columns automatically. If the order is wrong, choose another option and read again.",
+    "capture_stop_ocr": "Stop reading",
+    "capture_storage_note": "A smaller photo and the text you confirm are stored in this browser.",
+    "capture_empty_title": "What sign did you find?",
+    "capture_empty_hint": "Take a photo or choose one from your library.",
+    "capture_formats": "JPG · PNG · WebP · BMP, up to 12 MB",
+    "capture_layout_candidates": "Possible reading orders · compare with the photo",
+    "capture_text_candidates": "Suggested readings · compare with the photo",
+    "capture_raw_result": "Unconfirmed OCR result",
+    "capture_confirm_ocr": "This matches the photo · confirm",
+    "capture_edit_label": "Check the text · edit it if needed",
+    "capture_privacy_full": "Photos are processed in your browser and are not sent to a server. The first time you read a sign, the OCR engine and Korean language data are downloaded. Camera photos are saved automatically. Save photos chosen from your gallery with the button. Saved photos can be opened again in your library.",
+    "review_header": "Read about other visits and useful Korean for the moment.",
+    "review_disclaimer": "These sample reviews are for the prototype and were not written by real visitors. Your notes stay on this device.",
+    "other_reviews": "Example visitor notes",
+    "sample_review": "Sample review",
+    "phrase_used": "Phrase to try:",
+    "private_record": "This is a private note. It is not shared with anyone.",
+    "satisfaction": "Rating",
+    "visit_and_korean": "Your visit and the Korean you used",
+    "review_length": "5–500 characters · saved on this device",
+    "save_my_review": "Save my review",
+    "review_title_edit": "Edit my review",
+    "review_title_write": "Write a review",
+    "travel_moments": "Keep notes from your trip",
+    "travel_moments_hint": "Organize places you want to visit and places you have been.",
+    "saved_places_note": "Places are grouped by sign photo. Nearby results may not be the exact location shown in the photo.",
+    "visited_empty": "No places visited yet",
+    "want_empty": "No places saved for later yet",
+    "visited_empty_hint": "Move a place from Want to visit to Visited after you go.",
+    "want_empty_hint": "Save a place from a study card to find it later.",
+    "place_memo_hint": "Note what you thought, what you ordered, or why you would return. This private note is not part of a review.",
+    "my_memo": "My note",
+    "memo_length": "/ 2,000 characters · saved on this device",
+    "save_memo": "Save note",
+    "empty_memo_delete": "Saving an empty note will delete the current note.",
+    "next_word": "A sign to read next",
+    "meaning_prompt": "What does it mean?",
+    "last_review": "← Review again",
+    "known_label": "I know this →",
+    "last_rating": "Last answer:",
+    "practice_schedule": "Practice results change your next review schedule.",
+    "rating_setting_hint": "Changing button order also changes swipe direction. Your choice is saved in this browser.",
+    "learning_record": "Learning progress",
+    "settings_storage_long": "Saved in this browser. Progress may be lost if you clear browser data, use private browsing, or switch devices.",
+    "content_version": "Content version",
+    "app_version": "App version",
+    "design_version": "Design preview 0.1",
+    "settings_photo_long": "Sign photos include learning examples and photos taken in Korea.",
+    "learning_record_manage": "Manage learning progress",
+    "image_current_status": "Photos include real signs and learning examples. A sign reflects what was posted when photographed, not current hours, stock, or service.",
+    "original_photo_meta": "Original photo and capture details",
+    "wikimedia_credit": "A resized image provided by Wikimedia is used. The learning view crops the display area; lettering and content are not altered.",
+    "sample_image_credit": "Example image for learning to read Korean signs.",
+    "starter_photo_credit": "The three photos below are starter examples for learning.",
+    "initial_image_credit": "Starter example image for learning to read Korean signs.",
+    "recovery_line1": "Your learning progress",
+    "recovery_line2": "could not be loaded",
+    "recovery_line3": "Try again or reset",
+    "recovery_line4": "your learning progress.",
+    "source_original": "Original source",
+    "offline_title1": "Before your trip,",
+    "offline_title2": "take Korean signs with you",
+    "offline_description": "Save photos, Korean words and meanings in your selected language in one file. Open it in a browser to review and swipe without internet.",
+    "offline_step1": "Download the file while you are online.",
+    "offline_step2": "Open the HTML file from your Downloads folder in a browser.",
+    "offline_step3": "Before you leave, check that it opens in airplane mode.",
+    "offline_warning": "A phone file-preview app may not run the learning controls. Open the file in a browser that supports JavaScript.",
+    "offline_limit": "This file is only for reviewing signs. It does not include photo recognition, translation, maps or audio. Its review history is stored separately in the browser and is not merged with the main app.",
+    "offline_brand": "koni · Sign travel notebook",
+    "offline_review": "Offline review",
+    "offline_swipe_hint": "Scroll below the photo for the meaning, then swipe to rate the sign.",
+    "offline_complete": "Review complete!",
+    "offline_restart": "Start again from the beginning",
+    "offline_undo": "↶ Undo last answer",
+    "offline_brand_title": "koni · Offline review",
+    "capture_greeting_line": "One sign at a time",
+    "tmap_car": "TMAP driving directions",
+    "tmap_search": "Search with TMAP",
+    "tmap_ready": "Connecting to TMAP…",
+    "naver_app_note": "Turn-by-turn directions in the Naver Map app require it to be installed on your phone. On a computer, or if you do not have the app, use the Naver Map web search below.",
+    "nearby_title1": "Find places",
+    "nearby_title2": "near your location",
+    "nearby_intro": "Search for real places near you, not necessarily the place shown in the photo.",
+    "nearby_privacy": "Your location is used only for nearby search and directions and is not stored. Kakao receives your location and search term when you search nearby.",
+    "nearby_distance": "Straight-line distance · within 20 km",
+    "nearby_open_note": "Check the map for travel distance, time and current opening status.",
+    "nearest_result": "Closest matching result",
+    "kakao_source": "Place data: Kakao search · Results are ranked by straight-line distance.",
+    "browse_map": "Explore the map",
+    "map_pick_note": "Choose a nearby place on the map, then tap Directions. Kakao Map can use its own current-location feature.",
+    "map_app_note": "Map app search and directions require the app on your phone. Until TMAP is connected, use another map service.",
+    "archive_title": "Signs you have photographed",
+    "archive_privacy": "Saved only in this browser. Clearing browser data will also delete these photos.",
+    "archive_retry": "Try again",
+    "archive_loading": "Loading photos…",
+    "archive_empty": "No saved photos yet",
+    "archive_empty_hint": "Take a photo in Read a sign",
+    "archive_empty_hint2": "and it will be saved here automatically.",
+    "archive_take": "Take or choose a photo",
+    "archive_rename": "Rename",
+    "archive_name": "Photo name",
+    "archive_text": "Recognized text",
+    "archive_open": "Open photo",
+    "archive_delete_confirm": "Delete this photo from your library?",
+    "restaurant_say": "You can say",
+    "restaurant_title": "Korean for restaurants",
+    "restaurant_intro": "Choose a phrase for greeting, ordering or paying.",
+    "restaurant_ask": "You can also ask:",
+    "party_size": "Party size",
+    "restaurant_offline": "These are common phrases used at restaurants. English meanings are available offline.",
+    "compare_title": "Expressions that are easy to mix up",
+    "compare_description": "Different letters are highlighted. Compare the two expressions.",
+    "compare_disclaimer": "Comparisons do not count toward learning progress. See each sign’s photo credits for image type and source.",
+    "lens_title": "Similar Korean text · suggestions",
+    "lens_check_photo": "Check the letters against the photo",
+    "lens_show_meaning": "Show the meaning of confirmed text",
+    "lens_read_again": "Read the photo again",
+    "lens_select_other": "Choose different text",
+    "lens_swipe_hint": "Swiping records a learning answer",
+    "lens_instruction": "Drag over all the lettering. You can select multiple lines and vertical columns. Change the reading order below if needed. Only recognized text is sent to MyMemory for an English meaning; the photo is not uploaded.",
+    "lens_order": "Reading order",
+    "lens_auto": "Automatic",
+    "lens_horizontal_left": "Horizontal · left to right, top to bottom",
+    "lens_horizontal_right": "Horizontal · right to left, top to bottom",
+    "lens_vertical_left": "Vertical · top to bottom, left column first",
+    "lens_vertical_right": "Vertical · top to bottom, right column first",
+    "lens_registered": "Text included in this study photo",
+    "lens_registered_hint": "Tap a word to see its confirmed spelling and meaning. This is separate from automatic photo recognition.",
+    "lens_reading": "Reading the selected text…",
+    "lens_translating": "Looking up the English meaning…",
+    "lens_selected": "Selected text",
+    "lens_edit_if_needed": "If the text is wrong, edit it directly",
+    "lens_edit_meaning": "Show the edited text meaning",
+    "quiz_rules": "Up to 10 questions per round, with {count} answer choices each. Choose an answer to see whether it is correct and read an explanation.",
+    "quiz_result_title": "Quiz results",
+    "quiz_score_format": "{score} / {total} correct",
+    "quiz_wrong_prefix": "Your answer:",
+    "quiz_correct_prefix": "Correct answer:",
+    "quiz_blank_label": "blank",
+    "quiz_options_label": "Choose an answer",
+    "quiz_learning_heading": "How would you like to study?",
+    "quiz_resume": "Your previous session was saved automatically.",
+    "answer_save_error": "We could not save that answer. Please try again.",
+    "try_again": "Try again",
+    "undo_answer": "Undo answer",
+    "sign_photo_label": "Sign photo",
+    "zoom_hint": "Pinch to zoom · 1×",
+    "failed_photo": "The sign photo could not be loaded.",
+    "failed_photo_hint": "This will not affect your learning progress.",
+    "capture_bad_format": "Choose a JPG, PNG, WebP or BMP photo.",
+    "capture_too_large": "Choose a photo smaller than 12 MB.",
+    "capture_pixel_limit": "This photo is too large. Reduce it to 24 megapixels or less.",
+    "capture_region_small": "That area is too small. Include a little more around the lettering.",
+    "capture_read_done": "Text detected. Check it against the photo.",
+    "capture_suggestions": "The reading is uncertain. Compare the suggested Korean words with the photo and choose one.",
+    "capture_no_read": "We could not read the Korean clearly, so we have not guessed. Move closer or type the text yourself.",
+    "capture_translation_network": "Check your internet connection and try translating again.",
+    "capture_saved": "Photo and text saved to your library.",
+    "capture_auto_save_failed": "The photo could not be saved automatically. Try saving it again.",
+    "ocr_engine_timeout": "The reading engine took too long to load. Check your internet connection.",
+    "ocr_engine_download": "The reading engine could not be downloaded. Check your internet connection.",
+    "ocr_timeout": "Reading took too long. Move closer and capture only the text you need.",
+    "ocr_failed": "We could not read the Korean. Move closer to the lettering or enter it yourself.",
+    "location_checking": "Checking your device location…",
+    "nearby_searching": "Searching for real places near your location…",
+    "nearby_nearest_hint": "Results are ordered by distance. Choose Directions for the place you want.",
+    "nearby_no_results": "No matching places were found within 20 km. Try searching on the map below.",
+    "nearby_permission": "Location access is off. Allow it in your browser or search directly on the map below.",
+    "nearby_position_failed": "We could not get your location. Check your location settings and try again.",
+    "nearby_timeout": "Location lookup timed out. Try again or search directly on the map.",
+    "nearby_network": "An internet connection is required. Connect and search again.",
+    "nearby_rate_limit": "The map search limit has been reached. Try again shortly or use the map below.",
+    "nearby_unavailable": "Nearby search is not available in the app yet. Search for places on the map below.",
+    "tmap_car_note": "TMAP is available when you choose driving.",
+    "location_request": "Tap the button to allow your browser to use your location.",
+    "distance_basis": "straight-line distance",
+    "travel_mode": "Travel mode",
+    "lens_drag_heading": "Drag over text in the photo",
+    "lens_uncertain": "The reading is uncertain. Compare the suggestions with the photo or type the text yourself.",
+    "lens_privacy": "MyMemory translation · Select the text again if it was read incorrectly.",
+    "lens_region": "Selected text area",
+    "lens_network": "Check your connection or type the text yourself.",
+    "google_directions": "Google Maps directions",
+    "naver_directions": "Naver Map app directions",
+    "kakao_search": "Search Kakao Map",
+    "google_search": "Search Google Maps",
+    "naver_web_search": "Search Naver Map on the web",
+    "naver_app_search": "Search in the Naver Map app",
+    "completed_suffix": "complete",
+    "learned_fraction": "{done} / {total} studied",
+    "new_expression": "New expression",
+    "save_future": "Save for later",
+    "reset_learning": "Reset learning history",
+    "real_photo": "Real photo",
+    "nearby_header": "Nearby places · Directions",
+    "nearby_find": "Find places near me",
+    "nearby_places": "Nearby places",
+    "next_review_prefix": "Next review:",
+    "session_count": "{count} signs in this session",
+    "known_station": "Sungshin Women’s University station",
+    "known_donam": "Donam · an alternate station name",
+    "restaurant_phrase_0": "Hello.",
+    "restaurant_phrase_1": "How many people are in your party?",
+    "restaurant_phrase_2": "The staff is asking how many people came with you, including yourself.",
+    "restaurant_phrase_3": "Do you have a reservation?",
+    "restaurant_phrase_4": "The staff is asking whether you booked a table.",
+    "restaurant_phrase_5": "I don’t have a reservation.",
+    "restaurant_phrase_6": "For here or to go?",
+    "restaurant_phrase_7": "The staff is asking whether you will eat here or take the food away.",
+    "restaurant_phrase_8": "I’ll eat here.",
+    "restaurant_phrase_9": "To go, please.",
+    "restaurant_phrase_10": "Are you ready to order?",
+    "restaurant_phrase_11": "The staff is asking whether you would like to place your order now.",
+    "restaurant_phrase_12": "Yes, I’m ready to order.",
+    "restaurant_phrase_13": "Could I have the menu, please?",
+    "restaurant_phrase_14": "I’ll have one of this, please.",
+    "restaurant_phrase_15": "Point to the item on the menu.",
+    "restaurant_phrase_16": "What would you recommend?",
+    "restaurant_phrase_17": "Is it spicy?",
+    "restaurant_phrase_18": "Please make it less spicy.",
+    "restaurant_phrase_19": "Could I have some water, please?",
+    "restaurant_phrase_20": "Could I have some napkins, please?",
+    "restaurant_phrase_21": "Could I have some more side dishes, please?",
+    "restaurant_phrase_22": "Where is the restroom?",
+    "restaurant_phrase_23": "I’d like to pay, please.",
+    "restaurant_phrase_24": "Can I pay by card?",
+    "restaurant_phrase_25": "Could I have a receipt, please?",
+    "restaurant_phrase_26": "Thank you for the meal.",
+    "restaurant_phrase_27": "Thank you.",
+    "restaurant_phrase_28": "Useful Korean for your restaurant visit.",
+    "party_count": "We’re a party of {count}.",
+    "people_count": "{count} people",
+    "guide_offline_note": "Common restaurant expressions. Meanings are available offline.",
+    "guide_reply": "You can say",
+    "guide_staff": "Staff asks",
+    "guide_you": "You say",
+    "guide_party": "Party size",
+    "guide_alternative": "You may also hear:",
+    "comparison_0": "Enter through the entrance; leave through the exit.",
+    "comparison_1": "Board at the boarding area; get off at the alighting area.",
+    "comparison_2": "Pay before using the service for 선불; pay afterwards for 후불.",
+    "comparison_3": "Smoking is prohibited in 금연구역 and permitted in designated 흡연구역.",
+    "comparison_4": "영업 중 means open; 영업 종료 means business has ended for the day.",
+    "comparison_5": "운행 종료 refers to transport services; 영업 종료 refers to a business.",
+    "comparison_6": "오늘 휴무 means closed today. 임시휴무 means a temporary closure of unspecified duration.",
+    "comparison_7": "A break is a pause during business hours; closing ends business for the day.",
+    "comparison_8": "품절 means an item is sold out; 재료 소진 specifically means ingredients have run out.",
+    "comparison_9": "출입금지 prohibits entry; 관계자 외 출입금지 allows authorized personnel only.",
+    "comparison_10": "환전 exchanges currency; 환승 transfers between transport services or lines.",
+    "comparison_11": "출구 is a general exit; 비상구 is an emergency escape exit.",
+    "comparison_12": "은행 is a bank; 현금인출기 is a cash machine.",
+    "comparison_13": "출입구 can serve entry and exit; 입구 refers specifically to an entrance.",
+    "comparison_opposites": "Opposite meanings",
+    "comparison_opposite_similar": "Opposites · Similar spelling",
+    "comparison_payment": "Similar spelling · Payment timing",
+    "comparison_notice": "Similar spelling · Opposite instructions",
+    "comparison_subject": "Similar spelling · Different uses",
+    "comparison_similar": "Similar meanings",
+    "comparison_resume": "Similar situations · Resuming service",
+    "comparison_stock": "Similar meanings · Why it is sold out",
+    "comparison_access": "Similar spelling · Who may enter",
+    "comparison_spelling": "Similar spelling",
+    "comparison_situation": "Similar meanings · When to use it",
+    "comparison_facility": "Similar purpose · Place and machine",
+    "comparison_direction": "Similar spelling · Entry and exit"
+  },
+  "topicTips": {
+    "food": "Check the menu and ordering instructions. If a dish is spicy or portions are unclear, ask before ordering.",
+    "shops": "Check the price, payment options and any purchase limits before paying.",
+    "transport": "Follow the route and destination shown on the sign. Confirm the line, platform or direction before boarding.",
+    "places": "Check opening hours and which services are available; signs may describe the place, not confirm it is open now.",
+    "notices": "Read who the notice applies to and when it takes effect. If unclear, ask staff before proceeding.",
+    "brands": "Brand names are written in Korean pronunciation. Check the storefront or menu to see what the branch offers."
+  },
+  "contextTemplate": "This Korean sign means “{meaning}.” It helps you recognize the place, service or instruction; check nearby details before acting.",
+  "signs": {
+    "pharmacy-word": {
+      "meaning": "Pharmacy",
+      "tip": "Tell the pharmacist your symptoms, when they started, any medicines you take and drug allergies. Ask how to take the medicine.",
+      "context": "A place to buy medicine and ask a pharmacist about its use. It is different from a medical clinic (의원).",
+      "phrase": "How should I take this medicine?"
+    },
+    "exchange-word": {
+      "meaning": "Currency exchange",
+      "tip": "Ask about the exchange rate, fees and required documents. Confirm what the displayed buying and selling rates refer to.",
+      "context": "Changing money from one currency to another. On a sign, it indicates a currency exchange counter.",
+      "phrase": "Can I exchange this for Korean won?"
+    },
+    "entrance-word": {
+      "meaning": "Entrance / exit",
+      "tip": "Match the station exit number with your map; different exits lead to different streets.",
+      "context": "A passage used to enter or leave. The word combines entrance and exit."
+    },
+    "no-smoking": {
+      "meaning": "No smoking",
+      "tip": "Look for a designated smoking area. Fine amounts in sample photos may be out of date.",
+      "context": "Smoking is prohibited in this area."
+    },
+    "pull-door": {
+      "meaning": "Pull to open",
+      "tip": "Pull the handle gently toward you. Check separate instructions for automatic or locked doors.",
+      "context": "Pull the door toward yourself to open it. 미세요 means push."
+    },
+    "sold-out": {
+      "meaning": "Sold out",
+      "tip": "Only a particular item, size or color may be sold out. Ask when it will be restocked.",
+      "context": "An item is currently out of stock; this does not mean the whole shop is closed.",
+      "phrase": "When will it be back in stock?"
+    },
+    "smoking-area": {
+      "meaning": "Smoking area",
+      "tip": "Stay within the marked area and follow posted instructions; the surrounding area is not necessarily open to smoking.",
+      "context": "A designated place where smoking is permitted."
+    },
+    "bank-word": {
+      "meaning": "Bank",
+      "tip": "Explain the service you need before taking a queue ticket. For currency exchange, ask which identification is required.",
+      "context": "A place for deposits, withdrawals and transfers. Counter service differs from using an ATM.",
+      "phrase": "I'd like to exchange money for Korean won. Do I need to take a queue ticket?"
+    },
+    "rest-area": {
+      "meaning": "Highway service area",
+      "tip": "Check your order number and pickup counter. If traveling by bus, remember the bus location and departure time.",
+      "context": "A place to rest during a journey, often with restrooms and food, commonly seen along roads.",
+      "phrase": "Where do I pick up my food?"
+    },
+    "line-four": {
+      "meaning": "Line 4",
+      "tip": "Check the destination and next station as well as the line number to avoid the opposite direction.",
+      "context": "Subway Line 4, pronounced 사호선. It is not exit number 4."
+    },
+    "takeout": {
+      "meaning": "Takeout available",
+      "tip": "Say whether you want takeaway or dine-in when ordering. Ask whether your chosen item can be packed to go.",
+      "context": "Food can be taken away. 포장 refers to packing food to go.",
+      "phrase": "To go, please."
+    },
+    "exit": {
+      "meaning": "Exit",
+      "tip": "Check the arrow and exit number. Stations may also use 나가는 곳 for an exit.",
+      "context": "A passage leading outside a building or station. An entrance is 입구.",
+      "phrase": "Where is Exit 3?"
+    },
+    "laundry": {
+      "meaning": "Laundry / dry cleaner",
+      "tip": "Point out stains and show the care label. Agree on a pickup date and keep the collection slip.",
+      "context": "A shop where you leave clothes or bedding for cleaning, unlike a self-service laundromat.",
+      "phrase": "Can you remove this stain too?"
+    },
+    "open": {
+      "meaning": "Open",
+      "tip": "The last order time may be earlier than closing. An old sign photo does not confirm that the shop is open now.",
+      "context": "The shop is serving customers. 영업 종료 means business has finished.",
+      "phrase": "Can I order now?"
+    },
+    "restroom": {
+      "meaning": "Restroom",
+      "tip": "Check occupied/vacant indicators. For a café restroom code, look on the receipt or ask staff.",
+      "context": "A restroom; signs may also indicate men or women.",
+      "phrase": "Does the restroom have an access code?"
+    },
+    "repairs": {
+      "meaning": "Clothing alterations",
+      "tip": "For hemming, ask staff to mark the length while you wear the garment. Agree on the alteration and pickup date.",
+      "context": "Altering or repairing clothes, such as adjusting the length or size.",
+      "phrase": "Please shorten it to this length."
+    },
+    "snacks": {
+      "meaning": "Korean snack-food restaurant",
+      "tip": "Check whether the price is per roll, plate or serving. Ask about spiciness before ordering.",
+      "context": "A category of casual Korean food such as tteokbokki and gimbap, not a single dish.",
+      "phrase": "Is the tteokbokki very spicy?"
+    },
+    "elevator": {
+      "meaning": "Elevator",
+      "tip": "Let passengers out first, then board. Check the floor and direction indicators.",
+      "context": "A lift between floors, different from an escalator."
+    },
+    "closed": {
+      "meaning": "Closed today",
+      "tip": "Check the next opening day. A regular closing day may be marked 정기휴무.",
+      "context": "The shop is closed today, not permanently out of business (폐업)."
+    },
+    "cash": {
+      "meaning": "Cash payment",
+      "tip": "The words 현금 결제 alone do not mean cards are refused. Ask before ordering if your payment method matters.",
+      "context": "Payment with banknotes or coins; the phrase does not describe card payment.",
+      "phrase": "Can I pay by card too?"
+    },
+    "entrance-sign": {
+      "meaning": "Entrance",
+      "tip": "Follow the arrow, but also check restrictions such as opening hours or no-entry notices.",
+      "context": "A passage into a building or space; the opposite is 출구, exit."
+    },
+    "transfer-sign": {
+      "meaning": "Transfer",
+      "tip": "Follow transfer signs for the right line and direction rather than leaving through an exit.",
+      "context": "Changing to another transport line or vehicle; station signs show the transfer route.",
+      "phrase": "Which way do I go to transfer to Line 2?"
+    },
+    "boarding-sign": {
+      "meaning": "Boarding area",
+      "tip": "Check the platform, route, destination and departure time; several routes may use the same stop.",
+      "context": "The place to get on a bus or train. 승차 has a similar meaning."
+    },
+    "alighting-sign": {
+      "meaning": "Alighting area",
+      "tip": "Distinguish it from the boarding area and leave space for passengers getting off.",
+      "context": "The place to get off a bus or train. 하차 is another word for getting off."
+    },
+    "ticket-office-sign": {
+      "meaning": "Ticket office",
+      "tip": "Give your destination, date, time and party size. Check these and the seat number on the ticket before leaving.",
+      "context": "A counter selling travel or admission tickets; ticket machines may also be nearby.",
+      "phrase": "One ticket to Busan for today, please."
+    },
+    "last-train-sign": {
+      "meaning": "Last departure",
+      "tip": "Check whether the last service reaches your stop. If changing lines, check the connecting line's last service too.",
+      "context": "The final service of the day for that route or direction. 첫차 is the first service."
+    },
+    "service-ended-sign": {
+      "meaning": "Service ended",
+      "tip": "Check which route or direction has stopped, and look for alternative travel and next-service information.",
+      "context": "Transport services have stopped running; this is distinct from a shop closing."
+    },
+    "business-closed-sign": {
+      "meaning": "Closed for the day",
+      "tip": "Lights may still be on while staff clean up. Check the posted hours for the next opening time.",
+      "context": "Business has ended for the day; it does not mean permanent closure."
+    },
+    "break-time-sign": {
+      "meaning": "Break time",
+      "context": "A pause in orders or admission during business hours, not a full day off.",
+      "tip": "Check when service resumes and whether there is a separate last-order time.",
+      "phrase": "What time can I start ordering again?"
+    },
+    "prepay-sign": {
+      "meaning": "Pay in advance",
+      "context": "Pay before receiving food or service; the opposite is 후불.",
+      "tip": "Check whether to pay at the counter or kiosk first; keep your receipt or order number until pickup."
+    },
+    "postpay-sign": {
+      "meaning": "Pay after service",
+      "context": "Pay after your meal or service; the opposite is 선불.",
+      "tip": "Before leaving, check whether payment is at the table or checkout counter.",
+      "phrase": "I'd like to pay, please."
+    },
+    "self-service-sign": {
+      "meaning": "Self-service counter",
+      "context": "A counter where customers help themselves to water, side dishes or utensils, depending on the shop.",
+      "tip": "Check what is provided, take only what you need and ask about any extra charge."
+    },
+    "unmanned-sign": {
+      "meaning": "Unstaffed / self-service",
+      "tip": "If checkout uses barcodes, scan each item and check quantities. Confirm payment is complete before leaving.",
+      "context": "Use the machines or posted instructions without on-site staff; it does not mean free of charge.",
+      "phrase": "The barcode won't scan."
+    },
+    "no-entry-sign": {
+      "meaning": "No entry",
+      "tip": "Do not enter the marked area. Ask staff for another route if you are lost.",
+      "context": "Do not enter this area; it is not a public entrance."
+    },
+    "staff-only-sign": {
+      "meaning": "Authorized personnel only",
+      "context": "Only staff and other authorized people may enter.",
+      "tip": "An open door is not permission to enter. Ask staff where the restroom or exit is."
+    },
+    "no-outside-food-sign": {
+      "meaning": "No outside food",
+      "tip": "Check the rule before entering. Ask whether drinks brought from elsewhere are also included.",
+      "context": "Food bought or prepared elsewhere may not be brought inside.",
+      "phrase": "Am I not allowed to bring this drink in either?"
+    },
+    "remove-shoes-sign": {
+      "meaning": "Please remove your shoes before entering",
+      "context": "A polite request to take off your shoes before entering.",
+      "tip": "Look for the shoe rack and check where any provided indoor slippers may be worn."
+    },
+    "platform-sign": {
+      "meaning": "Platform",
+      "tip": "Check the platform number and destination. Wait behind the safety line.",
+      "context": "A place to wait for, board or get off a train. It may also be labeled 타는 곳."
+    },
+    "express-sign": {
+      "meaning": "Express train",
+      "tip": "Check that the train stops at your destination; trains on the same line may stop at different stations.",
+      "context": "A train that skips some stations, unlike an all-stops service."
+    },
+    "card-recharge-sign": {
+      "meaning": "Transit card top-up",
+      "tip": "Place your card on the reader and follow the payment instructions. Check the new balance and retrieve the card.",
+      "context": "Adding money to an existing transit card, not buying a new one.",
+      "phrase": "Please top it up by 10,000 won."
+    },
+    "taxi-stand-sign": {
+      "meaning": "Taxi stand",
+      "tip": "Follow the queue and show the driver your destination's Korean name or address.",
+      "context": "A designated place to wait for and board taxis, not a bus stop."
+    },
+    "ingredients-sold-out-sign": {
+      "meaning": "Out of ingredients",
+      "context": "Prepared ingredients have run out, so some or all dishes can no longer be made.",
+      "tip": "Ask which dishes are still available. The notice may cover one dish or lead to an early closing.",
+      "phrase": "Is there anything I can still order?"
+    },
+    "waitlist-sign": {
+      "meaning": "Join the waitlist",
+      "tip": "Check how to register your party size and receive a call. Ask before leaving the waiting area.",
+      "context": "Register to be called when a table becomes available; registration does not mean immediate entry.",
+      "phrase": "I'd like to join the waiting list for two people."
+    },
+    "one-menu-sign": {
+      "meaning": "One menu item per person",
+      "context": "Each person is asked to order a menu item, not just one item for the whole table.",
+      "tip": "Ask whether drinks or sets count toward the rule, especially if sharing food."
+    },
+    "self-water-sign": {
+      "meaning": "Help yourself to water",
+      "tip": "Look for cups and a water dispenser or jug. Follow any cup-return instructions.",
+      "context": "Customers fetch their own drinking water instead of waiting for staff.",
+      "phrase": "Where can I get water?"
+    },
+    "checkout-sign": {
+      "meaning": "Checkout counter",
+      "tip": "Follow the payment queue and keep the receipt in case you need to ask about an exchange or refund.",
+      "context": "The place to pay for goods or food; it may be separate from the ordering counter.",
+      "phrase": "Could I have a receipt, please?"
+    },
+    "tax-free-sign": {
+      "meaning": "Tax-free / tax refund information",
+      "tip": "A sign alone does not establish eligibility. Confirm conditions, documents and refund procedures with the shop and official guidance.",
+      "context": "Information about tax-exempt sales or tax refunds. Duty Free and Tax Refund may involve different procedures.",
+      "phrase": "Can I get a tax refund?"
+    },
+    "atm-sign": {
+      "meaning": "ATM / cash machine",
+      "tip": "Check accepted cards and fees. Retrieve your card and cash and make sure the transaction has ended.",
+      "context": "A machine for withdrawing cash using an account or card, also labeled ATM."
+    },
+    "emergency-exit-sign": {
+      "meaning": "Emergency exit",
+      "tip": "Locate the arrows and escape route in advance. Keep the exit clear and follow on-site instructions in an emergency.",
+      "context": "An escape exit for emergencies such as fire; it may differ from the usual exit."
+    },
+    "slippery-sign": {
+      "meaning": "Caution: slippery floor",
+      "tip": "Walk slowly with shorter steps, avoid sudden turns and use the handrail on stairs.",
+      "context": "The floor may be wet or slippery and cause a fall."
+    },
+    "temporarily-closed-sign": {
+      "meaning": "Temporarily closed",
+      "tip": "Check the reopening date or closure period. If none is shown, contact the shop before visiting.",
+      "context": "An exceptional temporary closure, not a permanent shutdown."
+    },
+    "storage-lockers-sign": {
+      "meaning": "Storage lockers",
+      "tip": "Check that your bag fits before paying. Record the location and locker number, and keep the code or claim slip private.",
+      "context": "Lockers for storing bags or belongings temporarily; different from leaving them with an attendant.",
+      "phrase": "Is there a locker large enough for a suitcase?"
+    },
+    "brand-starbucks-word": {
+      "meaning": "Starbucks · coffee shop",
+      "tip": "Order the drink, size and iced or hot option together. Point to a cup if the size names are unfamiliar.",
+      "context": "Starbucks · coffee shop",
+      "phrase": "An iced Americano in this size, please."
+    },
+    "brand-ediya-word": {
+      "meaning": "Ediya Coffee · coffee shop",
+      "tip": "For iced drinks say 아이스; for hot drinks say 따뜻하게. Check which options are available for your drink.",
+      "context": "Ediya Coffee · coffee shop",
+      "phrase": "I'd like it hot, please."
+    },
+    "brand-compose-word": {
+      "meaning": "Compose Coffee · coffee shop",
+      "tip": "Choose iced or hot and check that extra espresso shots or syrup changes appear correctly on the order.",
+      "context": "Compose Coffee · coffee shop",
+      "phrase": "No syrup, please."
+    },
+    "brand-paik-word": {
+      "meaning": "Paik's Coffee · coffee shop",
+      "tip": "Keep your order number until you collect the drink. The pickup area may be marked 픽업.",
+      "context": "Paik's Coffee · coffee shop",
+      "phrase": "Where do I pick up the drink I ordered?"
+    },
+    "brand-touslesjours-word": {
+      "meaning": "Tous les Jours · bakery",
+      "tip": "Check the price per item and whether you should pick up bread using the provided tray and tongs.",
+      "context": "Tous les Jours · bakery",
+      "phrase": "One of these, please."
+    },
+    "brand-subway-word": {
+      "meaning": "Subway · sandwich shop",
+      "tip": "You may be asked to choose bread, vegetables and sauce. To omit an ingredient, say its name followed by 빼 주세요.",
+      "context": "Subway · sandwich shop",
+      "phrase": "No onions, please."
+    },
+    "brand-mcdonalds-word": {
+      "meaning": "McDonald's · burger restaurant",
+      "tip": "단품 means an individual item; 세트 means a meal combo. Check what the combo includes and choose a drink.",
+      "context": "McDonald's · burger restaurant",
+      "phrase": "Make it a meal, please."
+    },
+    "brand-lotteria-word": {
+      "meaning": "Lotteria · burger restaurant",
+      "tip": "Check whether your order is takeaway or dine-in and watch for your order number at pickup.",
+      "context": "Lotteria · burger restaurant",
+      "phrase": "I'll eat here."
+    },
+    "brand-seveneleven-word": {
+      "meaning": "7-Eleven · convenience store",
+      "tip": "For a ready meal, check package heating instructions and the store's microwave rules. Ask for cutlery if needed.",
+      "context": "7-Eleven · convenience store",
+      "phrase": "Could I have chopsticks too, please?"
+    },
+    "brand-oliveyoung-word": {
+      "meaning": "Olive Young · beauty and health store",
+      "tip": "Match the shade number and product size to the item you tested before buying.",
+      "context": "Olive Young · beauty and health store",
+      "phrase": "I'd like this shade number, please."
+    },
+    "brand-daiso-word": {
+      "meaning": "Daiso · household goods store",
+      "tip": "Check the size and specifications of travel accessories; match a charging cable's connector to your phone.",
+      "context": "Daiso · household goods store",
+      "phrase": "Do you have a cable that works with this phone?"
+    },
+    "brand-cu-word": {
+      "meaning": "CU · convenience store",
+      "tip": "1+1 means buy one eligible promotional item and get one more. Check which items and combinations qualify.",
+      "context": "CU · convenience store",
+      "phrase": "Are these two items included in the buy-one-get-one-free offer too?"
+    },
+    "brand-gs25-word": {
+      "meaning": "GS25 · convenience store",
+      "tip": "For cup noodles, find the hot-water station and ask whether eating inside is allowed.",
+      "context": "GS25 · convenience store",
+      "phrase": "May I eat cup noodles here?"
+    },
+    "brand-uniqlo-word": {
+      "meaning": "Uniqlo · clothing store",
+      "tip": "Check the size and fit. Fitting rooms may be labeled 피팅룸 or 탈의실.",
+      "context": "Uniqlo · clothing store",
+      "phrase": "May I try it on?"
+    },
+    "brand-megacoffee-word": {
+      "meaning": "Mega MGC Coffee · coffee shop",
+      "tip": "If a drink is called a latte, check whether it contains milk. Ask before ordering about milk or syrup substitutions.",
+      "context": "Mega MGC Coffee · coffee shop",
+      "phrase": "Does this drink contain milk?"
+    },
+    "brand-parisbaguette-word": {
+      "meaning": "Paris Baguette · bakery",
+      "tip": "Check the price per loaf or bag and whether the bread is sliced; ask at checkout if slicing is available.",
+      "context": "Paris Baguette · bakery",
+      "phrase": "Could you slice this bread for me?"
+    },
+    "last-order-sign": {
+      "meaning": "Last order",
+      "context": "The final time for placing an order before closing.",
+      "tip": "Check the last-order time separately from closing time.",
+      "phrase": "Can I order now?"
+    },
+    "order-here-sign": {
+      "meaning": "Order here",
+      "context": "The counter or machine where you place your order.",
+      "tip": "After ordering, check the order number and pickup location.",
+      "phrase": "Do I order here?"
+    },
+    "food-pickup-sign": {
+      "meaning": "Food pickup",
+      "context": "Collect your prepared food here, rather than at the ordering or return counter.",
+      "tip": "Match the called number to your receipt before taking food.",
+      "phrase": "Is this my order number?"
+    },
+    "tray-return-sign": {
+      "meaning": "Tray return",
+      "context": "Return used dishes or trays to this area.",
+      "tip": "Follow the instructions for separating leftovers, rubbish and dishes.",
+      "phrase": "Should I leave the tray here?"
+    },
+    "additional-order-sign": {
+      "meaning": "Additional orders",
+      "context": "Ordering more food or drinks after your first order.",
+      "tip": "Check how to order again and whether payment is separate.",
+      "phrase": "One more of this dish, please."
+    },
+    "reserved-seat-sign": {
+      "meaning": "Reserved seat",
+      "context": "A seat or table already reserved for another guest.",
+      "tip": "Ask staff before using an empty table with this sign.",
+      "phrase": "May I sit here?"
+    },
+    "card-payment-sign": {
+      "meaning": "Card payments accepted",
+      "context": "The shop accepts card payments instead of cash.",
+      "tip": "Ask separately about foreign-issued cards and your payment method.",
+      "phrase": "Do you accept cards issued outside Korea?"
+    },
+    "exchange-refund-sign": {
+      "meaning": "Exchanges and refunds",
+      "context": "Exchanging a purchased item or getting your payment back.",
+      "tip": "Check time limits and item conditions, and keep the receipt and packaging.",
+      "phrase": "What are the conditions for exchanges or refunds?"
+    },
+    "discount-sign": {
+      "meaning": "Discount",
+      "context": "An item is being sold below its usual marked price.",
+      "tip": "Check eligible items, membership conditions and the final price.",
+      "phrase": "Is this item on sale too?"
+    },
+    "bag-fee-sign": {
+      "meaning": "Bags cost extra",
+      "context": "A shopping bag costs extra.",
+      "tip": "Say whether you need a bag and ask its price before paying.",
+      "phrase": "How much is a bag?"
+    },
+    "bus-stop-sign": {
+      "meaning": "Bus stop",
+      "context": "A designated place for boarding and leaving buses.",
+      "tip": "Check the route number and direction; stops with the same name may be across the road.",
+      "phrase": "Does this bus go to Seoul Station?"
+    },
+    "airport-railroad-sign": {
+      "meaning": "Airport Railroad",
+      "context": "A railway connecting the airport and the city.",
+      "tip": "Check train type, stops and fare; regular and express services can differ.",
+      "phrase": "Does this train go to Incheon Airport?"
+    },
+    "first-train-sign": {
+      "meaning": "First service",
+      "context": "The first service of the day on a route or in a direction, opposite to the last service.",
+      "tip": "Check your station, direction and travel date in the timetable.",
+      "phrase": "What time is the first service?"
+    },
+    "local-train-sign": {
+      "meaning": "Regular train",
+      "context": "A regular service distinguished from an express or nonstop service; its stops depend on the line.",
+      "tip": "Do not assume it stops at every station; confirm your destination.",
+      "phrase": "Does this train stop at Hongik University Station?"
+    },
+    "ticket-machine-sign": {
+      "meaning": "Ticket vending machine",
+      "context": "A machine for buying travel tickets without using a staffed counter.",
+      "tip": "Check destination, passenger count and payment, then collect tickets and change.",
+      "phrase": "Can I buy a ticket here?"
+    },
+    "tourist-information-sign": {
+      "meaning": "Tourist information center",
+      "context": "A place to ask for sightseeing and travel information.",
+      "tip": "Ask about maps or transport; opening hours and supported languages vary.",
+      "phrase": "Could I have a tourist map of this area?"
+    },
+    "customer-service-sign": {
+      "meaning": "Customer service center",
+      "context": "A place to ask about using the facility or shop and report problems.",
+      "tip": "Bring purchase details or the item, and ask which services this counter handles.",
+      "phrase": "Where can I get help with this issue?"
+    },
+    "post-office-sign": {
+      "meaning": "Post office",
+      "context": "A place for sending letters and parcels.",
+      "tip": "Ask about destination country, contents, packaging, charges and counter hours.",
+      "phrase": "Can I send this parcel overseas?"
+    },
+    "hospital-sign": {
+      "meaning": "Hospital",
+      "context": "A medical institution for receiving care from clinicians, different from a pharmacy.",
+      "tip": "Check the department, reception hours, identification and available language assistance.",
+      "phrase": "Where do I register to see a doctor?"
+    },
+    "emergency-room-sign": {
+      "meaning": "Emergency department",
+      "context": "A medical area treating urgent patient conditions.",
+      "tip": "The entrance may differ from regular outpatient care; follow staff instructions at reception.",
+      "phrase": "Where is the emergency room entrance?"
+    },
+    "police-station-sign": {
+      "meaning": "Police station",
+      "context": "A place for reporting incidents and seeking police assistance.",
+      "tip": "Prepare what happened and where, and ask which desk handles your enquiry.",
+      "phrase": "Where do I go to report a lost item?"
+    },
+    "lost-property-sign": {
+      "meaning": "Lost property office",
+      "context": "An office for enquiries about lost or found belongings.",
+      "tip": "Describe the item and when and where it was lost; ask how to confirm ownership.",
+      "phrase": "Has anyone handed in a black bag?"
+    },
+    "information-desk-sign": {
+      "meaning": "Information desk",
+      "context": "A counter for finding places or learning how to use a building.",
+      "tip": "Show the place name and confirm the floor and route.",
+      "phrase": "What floor is the restroom on?"
+    },
+    "coin-laundry-sign": {
+      "meaning": "Self-service laundromat",
+      "context": "A shop where customers operate washing machines and dryers themselves.",
+      "tip": "Check machine capacity, price, payment and whether detergent is included.",
+      "phrase": "Is detergent added automatically?"
+    },
+    "push-door-sign": {
+      "meaning": "Push to open",
+      "context": "Push the door away from yourself to open it, the opposite of pulling.",
+      "tip": "Push gently and check separate instructions for automatic or locked doors.",
+      "phrase": "Do I push this door to open it?"
+    },
+    "construction-sign": {
+      "meaning": "Construction in progress",
+      "context": "Building or repair work is taking place.",
+      "tip": "Stay outside barriers and follow the temporary route or detour signs.",
+      "phrase": "Where is the alternative passage?"
+    },
+    "no-photography-sign": {
+      "meaning": "No photography",
+      "context": "Taking photos or recording video is prohibited here.",
+      "tip": "Check the area covered by the notice and ask staff if unsure.",
+      "phrase": "May I take photos here?"
+    },
+    "regular-closing-sign": {
+      "meaning": "Regular closing day",
+      "context": "A scheduled, repeating day off, unlike an exceptional temporary closure.",
+      "tip": "Check which weekday or week the closure applies to before visiting.",
+      "phrase": "Are you closed every Monday?"
+    },
+    "opening-hours-sign": {
+      "meaning": "Hours of use",
+      "context": "The times during which a facility or service may be used.",
+      "tip": "Check last admission, closing time and any weekday or holiday differences.",
+      "phrase": "Until what time can I use this facility?"
+    },
+    "reservation-required-sign": {
+      "meaning": "Reservation required",
+      "context": "You must book before visiting or using the service.",
+      "tip": "Check booking method, party size, date, time and change or cancellation terms.",
+      "phrase": "How do I make a reservation?"
+    },
+    "receipt-sign": {
+      "meaning": "Receipt",
+      "context": "A record showing that you paid for goods or services, usually listing the items and amounts.",
+      "tip": "Check the items and total, and keep it in case you need to ask about an exchange or refund.",
+      "phrase": "Could I have a receipt, please?"
+    },
+    "one-way-sign": {
+      "meaning": "One-way traffic",
+      "context": "Vehicles may travel along this road only in the direction shown by the arrow.",
+      "tip": "When driving or cycling, check the arrow and signs on site. Look both ways before crossing, even on a one-way street.",
+      "phrase": "Is this a one-way street?"
+    }
+  }
+}

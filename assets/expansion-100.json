@@ -1,0 +1,1658 @@
+{
+  "version": 3,
+  "goal": 100,
+  "excluded": "편의점",
+  "replacement": "고객센터",
+  "cards": [
+    {
+      "cardId": "last-order-sign",
+      "word": "라스트 오더",
+      "category": "food",
+      "reading": "ra-seu-teu o-deo",
+      "en": "Last order",
+      "context": "영업이 끝나기 전에 마지막으로 주문을 받는 시각을 뜻해요.",
+      "tip": "문을 닫는 시간과 마지막 주문 시간은 다를 수 있어요. 방문 전에 주문 마감 시각을 확인하세요.",
+      "phrase": "지금 주문할 수 있나요?",
+      "quiz": "아직 가게는 열려 있지만 [빈칸] 시간이 지나서 음식을 주문하지 못했어요.",
+      "meanings": {
+        "en": "Last order",
+        "ja": "ラストオーダー",
+        "zh-CN": "最后点单",
+        "zh-TW": "最後點餐",
+        "vi": "Giờ nhận đơn cuối"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-last-order.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary realistic smartphone photograph of a Korean sign, for a reading app. A modest Korean restaurant entrance window, slightly faded cream paper notice in dark black Hangul, warm interior glimpsed beyond glass. Exact sign text verbatim: \"라스트 오더\". Correct large legible Hangul, ONLY this readable text, no English. Strict straight-on frontal eye-level view, no tilted perspective. Entire sign visible near center, text occupies about 60% of image width within x=.18..82 y=.32..58. Landscape 4:3 composition. Real paper/acrylic material texture, natural everyday ambient lighting, small scratches and authentic wear, believable shop surroundings. No people, logos, watermark, collage, overlay caption, illustration, CGI, artificial glossy perfection, fake bokeh or cinematic grade. A fictional learning example, not an existing business."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Last order",
+          "context": "The final time for placing an order before closing.",
+          "tip": "Check the last-order time separately from closing time."
+        },
+        "ja": {
+          "meaning": "ラストオーダー",
+          "context": "閉店前に注文を受け付ける最後の時刻です。",
+          "tip": "閉店時刻とは別にラストオーダーを確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "最后点单",
+          "context": "关门前最后接受点单的时间。",
+          "tip": "最后点单时间和关门时间可能不同，请分别确认。"
+        },
+        "zh-TW": {
+          "meaning": "最後點餐",
+          "context": "打烊前最後接受點餐的時間。",
+          "tip": "最後點餐時間與打烊時間可能不同，請分別確認。"
+        },
+        "vi": {
+          "meaning": "Giờ nhận đơn cuối",
+          "context": "Thời điểm cuối nhận đơn trước khi đóng cửa.",
+          "tip": "Kiểm tra giờ nhận đơn cuối riêng với giờ đóng cửa."
+        }
+      }
+    },
+    {
+      "cardId": "order-here-sign",
+      "word": "주문하는 곳",
+      "category": "food",
+      "reading": "ju-mun-ha-neun got",
+      "en": "Order here",
+      "context": "원하는 음식이나 음료를 직원에게 말하거나 주문 기기를 이용하는 곳이에요.",
+      "tip": "주문 줄과 음식을 받는 줄이 다를 수 있어요. 주문 후에는 주문 번호와 받는 위치를 확인하세요.",
+      "phrase": "여기서 주문하면 되나요?",
+      "quiz": "메뉴를 고른 뒤 [빈칸] 안내판이 있는 카운터로 갔어요.",
+      "meanings": {
+        "en": "Order here",
+        "ja": "注文はこちら",
+        "zh-CN": "点单处",
+        "zh-TW": "點餐處",
+        "vi": "Nơi gọi món"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-order-here.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary realistic smartphone photograph of a Korean sign, for a reading app. A small Korean cafe ordering counter, a navy acrylic sign fixed to worn wood, espresso equipment subtly in background. Exact sign text verbatim: \"주문하는 곳\". Correct large legible Hangul, ONLY this readable text, no English. Strict straight-on frontal eye-level view, no tilted perspective. Entire sign visible near center, text occupies about 60% of image width within x=.18..82 y=.32..58. Landscape 4:3 composition. Real paper/acrylic material texture, natural everyday ambient lighting, small scratches and authentic wear, believable shop surroundings. No people, logos, watermark, collage, overlay caption, illustration, CGI, artificial glossy perfection, fake bokeh or cinematic grade. A fictional learning example, not an existing business."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Order here",
+          "context": "The counter or machine where you place your order.",
+          "tip": "After ordering, check the order number and pickup location."
+        },
+        "ja": {
+          "meaning": "注文はこちら",
+          "context": "料理や飲み物を注文するカウンターや機械の場所です。",
+          "tip": "注文後は番号と受取場所を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "点单处",
+          "context": "向工作人员或机器点餐的地方。",
+          "tip": "点餐后核对订单号和取餐位置。"
+        },
+        "zh-TW": {
+          "meaning": "點餐處",
+          "context": "向工作人員或機器點餐的地方。",
+          "tip": "點餐後核對訂單號碼與取餐位置。"
+        },
+        "vi": {
+          "meaning": "Nơi gọi món",
+          "context": "Nơi gọi món với nhân viên hoặc máy đặt món.",
+          "tip": "Sau khi gọi, kiểm tra số đơn và nơi nhận món."
+        }
+      }
+    },
+    {
+      "cardId": "food-pickup-sign",
+      "word": "음식 받는 곳",
+      "category": "food",
+      "reading": "eum-sik ban-neun got",
+      "en": "Food pickup",
+      "context": "주문한 음식이 준비되면 찾아가는 곳이에요. 주문하거나 반납하는 곳과 구분해요.",
+      "tip": "호출된 주문 번호가 내 번호와 같은지 먼저 확인하세요. 다른 사람의 음식은 가져가지 않아요.",
+      "phrase": "제 주문 번호가 맞나요?",
+      "quiz": "주문 번호가 불리자 [빈칸] 안내판 아래에서 요리를 가져왔어요.",
+      "meanings": {
+        "en": "Food pickup",
+        "ja": "料理の受取口",
+        "zh-CN": "取餐处",
+        "zh-TW": "取餐處",
+        "vi": "Nơi nhận món"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-food-pickup.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary realistic smartphone photograph of a Korean sign, for a reading app. A casual Korean food-court pickup counter, a green rectangular overhead sign, stainless steel pass and trays below. Exact sign text verbatim: \"음식 받는 곳\". Correct large legible Hangul, ONLY this readable text, no English. Strict straight-on frontal eye-level view, no tilted perspective. Entire sign visible near center, text occupies about 60% of image width within x=.18..82 y=.32..58. Landscape 4:3 composition. Real paper/acrylic material texture, natural everyday ambient lighting, small scratches and authentic wear, believable shop surroundings. No people, logos, watermark, collage, overlay caption, illustration, CGI, artificial glossy perfection, fake bokeh or cinematic grade. A fictional learning example, not an existing business."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Food pickup",
+          "context": "Collect your prepared food here, rather than at the ordering or return counter.",
+          "tip": "Match the called number to your receipt before taking food."
+        },
+        "ja": {
+          "meaning": "料理の受取口",
+          "context": "注文した料理を受け取る場所です。注文口や返却口とは別です。",
+          "tip": "呼ばれた番号とレシートを照合してから受け取りましょう。"
+        },
+        "zh-CN": {
+          "meaning": "取餐处",
+          "context": "领取已做好的餐食，与点餐处或餐具归还处不同。",
+          "tip": "先核对叫到的号码与自己的订单，再取餐。"
+        },
+        "zh-TW": {
+          "meaning": "取餐處",
+          "context": "領取已做好的餐點，與點餐處或餐具歸還處不同。",
+          "tip": "先核對叫到的號碼與自己的訂單，再取餐。"
+        },
+        "vi": {
+          "meaning": "Nơi nhận món",
+          "context": "Nơi nhận đồ ăn đã làm xong, khác nơi gọi món hoặc trả khay.",
+          "tip": "Đối chiếu số được gọi với hóa đơn trước khi lấy món."
+        }
+      }
+    },
+    {
+      "cardId": "tray-return-sign",
+      "word": "반납하는 곳",
+      "category": "food",
+      "reading": "ban-na-pa-neun got",
+      "en": "Tray return",
+      "context": "사용한 식기나 쟁반을 돌려놓는 곳이에요.",
+      "tip": "남은 음식이나 쓰레기를 어디에 버리는지 안내를 확인하고 식기와 쟁반을 정해진 곳에 놓으세요.",
+      "phrase": "쟁반은 여기에 놓으면 되나요?",
+      "quiz": "식사를 마치고 사용한 쟁반을 [빈칸] 선반에 놓았어요.",
+      "meanings": {
+        "en": "Tray return",
+        "ja": "食器返却口",
+        "zh-CN": "餐具归还处",
+        "zh-TW": "餐具歸還處",
+        "vi": "Nơi trả khay"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-tray-return.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary realistic smartphone photograph of a Korean sign, for a reading app. A Korean casual restaurant tray-return shelf, a dark brown rectangular sign above a practical metal shelf. Exact sign text verbatim: \"반납하는 곳\". Correct large legible Hangul, ONLY this readable text, no English. Strict straight-on frontal eye-level view, no tilted perspective. Entire sign visible near center, text occupies about 60% of image width within x=.18..82 y=.32..58. Landscape 4:3 composition. Real paper/acrylic material texture, natural everyday ambient lighting, small scratches and authentic wear, believable shop surroundings. No people, logos, watermark, collage, overlay caption, illustration, CGI, artificial glossy perfection, fake bokeh or cinematic grade. A fictional learning example, not an existing business."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Tray return",
+          "context": "Return used dishes or trays to this area.",
+          "tip": "Follow the instructions for separating leftovers, rubbish and dishes."
+        },
+        "ja": {
+          "meaning": "食器返却口",
+          "context": "使い終えた食器やトレーを返す場所です。",
+          "tip": "残飯・ごみ・食器の分け方を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "餐具归还处",
+          "context": "归还用过的餐具或托盘的地方。",
+          "tip": "按现场说明分类处理剩饭、垃圾和餐具。"
+        },
+        "zh-TW": {
+          "meaning": "餐具歸還處",
+          "context": "歸還用過的餐具或托盤的地方。",
+          "tip": "依現場說明分類處理剩食、垃圾與餐具。"
+        },
+        "vi": {
+          "meaning": "Nơi trả khay",
+          "context": "Nơi trả bát đĩa hoặc khay đã dùng.",
+          "tip": "Làm theo hướng dẫn phân loại thức ăn thừa, rác và bát đĩa."
+        }
+      }
+    },
+    {
+      "cardId": "additional-order-sign",
+      "word": "추가 주문",
+      "category": "food",
+      "reading": "chu-ga ju-mun",
+      "en": "Additional orders",
+      "context": "처음 주문한 것 외에 음식이나 음료를 더 주문하는 일이에요.",
+      "tip": "직원이나 주문 기기에서 더 주문할 수 있는지 확인하세요. 처음 주문과 결제 방식이 다를 수 있어요.",
+      "phrase": "이 메뉴 하나 더 주세요.",
+      "quiz": "음식이 모자라서 만두 한 접시를 [빈칸]했어요.",
+      "meanings": {
+        "en": "Additional orders",
+        "ja": "追加注文",
+        "zh-CN": "追加点单",
+        "zh-TW": "追加點餐",
+        "vi": "Gọi thêm món"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-additional-order.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A small Korean restaurant table-order counter. A slightly worn white upright menu notice with bold dark Korean letters. Exact target text verbatim: \"추가 주문\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Additional orders",
+          "context": "Ordering more food or drinks after your first order.",
+          "tip": "Check how to order again and whether payment is separate."
+        },
+        "ja": {
+          "meaning": "追加注文",
+          "context": "最初の注文に加えて料理や飲み物を頼むことです。",
+          "tip": "追加の注文方法と会計が別かを確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "追加点单",
+          "context": "第一次点单后再加点餐食或饮料。",
+          "tip": "确认加点方式和是否需要单独付款。"
+        },
+        "zh-TW": {
+          "meaning": "追加點餐",
+          "context": "第一次點餐後再加點餐點或飲料。",
+          "tip": "確認加點方式與是否需要單獨付款。"
+        },
+        "vi": {
+          "meaning": "Gọi thêm món",
+          "context": "Gọi thêm đồ ăn hoặc đồ uống sau đơn ban đầu.",
+          "tip": "Hỏi cách gọi thêm và có thanh toán riêng không."
+        }
+      }
+    },
+    {
+      "cardId": "reserved-seat-sign",
+      "word": "예약석",
+      "category": "food",
+      "reading": "ye-yak-sseok",
+      "en": "Reserved seat",
+      "context": "다른 손님이 미리 예약해 둔 자리예요. 비어 있어도 바로 앉으면 안 될 수 있어요.",
+      "tip": "안내판이 있는 자리는 직원에게 확인한 뒤 이용하세요. 비어 있는 일반 좌석으로 안내받을 수 있어요.",
+      "phrase": "이 자리에 앉아도 되나요?",
+      "quiz": "빈 테이블이었지만 [빈칸] 표시가 있어 직원에게 다른 자리를 물었어요.",
+      "meanings": {
+        "en": "Reserved seat",
+        "ja": "予約席",
+        "zh-CN": "预订座位",
+        "zh-TW": "預訂座位",
+        "vi": "Chỗ đã đặt trước"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-reserved-seat.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A real-looking Korean restaurant wooden table with a small burgundy tent-card reserved sign, modest dining room behind. Exact target text verbatim: \"예약석\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Reserved seat",
+          "context": "A seat or table already reserved for another guest.",
+          "tip": "Ask staff before using an empty table with this sign."
+        },
+        "ja": {
+          "meaning": "予約席",
+          "context": "他のお客様が予約している席です。",
+          "tip": "空いていても表示がある席は店員に確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "预订座位",
+          "context": "其他顾客已经预订的座位。",
+          "tip": "即使座位空着，也请先询问店员能否使用。"
+        },
+        "zh-TW": {
+          "meaning": "預訂座位",
+          "context": "其他客人已經預訂的座位。",
+          "tip": "即使座位空著，也請先詢問店員能否使用。"
+        },
+        "vi": {
+          "meaning": "Chỗ đã đặt trước",
+          "context": "Chỗ ngồi hoặc bàn đã được khách khác đặt trước.",
+          "tip": "Hỏi nhân viên trước khi ngồi vào bàn trống có biển này."
+        }
+      }
+    },
+    {
+      "cardId": "card-payment-sign",
+      "word": "카드 결제 가능",
+      "category": "shops",
+      "reading": "ka-deu gyeol-jje ga-neung",
+      "en": "Card payments accepted",
+      "context": "현금 대신 카드로 값을 낼 수 있다는 안내예요.",
+      "tip": "해외 발급 카드나 특정 결제 방식의 이용 가능 여부는 별도로 확인하세요.",
+      "phrase": "해외 카드도 되나요?",
+      "quiz": "현금이 없었지만 [빈칸] 표시를 보고 카드로 물건값을 냈어요.",
+      "meanings": {
+        "en": "Card payments accepted",
+        "ja": "カード利用可",
+        "zh-CN": "可以刷卡",
+        "zh-TW": "可以刷卡",
+        "vi": "Chấp nhận thanh toán bằng thẻ"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-card-payment.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean shop glass entrance, rectangular white vinyl payment notice near the handle, normal soft daylight reflections. Exact target text verbatim: \"카드 결제 가능\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Card payments accepted",
+          "context": "The shop accepts card payments instead of cash.",
+          "tip": "Ask separately about foreign-issued cards and your payment method."
+        },
+        "ja": {
+          "meaning": "カード利用可",
+          "context": "現金の代わりにカードで支払える表示です。",
+          "tip": "海外発行カードや希望の決済方法が使えるかは別に確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "可以刷卡",
+          "context": "店铺可以接受银行卡付款。",
+          "tip": "海外发行的卡或特定支付方式是否可用需另行确认。"
+        },
+        "zh-TW": {
+          "meaning": "可以刷卡",
+          "context": "店家可以接受刷卡付款。",
+          "tip": "海外發行的卡或特定付款方式是否可用需另行確認。"
+        },
+        "vi": {
+          "meaning": "Chấp nhận thanh toán bằng thẻ",
+          "context": "Cửa hàng nhận thanh toán bằng thẻ thay cho tiền mặt.",
+          "tip": "Hỏi riêng về thẻ phát hành ở nước ngoài và cách thanh toán của bạn."
+        }
+      }
+    },
+    {
+      "cardId": "exchange-refund-sign",
+      "word": "교환·환불",
+      "category": "shops",
+      "reading": "gyo-hwan hwan-bul",
+      "en": "Exchanges and refunds",
+      "context": "산 물건을 다른 것으로 바꾸거나 낸 돈을 돌려받는 일이에요.",
+      "tip": "가능한 기간과 상품 상태 조건을 구매 전에 확인하세요. 영수증과 포장은 보관하면 좋아요.",
+      "phrase": "교환이나 환불 조건이 어떻게 되나요?",
+      "quiz": "사이즈가 맞지 않는 옷을 가져가 [빈칸] 안내를 확인했어요.",
+      "meanings": {
+        "en": "Exchanges and refunds",
+        "ja": "交換・返金",
+        "zh-CN": "换货·退款",
+        "zh-TW": "換貨・退款",
+        "vi": "Đổi hàng · Hoàn tiền"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-exchange-refund.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A small clothing shop customer counter, plain cream paper notice with bold dark Hangul, clothing shelves softly visible. Exact target text verbatim: \"교환·환불\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Exchanges and refunds",
+          "context": "Exchanging a purchased item or getting your payment back.",
+          "tip": "Check time limits and item conditions, and keep the receipt and packaging."
+        },
+        "ja": {
+          "meaning": "交換・返金",
+          "context": "購入品の交換や代金の返金を指します。",
+          "tip": "期限と商品の状態の条件を確認し、レシートと包装を保管しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "换货·退款",
+          "context": "把购买的商品换成其他商品或退回已付款项。",
+          "tip": "购买前确认期限和商品状态要求，并保存小票及包装。"
+        },
+        "zh-TW": {
+          "meaning": "換貨・退款",
+          "context": "將購買的商品換成其他商品或退回已付款項。",
+          "tip": "購買前確認期限與商品狀態要求，並保存收據及包裝。"
+        },
+        "vi": {
+          "meaning": "Đổi hàng · Hoàn tiền",
+          "context": "Đổi món hàng đã mua hoặc nhận lại tiền đã trả.",
+          "tip": "Kiểm tra thời hạn, điều kiện hàng hóa và giữ hóa đơn cùng bao bì."
+        }
+      }
+    },
+    {
+      "cardId": "discount-sign",
+      "word": "할인",
+      "category": "shops",
+      "reading": "ha-rin",
+      "en": "Discount",
+      "context": "정해진 가격에서 금액을 낮춰 판매한다는 뜻이에요.",
+      "tip": "일부 상품이나 회원만 대상일 수 있어요. 적용 조건과 최종 결제 금액을 확인하세요.",
+      "phrase": "이 상품도 할인되나요?",
+      "quiz": "정가보다 낮은 가격으로 살 수 있는 [빈칸] 상품을 골랐어요.",
+      "meanings": {
+        "en": "Discount",
+        "ja": "割引",
+        "zh-CN": "打折",
+        "zh-TW": "折扣",
+        "vi": "Giảm giá"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-discount.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A modest Korean household-goods shop window, a real red paper sale placard with white block Hangul, practical display in background. Exact target text verbatim: \"할인\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Discount",
+          "context": "An item is being sold below its usual marked price.",
+          "tip": "Check eligible items, membership conditions and the final price."
+        },
+        "ja": {
+          "meaning": "割引",
+          "context": "通常の表示価格より安く販売することです。",
+          "tip": "対象商品・会員条件・最終価格を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "打折",
+          "context": "以低于原标价的价格出售。",
+          "tip": "确认适用商品、会员条件和最终付款金额。"
+        },
+        "zh-TW": {
+          "meaning": "折扣",
+          "context": "以低於原標價的價格出售。",
+          "tip": "確認適用商品、會員條件與最終付款金額。"
+        },
+        "vi": {
+          "meaning": "Giảm giá",
+          "context": "Bán với giá thấp hơn giá thông thường đã niêm yết.",
+          "tip": "Kiểm tra mặt hàng áp dụng, điều kiện thành viên và giá cuối cùng."
+        }
+      }
+    },
+    {
+      "cardId": "bag-fee-sign",
+      "word": "봉투 유료",
+      "category": "shops",
+      "reading": "bong-tu yu-ryo",
+      "en": "Bags cost extra",
+      "context": "물건을 담는 봉투를 받으면 별도 비용이 든다는 안내예요.",
+      "tip": "봉투가 필요한지 결제할 때 말해 주세요. 개인 가방을 사용할 수 있는지도 확인하세요.",
+      "phrase": "봉투는 얼마인가요?",
+      "quiz": "장바구니를 가져오지 않아 [빈칸] 안내를 보고 봉투값을 따로 냈어요.",
+      "meanings": {
+        "en": "Bags cost extra",
+        "ja": "袋は有料",
+        "zh-CN": "购物袋收费",
+        "zh-TW": "購物袋收費",
+        "vi": "Túi tính phí"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-bag-fee.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Photorealistic frontal shop counter notice. Exact Korean text: 봉투 유료. Natural smartphone photograph, real paper texture and everyday wear, no other readable text."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Bags cost extra",
+          "context": "A shopping bag costs extra.",
+          "tip": "Say whether you need a bag and ask its price before paying."
+        },
+        "ja": {
+          "meaning": "袋は有料",
+          "context": "買い物袋には別料金がかかります。",
+          "tip": "袋が必要かを伝え、支払い前に値段を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "购物袋收费",
+          "context": "购物袋需要另外收费。",
+          "tip": "结账前说明是否需要袋子，并询问价格。"
+        },
+        "zh-TW": {
+          "meaning": "購物袋收費",
+          "context": "購物袋需要另外收費。",
+          "tip": "結帳前說明是否需要袋子，並詢問價格。"
+        },
+        "vi": {
+          "meaning": "Túi tính phí",
+          "context": "Túi đựng hàng được tính thêm phí.",
+          "tip": "Nói rõ có cần túi không và hỏi giá trước khi trả tiền."
+        }
+      }
+    },
+    {
+      "cardId": "bus-stop-sign",
+      "word": "버스 정류장",
+      "category": "transport",
+      "reading": "beo-seu jeong-nyu-jang",
+      "en": "Bus stop",
+      "context": "버스가 서고 승객이 타거나 내리는 장소예요.",
+      "tip": "같은 이름의 정류장도 도로 양쪽에 있을 수 있어요. 노선 번호와 가는 방향을 함께 확인하세요.",
+      "phrase": "이 버스가 서울역에 가나요?",
+      "quiz": "길가의 [빈칸]에서 노선 번호를 확인하고 버스를 기다렸어요.",
+      "meanings": {
+        "en": "Bus stop",
+        "ja": "バス停",
+        "zh-CN": "公交车站",
+        "zh-TW": "公車站",
+        "vi": "Trạm xe buýt"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-bus-stop.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean city bus shelter, a rectangular blue-and-white bus stop nameplate seen perfectly straight-on, street behind it. Exact target text verbatim: \"버스 정류장\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Bus stop",
+          "context": "A designated place for boarding and leaving buses.",
+          "tip": "Check the route number and direction; stops with the same name may be across the road."
+        },
+        "ja": {
+          "meaning": "バス停",
+          "context": "バスが停まり、乗り降りする場所です。",
+          "tip": "同じ名前の停留所が道路の反対側にもあるため、路線と方向を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "公交车站",
+          "context": "公交车停靠、供乘客上下车的地方。",
+          "tip": "同名车站可能在道路两侧，请核对线路号和方向。"
+        },
+        "zh-TW": {
+          "meaning": "公車站",
+          "context": "公車停靠、供乘客上下車的地方。",
+          "tip": "同名車站可能在道路兩側，請核對路線號碼與方向。"
+        },
+        "vi": {
+          "meaning": "Trạm xe buýt",
+          "context": "Nơi xe buýt dừng để khách lên xuống.",
+          "tip": "Kiểm tra số tuyến và hướng đi; trạm cùng tên có thể nằm bên kia đường."
+        }
+      }
+    },
+    {
+      "cardId": "airport-railroad-sign",
+      "word": "공항철도",
+      "category": "transport",
+      "reading": "gong-hang cheol-tto",
+      "en": "Airport Railroad",
+      "context": "공항과 도시를 연결하는 철도 노선이에요.",
+      "tip": "열차 종류와 정차역을 확인하세요. 일반열차와 직통열차는 이용 방법과 요금이 다를 수 있어요.",
+      "phrase": "인천공항에 가는 열차인가요?",
+      "quiz": "인천공항으로 이동하려고 [빈칸] 안내를 따라 역으로 갔어요.",
+      "meanings": {
+        "en": "Airport Railroad",
+        "ja": "空港鉄道",
+        "zh-CN": "机场铁路",
+        "zh-TW": "機場鐵路",
+        "vi": "Đường sắt sân bay"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-airport-railroad.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: An indoor Korean railway station corridor with a navy blue overhead wayfinding sign with white Hangul and a simple train pictogram. Exact target text verbatim: \"공항철도\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Airport Railroad",
+          "context": "A railway connecting the airport and the city.",
+          "tip": "Check train type, stops and fare; regular and express services can differ."
+        },
+        "ja": {
+          "meaning": "空港鉄道",
+          "context": "空港と街を結ぶ鉄道路線です。",
+          "tip": "一般列車と直通列車の停車駅・料金・利用方法を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "机场铁路",
+          "context": "连接机场与城市的铁路线。",
+          "tip": "普通列车和直达列车的停站、票价及乘坐方式可能不同。"
+        },
+        "zh-TW": {
+          "meaning": "機場鐵路",
+          "context": "連接機場與城市的鐵路線。",
+          "tip": "普通列車與直達列車的停站、票價及搭乘方式可能不同。"
+        },
+        "vi": {
+          "meaning": "Đường sắt sân bay",
+          "context": "Tuyến đường sắt nối sân bay với thành phố.",
+          "tip": "Kiểm tra loại tàu, điểm dừng và giá vé; tàu thường và tàu chạy thẳng có thể khác nhau."
+        }
+      }
+    },
+    {
+      "cardId": "first-train-sign",
+      "word": "첫차",
+      "category": "transport",
+      "reading": "cheot-cha",
+      "en": "First service",
+      "context": "그날 해당 노선이나 방향에서 처음 운행하는 차예요. 막차와 반대예요.",
+      "tip": "역과 방향, 평일·휴일에 따라 시간이 다를 수 있어요. 이용할 날짜의 시간표를 확인하세요.",
+      "phrase": "첫차는 몇 시예요?",
+      "quiz": "새벽에 출발하려고 그날 처음 운행하는 [빈칸] 시간을 찾아봤어요.",
+      "meanings": {
+        "en": "First service",
+        "ja": "始発",
+        "zh-CN": "首班车",
+        "zh-TW": "首班車",
+        "vi": "Chuyến đầu tiên"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-first-train.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean subway station timetable notice frame, one large simple dark blue heading on off-white paper. Avoid timetable numbers and all other readable text. Exact target text verbatim: \"첫차\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "First service",
+          "context": "The first service of the day on a route or in a direction, opposite to the last service.",
+          "tip": "Check your station, direction and travel date in the timetable."
+        },
+        "ja": {
+          "meaning": "始発",
+          "context": "その路線・方向の一日の最初の便で、最終便の反対です。",
+          "tip": "駅・方向・利用日の時刻表を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "首班车",
+          "context": "某线路或方向当天的第一班车，与末班车相对。",
+          "tip": "根据车站、方向和出行日期核对时刻表。"
+        },
+        "zh-TW": {
+          "meaning": "首班車",
+          "context": "某路線或方向當天的第一班車，與末班車相對。",
+          "tip": "依車站、方向與出行日期核對時刻表。"
+        },
+        "vi": {
+          "meaning": "Chuyến đầu tiên",
+          "context": "Chuyến đầu trong ngày của một tuyến hoặc hướng, trái với chuyến cuối.",
+          "tip": "Xem thời khóa biểu theo ga, hướng và ngày đi."
+        }
+      }
+    },
+    {
+      "cardId": "local-train-sign",
+      "word": "일반열차",
+      "category": "transport",
+      "reading": "il-ban yeol-cha",
+      "en": "Regular train",
+      "context": "특별한 급행이나 직통 운행과 구분하는 보통 열차라는 표시예요. 정확한 정차 방식은 노선마다 달라요.",
+      "tip": "표시만 보고 모든 역에 선다고 단정하지 말고 목적지 정차 여부를 확인하세요.",
+      "phrase": "이 열차가 홍대입구역에 서나요?",
+      "quiz": "직통열차 대신 [빈칸] 안내를 따라가 목적지 정차 여부를 확인했어요.",
+      "meanings": {
+        "en": "Regular train",
+        "ja": "一般列車",
+        "zh-CN": "普通列车",
+        "zh-TW": "普通列車",
+        "vi": "Tàu thường"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-local-train.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean railway station boarding corridor, an overhead deep-blue rectangular sign with crisp white Hangul, regular rail services context. Exact target text verbatim: \"일반열차\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Regular train",
+          "context": "A regular service distinguished from an express or nonstop service; its stops depend on the line.",
+          "tip": "Do not assume it stops at every station; confirm your destination."
+        },
+        "ja": {
+          "meaning": "一般列車",
+          "context": "急行や直通と区別される一般の列車で、停車駅は路線によって異なります。",
+          "tip": "各駅停車とは決めつけず、目的駅に止まるか確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "普通列车",
+          "context": "与急行或直达服务区分的普通列车，具体停站取决于线路。",
+          "tip": "不要仅凭标志认为每站都停，请确认目的站。"
+        },
+        "zh-TW": {
+          "meaning": "普通列車",
+          "context": "與急行或直達服務區分的普通列車，實際停站依路線而定。",
+          "tip": "不要只憑標誌認為每站都停，請確認目的站。"
+        },
+        "vi": {
+          "meaning": "Tàu thường",
+          "context": "Tàu thường, phân biệt với tàu nhanh hoặc chạy thẳng; điểm dừng tùy tuyến.",
+          "tip": "Đừng mặc định dừng mọi ga; kiểm tra tàu có dừng ở ga đích không."
+        }
+      }
+    },
+    {
+      "cardId": "ticket-machine-sign",
+      "word": "승차권 자동발매기",
+      "category": "transport",
+      "reading": "seung-cha-kkwon ja-dong-bal-mae-gi",
+      "en": "Ticket vending machine",
+      "context": "직원 창구를 이용하지 않고 교통수단의 표를 직접 사는 기계예요.",
+      "tip": "목적지와 인원수, 결제 수단을 확인하고 표와 거스름돈을 챙기세요. 교통카드 충전과 구분해요.",
+      "phrase": "여기서 표를 살 수 있나요?",
+      "quiz": "창구에 줄을 서는 대신 [빈칸] 화면에서 목적지를 골라 표를 샀어요.",
+      "meanings": {
+        "en": "Ticket vending machine",
+        "ja": "自動券売機",
+        "zh-CN": "自动售票机",
+        "zh-TW": "自動售票機",
+        "vi": "Máy bán vé tự động"
+      },
+      "photo": {
+        "kind": "real",
+        "file": "expansion-ticket-machine.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:%EB%B6%80%EC%B2%9C%EC%97%AD_%EC%9E%90%EB%8F%99_%EC%8A%B9%EC%B0%A8%EA%B6%8C_%EB%B0%9C%EB%A7%A4%EA%B8%B0.jpg",
+        "author": "Narubaru7",
+        "license": "CC BY 4.0"
+      },
+      "translations": {
+        "en": {
+          "meaning": "Ticket vending machine",
+          "context": "A machine for buying travel tickets without using a staffed counter.",
+          "tip": "Check destination, passenger count and payment, then collect tickets and change."
+        },
+        "ja": {
+          "meaning": "自動券売機",
+          "context": "窓口に並ばず乗車券を買える機械です。",
+          "tip": "目的地・人数・支払いを確認し、切符とおつりを取りましょう。"
+        },
+        "zh-CN": {
+          "meaning": "自动售票机",
+          "context": "无需到人工窗口即可购买车票的机器。",
+          "tip": "核对目的地、人数和付款方式，取走车票与找零。"
+        },
+        "zh-TW": {
+          "meaning": "自動售票機",
+          "context": "無需到人工窗口即可購買車票的機器。",
+          "tip": "核對目的地、人數與付款方式，取走車票及找零。"
+        },
+        "vi": {
+          "meaning": "Máy bán vé tự động",
+          "context": "Máy mua vé đi lại mà không cần đến quầy có nhân viên.",
+          "tip": "Kiểm tra điểm đến, số người, cách trả tiền và lấy vé cùng tiền thừa."
+        }
+      }
+    },
+    {
+      "cardId": "tourist-information-sign",
+      "word": "관광안내소",
+      "category": "places",
+      "reading": "gwan-gwang an-nae-so",
+      "en": "Tourist information center",
+      "context": "관광지 정보나 여행 안내를 받을 수 있는 곳이에요.",
+      "tip": "지도나 교통 정보를 문의할 수 있어요. 이용 시간과 안내 가능한 언어는 현장에서 확인하세요.",
+      "phrase": "이 근처 관광 지도를 받을 수 있나요?",
+      "quiz": "여행 지도와 교통 안내를 받으려고 [빈칸]에 들렀어요.",
+      "meanings": {
+        "en": "Tourist information center",
+        "ja": "観光案内所",
+        "zh-CN": "旅游咨询处",
+        "zh-TW": "旅遊服務中心",
+        "vi": "Trung tâm thông tin du lịch"
+      },
+      "photo": {
+        "kind": "real",
+        "file": "expansion-tourist-information.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:%EA%B0%95%ED%99%94%EA%B5%B0_%EC%99%B8%ED%8F%AC%EB%A6%AC_%EA%B4%80%EA%B4%91%EC%95%88%EB%82%B4%EC%86%8C_-_panoramio.jpg",
+        "author": "박천웅",
+        "license": "CC BY-SA 3.0"
+      },
+      "translations": {
+        "en": {
+          "meaning": "Tourist information center",
+          "context": "A place to ask for sightseeing and travel information.",
+          "tip": "Ask about maps or transport; opening hours and supported languages vary."
+        },
+        "ja": {
+          "meaning": "観光案内所",
+          "context": "観光や旅行の案内を受けられる場所です。",
+          "tip": "地図や交通を相談できます。営業時間と対応言語は現地で確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "旅游咨询处",
+          "context": "提供旅游景点和旅行咨询的地方。",
+          "tip": "可以询问地图和交通，服务时间及语言请现场确认。"
+        },
+        "zh-TW": {
+          "meaning": "旅遊服務中心",
+          "context": "提供觀光景點與旅遊諮詢的地方。",
+          "tip": "可以詢問地圖與交通，服務時間及語言請現場確認。"
+        },
+        "vi": {
+          "meaning": "Trung tâm thông tin du lịch",
+          "context": "Nơi hỏi thông tin tham quan và du lịch.",
+          "tip": "Có thể hỏi bản đồ hoặc giao thông; kiểm tra giờ và ngôn ngữ hỗ trợ tại chỗ."
+        }
+      }
+    },
+    {
+      "cardId": "customer-service-sign",
+      "word": "고객센터",
+      "category": "places",
+      "reading": "go-gaek ssen-teo",
+      "en": "Customer service center",
+      "context": "시설이나 매장 이용 중 궁금한 점과 불편한 점을 문의하는 곳이에요.",
+      "tip": "구매 내역이나 문의할 물건을 준비하면 설명하기 쉬워요. 교환·분실물 업무를 여기서 맡는지 먼저 확인하세요.",
+      "phrase": "이 문제는 어디에 문의하나요?",
+      "quiz": "매장 이용 중 생긴 문제를 문의하려고 [빈칸]을 찾았어요.",
+      "meanings": {
+        "en": "Customer service center",
+        "ja": "カスタマーセンター",
+        "zh-CN": "顾客服务中心",
+        "zh-TW": "顧客服務中心",
+        "vi": "Trung tâm dịch vụ khách hàng"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-customer-service.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean department store service counter, a brushed metal wall sign with raised dark Hangul behind a modest counter. Exact target text verbatim: \"고객센터\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Customer service center",
+          "context": "A place to ask about using the facility or shop and report problems.",
+          "tip": "Bring purchase details or the item, and ask which services this counter handles."
+        },
+        "ja": {
+          "meaning": "カスタマーセンター",
+          "context": "施設や店の利用について相談する窓口です。",
+          "tip": "購入記録や品物を用意し、その窓口で対応できる業務を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "顾客服务中心",
+          "context": "咨询设施或店铺使用问题、反映情况的服务窗口。",
+          "tip": "准备购买记录或相关物品，先确认此处负责的业务。"
+        },
+        "zh-TW": {
+          "meaning": "顧客服務中心",
+          "context": "諮詢設施或店家使用問題、反映狀況的服務窗口。",
+          "tip": "準備購買紀錄或相關物品，先確認此處負責的業務。"
+        },
+        "vi": {
+          "meaning": "Trung tâm dịch vụ khách hàng",
+          "context": "Nơi hỏi về cách dùng cơ sở, cửa hàng hoặc phản ánh vấn đề.",
+          "tip": "Chuẩn bị thông tin mua hàng hay món đồ và hỏi quầy xử lý dịch vụ nào."
+        }
+      }
+    },
+    {
+      "cardId": "post-office-sign",
+      "word": "우체국",
+      "category": "places",
+      "reading": "u-che-guk",
+      "en": "Post office",
+      "context": "편지나 소포를 보내는 우편 업무를 보는 곳이에요.",
+      "tip": "보낼 나라와 내용물을 말하고 포장·요금·접수 가능 여부를 확인하세요. 우편 창구 이용 시간을 살펴보세요.",
+      "phrase": "이 소포를 해외로 보낼 수 있나요?",
+      "quiz": "가족에게 엽서를 보내려고 [빈칸]에서 우표를 샀어요.",
+      "meanings": {
+        "en": "Post office",
+        "ja": "郵便局",
+        "zh-CN": "邮局",
+        "zh-TW": "郵局",
+        "vi": "Bưu điện"
+      },
+      "photo": {
+        "kind": "real",
+        "file": "expansion-post-office.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EB%A7%8C%EC%84%9D%EB%8F%99_%EC%9A%B0%EC%B2%B4%EA%B5%AD.jpg",
+        "author": "메이",
+        "license": "CC BY-SA 1.0"
+      },
+      "translations": {
+        "en": {
+          "meaning": "Post office",
+          "context": "A place for sending letters and parcels.",
+          "tip": "Ask about destination country, contents, packaging, charges and counter hours."
+        },
+        "ja": {
+          "meaning": "郵便局",
+          "context": "手紙や荷物などの郵便を扱う場所です。",
+          "tip": "宛先の国と中身を伝え、包装・料金・窓口の利用時間を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "邮局",
+          "context": "办理信件和包裹寄送等邮政业务的地方。",
+          "tip": "说明寄往的国家和内容物，确认包装、费用及窗口时间。"
+        },
+        "zh-TW": {
+          "meaning": "郵局",
+          "context": "辦理信件與包裹寄送等郵政業務的地方。",
+          "tip": "說明寄往的國家與內容物，確認包裝、費用及窗口時間。"
+        },
+        "vi": {
+          "meaning": "Bưu điện",
+          "context": "Nơi gửi thư và bưu kiện.",
+          "tip": "Nói nước nhận, đồ bên trong rồi hỏi cách đóng gói, phí và giờ quầy bưu điện."
+        }
+      }
+    },
+    {
+      "cardId": "hospital-sign",
+      "word": "병원",
+      "category": "places",
+      "reading": "byeong-won",
+      "en": "Hospital",
+      "context": "의료진에게 진료를 받는 의료기관이에요. 약을 구입하는 약국과 구분해요.",
+      "tip": "진료과와 접수 시간을 확인하세요. 접수에 필요한 신분증과 이용 가능한 통역 지원도 문의할 수 있어요.",
+      "phrase": "진료 접수는 어디에서 하나요?",
+      "quiz": "의사의 진료를 받으려고 약국이 아니라 [빈칸]을 찾았어요.",
+      "meanings": {
+        "en": "Hospital",
+        "ja": "病院",
+        "zh-CN": "医院",
+        "zh-TW": "醫院",
+        "vi": "Bệnh viện"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-hospital.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A modest Korean neighborhood medical building, a large white rectangular facade sign with deep blue Hangul, real aluminum window frames below. No official logo. Exact target text verbatim: \"병원\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Hospital",
+          "context": "A medical institution for receiving care from clinicians, different from a pharmacy.",
+          "tip": "Check the department, reception hours, identification and available language assistance."
+        },
+        "ja": {
+          "meaning": "病院",
+          "context": "医療者の診察を受ける医療機関です。薬局とは異なります。",
+          "tip": "診療科・受付時間・必要な身分証・言語支援を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "医院",
+          "context": "由医护人员提供诊疗的医疗机构，与药店不同。",
+          "tip": "确认科室、挂号时间、所需证件及可用的语言协助。"
+        },
+        "zh-TW": {
+          "meaning": "醫院",
+          "context": "由醫護人員提供診療的醫療機構，與藥局不同。",
+          "tip": "確認科別、掛號時間、所需證件與可用的語言協助。"
+        },
+        "vi": {
+          "meaning": "Bệnh viện",
+          "context": "Cơ sở y tế để được nhân viên y tế khám chữa, khác với nhà thuốc.",
+          "tip": "Kiểm tra chuyên khoa, giờ tiếp nhận, giấy tờ và hỗ trợ ngôn ngữ."
+        }
+      }
+    },
+    {
+      "cardId": "emergency-room-sign",
+      "word": "응급실",
+      "category": "places",
+      "reading": "eung-geup-ssil",
+      "en": "Emergency department",
+      "context": "긴급한 상태의 환자를 진료하는 의료 공간이에요.",
+      "tip": "응급실과 일반 외래 접수는 위치가 다를 수 있어요. 현장 안내에 따라 접수하고 의료진에게 상태를 설명하세요.",
+      "phrase": "응급실 입구가 어디인가요?",
+      "quiz": "긴급한 환자를 진료하는 [빈칸]의 위치를 안내받았어요.",
+      "meanings": {
+        "en": "Emergency department",
+        "ja": "救急外来",
+        "zh-CN": "急诊室",
+        "zh-TW": "急診室",
+        "vi": "Khoa cấp cứu"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-emergency-room.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A fictional Korean hospital emergency entrance, large red rectangular illuminated fascia sign with white Hangul, automatic glass doors below, no ambulances or people. Exact target text verbatim: \"응급실\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Emergency department",
+          "context": "A medical area treating urgent patient conditions.",
+          "tip": "The entrance may differ from regular outpatient care; follow staff instructions at reception."
+        },
+        "ja": {
+          "meaning": "救急外来",
+          "context": "緊急の状態の患者を診療する医療スペースです。",
+          "tip": "通常の外来とは入口が違う場合があります。現場の案内に従って受付しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "急诊室",
+          "context": "接诊紧急状况患者的医疗区域。",
+          "tip": "入口可能与普通门诊不同，请按现场指引办理接诊。"
+        },
+        "zh-TW": {
+          "meaning": "急診室",
+          "context": "接診緊急狀況患者的醫療區域。",
+          "tip": "入口可能與一般門診不同，請依現場指引辦理接診。"
+        },
+        "vi": {
+          "meaning": "Khoa cấp cứu",
+          "context": "Khu vực y tế tiếp nhận người bệnh trong tình trạng khẩn cấp.",
+          "tip": "Lối vào có thể khác khu khám thường; làm theo hướng dẫn của nhân viên khi tiếp nhận."
+        }
+      }
+    },
+    {
+      "cardId": "police-station-sign",
+      "word": "경찰서",
+      "category": "places",
+      "reading": "gyeong-chal-sseo",
+      "en": "Police station",
+      "context": "사건 신고나 경찰 업무와 관련된 도움을 요청하는 곳이에요.",
+      "tip": "무슨 일이 어디에서 있었는지 설명할 수 있도록 준비하세요. 분실물 문의는 담당 부서를 확인하세요.",
+      "phrase": "분실 신고를 하려면 어디로 가나요?",
+      "quiz": "분실 신고 방법을 문의하려고 [빈칸]을 방문했어요.",
+      "meanings": {
+        "en": "Police station",
+        "ja": "警察署",
+        "zh-CN": "警察局",
+        "zh-TW": "警察局",
+        "vi": "Đồn cảnh sát"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-police-station.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A modest fictional Korean police station building entrance, a navy blue horizontal sign with large white Hangul. No official emblem, crest, real department name, people or vehicles. Exact target text verbatim: \"경찰서\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Police station",
+          "context": "A place for reporting incidents and seeking police assistance.",
+          "tip": "Prepare what happened and where, and ask which desk handles your enquiry."
+        },
+        "ja": {
+          "meaning": "警察署",
+          "context": "事件の届出や警察の支援を求める場所です。",
+          "tip": "何がどこで起きたかを整理し、担当窓口を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "警察局",
+          "context": "报案或寻求警务协助的地方。",
+          "tip": "准备说明发生了什么、在哪里发生，并询问负责窗口。"
+        },
+        "zh-TW": {
+          "meaning": "警察局",
+          "context": "報案或尋求警務協助的地方。",
+          "tip": "準備說明發生了什麼、在哪裡發生，並詢問負責窗口。"
+        },
+        "vi": {
+          "meaning": "Đồn cảnh sát",
+          "context": "Nơi trình báo sự việc hoặc nhờ cảnh sát hỗ trợ.",
+          "tip": "Chuẩn bị mô tả việc xảy ra, địa điểm và hỏi bộ phận phụ trách."
+        }
+      }
+    },
+    {
+      "cardId": "lost-property-sign",
+      "word": "분실물센터",
+      "category": "places",
+      "reading": "bun-sil-mul ssen-teo",
+      "en": "Lost property office",
+      "context": "잃어버린 물건이나 습득한 물건에 대해 문의하는 곳이에요.",
+      "tip": "물건의 모양과 잃어버린 장소·시각을 준비하세요. 보관 장소와 본인 확인 방법을 안내받으세요.",
+      "phrase": "검은색 가방이 들어왔나요?",
+      "quiz": "열차에 두고 내린 가방이 접수됐는지 [빈칸]에 문의했어요.",
+      "meanings": {
+        "en": "Lost property office",
+        "ja": "遺失物センター",
+        "zh-CN": "失物招领中心",
+        "zh-TW": "失物招領中心",
+        "vi": "Trung tâm đồ thất lạc"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-lost-property.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean railway station lost property service window, an off-white rectangular wall sign with dark Hangul above a closed counter. Exact target text verbatim: \"분실물센터\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Lost property office",
+          "context": "An office for enquiries about lost or found belongings.",
+          "tip": "Describe the item and when and where it was lost; ask how to confirm ownership."
+        },
+        "ja": {
+          "meaning": "遺失物センター",
+          "context": "落とし物や忘れ物について問い合わせる窓口です。",
+          "tip": "品物の特徴と場所・時刻を伝え、本人確認方法を聞きましょう。"
+        },
+        "zh-CN": {
+          "meaning": "失物招领中心",
+          "context": "咨询遗失或拾获物品的窗口。",
+          "tip": "说明物品特征、遗失地点和时间，并确认认领方式。"
+        },
+        "zh-TW": {
+          "meaning": "失物招領中心",
+          "context": "諮詢遺失或拾獲物品的窗口。",
+          "tip": "說明物品特徵、遺失地點與時間，並確認認領方式。"
+        },
+        "vi": {
+          "meaning": "Trung tâm đồ thất lạc",
+          "context": "Nơi hỏi về đồ bị mất hoặc được nhặt thấy.",
+          "tip": "Mô tả món đồ, nơi và giờ mất; hỏi cách xác minh chủ sở hữu."
+        }
+      }
+    },
+    {
+      "cardId": "information-desk-sign",
+      "word": "안내데스크",
+      "category": "places",
+      "reading": "an-nae de-seu-keu",
+      "en": "Information desk",
+      "context": "시설 안에서 위치나 이용 방법을 물어보는 안내 창구예요.",
+      "tip": "찾는 장소의 이름을 보여 주면 안내받기 쉬워요. 층수와 이동 경로를 함께 확인하세요.",
+      "phrase": "화장실은 몇 층에 있나요?",
+      "quiz": "건물 안에서 길을 몰라 [빈칸]에서 목적지의 층수를 물었어요.",
+      "meanings": {
+        "en": "Information desk",
+        "ja": "案内デスク",
+        "zh-CN": "咨询台",
+        "zh-TW": "服務台",
+        "vi": "Quầy thông tin"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-information-desk.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean public building information counter, a horizontal dark-gray wall sign with white Hangul and a small simple information symbol. Exact target text verbatim: \"안내데스크\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Information desk",
+          "context": "A counter for finding places or learning how to use a building.",
+          "tip": "Show the place name and confirm the floor and route."
+        },
+        "ja": {
+          "meaning": "案内デスク",
+          "context": "施設内の場所や利用方法を尋ねる案内窓口です。",
+          "tip": "目的地の名前を見せ、階数と行き方を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "咨询台",
+          "context": "询问建筑内位置或使用方法的服务柜台。",
+          "tip": "出示目的地名称，并确认楼层和路线。"
+        },
+        "zh-TW": {
+          "meaning": "服務台",
+          "context": "詢問建築內位置或使用方法的服務櫃檯。",
+          "tip": "出示目的地名稱，並確認樓層與路線。"
+        },
+        "vi": {
+          "meaning": "Quầy thông tin",
+          "context": "Quầy hỏi vị trí hoặc cách sử dụng tòa nhà.",
+          "tip": "Cho xem tên nơi cần đến rồi xác nhận tầng và đường đi."
+        }
+      }
+    },
+    {
+      "cardId": "coin-laundry-sign",
+      "word": "코인세탁소",
+      "category": "places",
+      "reading": "ko-in se-tak-sso",
+      "en": "Self-service laundromat",
+      "context": "손님이 세탁기와 건조기를 직접 이용하는 가게예요. 세탁을 맡기는 일반 세탁소와 달라요.",
+      "tip": "기계의 용량·요금·결제 방법과 세제 투입 여부를 확인하세요. 세탁이 끝나는 시간을 기억하세요.",
+      "phrase": "세제는 자동으로 들어가나요?",
+      "quiz": "직접 세탁기를 돌리려고 [빈칸]에서 기계 사용법을 읽었어요.",
+      "meanings": {
+        "en": "Self-service laundromat",
+        "ja": "コインランドリー",
+        "zh-CN": "自助洗衣店",
+        "zh-TW": "自助洗衣店",
+        "vi": "Tiệm giặt tự phục vụ"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-coin-laundry.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A modest Korean self-service laundromat storefront, simple blue fascia with white Hangul, real washing-machine doors visible through storefront glass. Exact target text verbatim: \"코인세탁소\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Self-service laundromat",
+          "context": "A shop where customers operate washing machines and dryers themselves.",
+          "tip": "Check machine capacity, price, payment and whether detergent is included."
+        },
+        "ja": {
+          "meaning": "コインランドリー",
+          "context": "洗濯機や乾燥機を自分で使う店です。",
+          "tip": "容量・料金・支払い方法・洗剤が含まれるかを確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "自助洗衣店",
+          "context": "顾客自行操作洗衣机和烘干机的店。",
+          "tip": "确认机器容量、价格、支付方式及是否自动加入洗涤剂。"
+        },
+        "zh-TW": {
+          "meaning": "自助洗衣店",
+          "context": "顧客自行操作洗衣機與烘衣機的店。",
+          "tip": "確認機器容量、價格、付款方式及是否自動加入洗劑。"
+        },
+        "vi": {
+          "meaning": "Tiệm giặt tự phục vụ",
+          "context": "Tiệm để khách tự dùng máy giặt và máy sấy.",
+          "tip": "Kiểm tra sức chứa, giá, cách trả tiền và có sẵn chất giặt không."
+        }
+      }
+    },
+    {
+      "cardId": "push-door-sign",
+      "word": "미세요",
+      "category": "notices",
+      "reading": "mi-se-yo",
+      "en": "Push to open",
+      "context": "문을 내 몸에서 멀어지는 쪽으로 밀어 열라는 안내예요. 당기세요와 반대예요.",
+      "tip": "손잡이와 표시를 보고 천천히 미세요. 자동문이나 잠긴 문은 별도 안내를 확인하세요.",
+      "phrase": "이 문은 밀어서 여나요?",
+      "quiz": "문을 당겼더니 열리지 않아 [빈칸] 표시대로 밀었어요.",
+      "meanings": {
+        "en": "Push to open",
+        "ja": "押してください",
+        "zh-CN": "请推",
+        "zh-TW": "請推",
+        "vi": "Đẩy cửa"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-push-door.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean cafe glass door viewed straight-on, small rectangular cream printed push sticker with clear dark Hangul, realistic metal handle, subtle glass reflections. Exact target text verbatim: \"미세요\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Push to open",
+          "context": "Push the door away from yourself to open it, the opposite of pulling.",
+          "tip": "Push gently and check separate instructions for automatic or locked doors."
+        },
+        "ja": {
+          "meaning": "押してください",
+          "context": "自分から遠ざかる方向に押して開けます。引くのと反対です。",
+          "tip": "ゆっくり押し、自動ドアや施錠の場合は別の案内を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "请推",
+          "context": "把门向远离自己的方向推开，与拉门相反。",
+          "tip": "轻轻推门，自动门或上锁的门需另看说明。"
+        },
+        "zh-TW": {
+          "meaning": "請推",
+          "context": "把門往遠離自己的方向推開，與拉門相反。",
+          "tip": "輕輕推門，自動門或上鎖的門請另看說明。"
+        },
+        "vi": {
+          "meaning": "Đẩy cửa",
+          "context": "Đẩy cửa ra xa mình để mở, trái với kéo cửa.",
+          "tip": "Đẩy nhẹ và xem hướng dẫn riêng nếu cửa tự động hoặc đang khóa."
+        }
+      }
+    },
+    {
+      "cardId": "construction-sign",
+      "word": "공사 중",
+      "category": "notices",
+      "reading": "gong-sa jung",
+      "en": "Construction in progress",
+      "context": "시설을 만들거나 고치는 작업이 진행 중이라는 안내예요.",
+      "tip": "차단된 구역에 들어가지 말고 임시 통로나 우회 안내를 따라가세요.",
+      "phrase": "다른 통로는 어디인가요?",
+      "quiz": "길 앞에 [빈칸] 안내가 있어 임시 통로로 돌아갔어요.",
+      "meanings": {
+        "en": "Construction in progress",
+        "ja": "工事中",
+        "zh-CN": "施工中",
+        "zh-TW": "施工中",
+        "vi": "Đang thi công"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-construction.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean pedestrian walkway construction barrier, a scuffed yellow notice panel with large dark black Hangul and narrow diagonal caution edges. No worker or danger scene. Exact target text verbatim: \"공사 중\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Construction in progress",
+          "context": "Building or repair work is taking place.",
+          "tip": "Stay outside barriers and follow the temporary route or detour signs."
+        },
+        "ja": {
+          "meaning": "工事中",
+          "context": "建築や修理の作業が行われているという案内です。",
+          "tip": "柵の内側に入らず、仮設通路や迂回の表示に従いましょう。"
+        },
+        "zh-CN": {
+          "meaning": "施工中",
+          "context": "表示正在进行建造或维修。",
+          "tip": "不要进入围挡区域，请按临时通道或绕行标志行走。"
+        },
+        "zh-TW": {
+          "meaning": "施工中",
+          "context": "表示正在進行建造或維修。",
+          "tip": "不要進入圍擋區域，請依臨時通道或繞行標誌行走。"
+        },
+        "vi": {
+          "meaning": "Đang thi công",
+          "context": "Đang có hoạt động xây dựng hoặc sửa chữa.",
+          "tip": "Không vượt rào chắn; đi theo lối tạm hoặc biển chỉ đường vòng."
+        }
+      }
+    },
+    {
+      "cardId": "no-photography-sign",
+      "word": "촬영 금지",
+      "category": "notices",
+      "reading": "chwa-ryeong geum-ji",
+      "en": "No photography",
+      "context": "사진이나 영상을 찍으면 안 된다는 안내예요.",
+      "tip": "특정 전시물이나 구역에만 해당할 수도 있어요. 촬영 범위가 불분명하면 직원에게 먼저 물어보세요.",
+      "phrase": "여기는 사진을 찍어도 되나요?",
+      "quiz": "전시실에 [빈칸] 표시가 있어서 카메라를 가방에 넣었어요.",
+      "meanings": {
+        "en": "No photography",
+        "ja": "撮影禁止",
+        "zh-CN": "禁止拍摄",
+        "zh-TW": "禁止拍攝",
+        "vi": "Cấm chụp ảnh, quay phim"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-no-photography.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: An indoor Korean exhibition entrance, matte white wall-mounted sign with black Hangul and a small crossed-camera pictogram. Exact target text verbatim: \"촬영 금지\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "No photography",
+          "context": "Taking photos or recording video is prohibited here.",
+          "tip": "Check the area covered by the notice and ask staff if unsure."
+        },
+        "ja": {
+          "meaning": "撮影禁止",
+          "context": "写真や動画を撮ってはいけないという案内です。",
+          "tip": "対象の場所や展示物を確認し、不明なら職員に聞きましょう。"
+        },
+        "zh-CN": {
+          "meaning": "禁止拍摄",
+          "context": "表示此处不允许拍照或录像。",
+          "tip": "确认禁止范围，不确定时先询问工作人员。"
+        },
+        "zh-TW": {
+          "meaning": "禁止拍攝",
+          "context": "表示此處不允許拍照或錄影。",
+          "tip": "確認禁止範圍，不確定時先詢問工作人員。"
+        },
+        "vi": {
+          "meaning": "Cấm chụp ảnh, quay phim",
+          "context": "Không được chụp ảnh hoặc quay phim ở đây.",
+          "tip": "Kiểm tra phạm vi áp dụng và hỏi nhân viên nếu chưa rõ."
+        }
+      }
+    },
+    {
+      "cardId": "regular-closing-sign",
+      "word": "정기휴무",
+      "category": "notices",
+      "reading": "jeong-gi hyu-mu",
+      "en": "Regular closing day",
+      "context": "매주 또는 정해진 주기에 반복해서 쉬는 날을 뜻해요. 갑작스러운 임시휴무와 구분해요.",
+      "tip": "어느 요일이나 주에 쉬는지 함께 적힌 내용을 확인하고 방문 일정을 정하세요.",
+      "phrase": "매주 월요일에 쉬나요?",
+      "quiz": "매주 같은 날 가게가 쉬는 [빈칸] 일정을 확인했어요.",
+      "meanings": {
+        "en": "Regular closing day",
+        "ja": "定休日",
+        "zh-CN": "固定休息日",
+        "zh-TW": "固定公休日",
+        "vi": "Ngày nghỉ định kỳ"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-regular-closing.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A neighborhood Korean shop glass door, a slightly creased white paper regular-closing notice with dark blue Hangul. Do not include a weekday or hours. Exact target text verbatim: \"정기휴무\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Regular closing day",
+          "context": "A scheduled, repeating day off, unlike an exceptional temporary closure.",
+          "tip": "Check which weekday or week the closure applies to before visiting."
+        },
+        "ja": {
+          "meaning": "定休日",
+          "context": "定期的に繰り返す休みで、臨時休業とは異なります。",
+          "tip": "何曜日・何週が休みか確認してから訪問しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "固定休息日",
+          "context": "按固定周期重复的休息日，与临时休业不同。",
+          "tip": "确认具体是星期几或哪一周休息，再安排到访。"
+        },
+        "zh-TW": {
+          "meaning": "固定公休日",
+          "context": "按固定週期重複的公休日，與臨時休業不同。",
+          "tip": "確認具體是星期幾或哪一週休息，再安排到訪。"
+        },
+        "vi": {
+          "meaning": "Ngày nghỉ định kỳ",
+          "context": "Ngày nghỉ lặp lại theo lịch cố định, khác với tạm nghỉ đột xuất.",
+          "tip": "Kiểm tra nghỉ vào thứ mấy hoặc tuần nào trước khi đến."
+        }
+      }
+    },
+    {
+      "cardId": "opening-hours-sign",
+      "word": "이용 시간",
+      "category": "notices",
+      "reading": "i-yong si-gan",
+      "en": "Hours of use",
+      "context": "시설이나 서비스를 사용할 수 있는 시간 범위예요.",
+      "tip": "입장 마감과 실제 이용 종료 시간이 다를 수 있어요. 요일별 운영 시간과 휴일 안내를 함께 확인하세요.",
+      "phrase": "몇 시까지 이용할 수 있나요?",
+      "quiz": "시설을 사용할 수 있는 [빈칸]을 확인하고 문이 닫히기 전에 나왔어요.",
+      "meanings": {
+        "en": "Hours of use",
+        "ja": "利用時間",
+        "zh-CN": "使用时间",
+        "zh-TW": "使用時間",
+        "vi": "Giờ sử dụng"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-opening-hours.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean public facility entrance wall, brushed metal framed white notice with large navy Hangul heading. No extra numbers or opening hours. Exact target text verbatim: \"이용 시간\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Hours of use",
+          "context": "The times during which a facility or service may be used.",
+          "tip": "Check last admission, closing time and any weekday or holiday differences."
+        },
+        "ja": {
+          "meaning": "利用時間",
+          "context": "施設やサービスを利用できる時間帯です。",
+          "tip": "最終入場と終了時刻、曜日や休日による違いを確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "使用时间",
+          "context": "设施或服务可供使用的时间范围。",
+          "tip": "留意最后入场与结束时间，以及平日、假日的区别。"
+        },
+        "zh-TW": {
+          "meaning": "使用時間",
+          "context": "設施或服務可供使用的時間範圍。",
+          "tip": "留意最後入場與結束時間，以及平日、假日的區別。"
+        },
+        "vi": {
+          "meaning": "Giờ sử dụng",
+          "context": "Khoảng thời gian có thể sử dụng cơ sở hoặc dịch vụ.",
+          "tip": "Kiểm tra giờ vào cuối, giờ đóng và khác biệt theo ngày thường hay ngày nghỉ."
+        }
+      }
+    },
+    {
+      "cardId": "reservation-required-sign",
+      "word": "예약 필수",
+      "category": "notices",
+      "reading": "ye-yak pil-ssu",
+      "en": "Reservation required",
+      "context": "방문하거나 이용하기 전에 미리 예약해야 한다는 안내예요.",
+      "tip": "예약 방법과 인원수·날짜·시각을 확인하세요. 예약 변경이나 취소 조건도 함께 살펴보세요.",
+      "phrase": "예약은 어떻게 하나요?",
+      "quiz": "바로 입장할 수 없고 미리 신청해야 한다는 [빈칸] 안내를 읽었어요.",
+      "meanings": {
+        "en": "Reservation required",
+        "ja": "要予約",
+        "zh-CN": "必须预约",
+        "zh-TW": "必須預約",
+        "vi": "Phải đặt trước"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/expansion-reservation-required.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A small Korean restaurant entrance, a tasteful dark wood framed cream notice with large dark Hangul, normal daylight. Exact target text verbatim: \"예약 필수\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+      },
+      "translations": {
+        "en": {
+          "meaning": "Reservation required",
+          "context": "You must book before visiting or using the service.",
+          "tip": "Check booking method, party size, date, time and change or cancellation terms."
+        },
+        "ja": {
+          "meaning": "要予約",
+          "context": "訪問や利用の前に予約が必要という案内です。",
+          "tip": "予約方法・人数・日時・変更や取消条件を確認しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "必须预约",
+          "context": "表示到访或使用服务前必须先预约。",
+          "tip": "确认预约方式、人数、日期、时间及变更取消条件。"
+        },
+        "zh-TW": {
+          "meaning": "必須預約",
+          "context": "表示到訪或使用服務前必須先預約。",
+          "tip": "確認預約方式、人數、日期、時間及變更取消條件。"
+        },
+        "vi": {
+          "meaning": "Phải đặt trước",
+          "context": "Phải đặt trước khi đến hoặc dùng dịch vụ.",
+          "tip": "Kiểm tra cách đặt, số người, ngày giờ và điều kiện đổi hoặc hủy."
+        }
+      }
+    },
+    {
+      "cardId": "receipt-sign",
+      "id": "replacement-receipt",
+      "word": "영수증",
+      "en": "Receipt",
+      "category": "shops",
+      "reading": "yeong-su-jeung",
+      "context": "물건이나 서비스의 값을 냈다는 내역을 보여 주는 증빙이에요. 상품 이름과 금액 등이 적혀 있어요.",
+      "tip": "결제 금액과 구매한 상품이 맞는지 확인하고, 교환이나 환불을 문의할 때 필요할 수 있으니 보관하세요.",
+      "phrase": "영수증 주세요.",
+      "quiz": "결제한 상품과 금액을 확인하려고 직원에게 [빈칸]을 요청했어요.",
+      "translations": {
+        "en": {
+          "meaning": "Receipt",
+          "context": "A record showing that you paid for goods or services, usually listing the items and amounts.",
+          "tip": "Check the items and total, and keep it in case you need to ask about an exchange or refund."
+        },
+        "ja": {
+          "meaning": "レシート",
+          "context": "商品やサービスの代金を支払った記録で、品名や金額などが書かれています。",
+          "tip": "商品と金額を確認し、交換や返金の相談に備えて保管しましょう。"
+        },
+        "zh-CN": {
+          "meaning": "购物小票",
+          "context": "证明已支付商品或服务费用的凭据，通常列有商品名称和金额。",
+          "tip": "核对商品与付款金额，并保留小票，以便咨询换货或退款。"
+        },
+        "zh-TW": {
+          "meaning": "收據",
+          "context": "證明已支付商品或服務費用的憑據，通常列有商品名稱與金額。",
+          "tip": "核對商品與付款金額，並保留收據，以便詢問換貨或退款。"
+        },
+        "vi": {
+          "meaning": "Biên lai thanh toán",
+          "context": "Chứng từ ghi việc đã trả tiền cho hàng hóa hoặc dịch vụ, thường có tên hàng và số tiền.",
+          "tip": "Kiểm tra món hàng và tổng tiền, rồi giữ lại để hỏi về đổi hoặc trả hàng khi cần."
+        }
+      },
+      "meanings": {
+        "en": "Receipt",
+        "ja": "レシート",
+        "zh-CN": "购物小票",
+        "zh-TW": "收據",
+        "vi": "Biên lai thanh toán"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/replacement-receipt.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Use case: photorealistic-natural. Create ONE documentary smartphone photograph of a physical Korean sign for a reading learning app. An everyday Korean neighborhood shop checkout counter, a small slightly worn off-white printed sign in a clear acrylic holder next to an ordinary receipt printer. The paper receipt emerging from the printer has no readable letters or numbers. The sign is the clear focal point, real scratches on acrylic and natural matte paper texture. Exact Korean sign text, verbatim: \"영수증\". Only this word is readable anywhere. Large correct Hangul, physically printed in bold dark navy ink, no digital text overlay. STRICTLY front-facing straight-on eye-level view, no tilted or side angle. Entire rectangular sign visible around the image center; target text approximately x=.24..76 and y=.36..57. Landscape 4:3. Ordinary store lighting, believable grain, subtle wear and imperfect reflections. Natural photography, not illustration, CGI, glossy stock advertising, fake bokeh, cinema grading, collage or watermark. A fictional learning example, no brand names."
+      }
+    },
+    {
+      "cardId": "one-way-sign",
+      "word": "일방통행",
+      "en": "One-way traffic",
+      "category": "transport",
+      "reading": "il-bang-tong-haeng",
+      "context": "차량이 표시된 화살표 방향으로만 통행할 수 있는 도로라는 뜻이에요.",
+      "tip": "운전하거나 자전거로 이동할 때 화살표와 현장 표지를 확인하세요. 길을 건널 때는 일방통행 도로에서도 양쪽을 살피세요.",
+      "phrase": "이 길은 일방통행인가요?",
+      "quiz": "차가 한 방향으로만 다니는 길이라서 [빈칸] 표지판의 화살표를 확인했어요.",
+      "translations": {
+        "en": {
+          "meaning": "One-way traffic",
+          "context": "Vehicles may travel along this road only in the direction shown by the arrow.",
+          "tip": "When driving or cycling, check the arrow and signs on site. Look both ways before crossing, even on a one-way street."
+        },
+        "ja": {
+          "meaning": "一方通行",
+          "context": "車両は矢印が示す方向にだけ通行できる道路という意味です。",
+          "tip": "運転や自転車での移動では、矢印と現地の標識を確認しましょう。一方通行の道路でも、横断前には左右を確認してください。"
+        },
+        "zh-CN": {
+          "meaning": "单向通行",
+          "context": "表示车辆只能按照箭头所指的方向通行。",
+          "tip": "开车或骑自行车时，请确认箭头和现场标志。即使是单行道，过马路前也要观察两边。"
+        },
+        "zh-TW": {
+          "meaning": "單向通行",
+          "context": "表示車輛只能按照箭頭所指的方向通行。",
+          "tip": "開車或騎自行車時，請確認箭頭和現場標誌。即使是單行道，過馬路前也要觀察兩側。"
+        },
+        "vi": {
+          "meaning": "Đường một chiều",
+          "context": "Các phương tiện chỉ được đi theo hướng mũi tên trên đường này.",
+          "tip": "Khi lái xe hoặc đi xe đạp, hãy kiểm tra mũi tên và biển báo tại chỗ. Dù là đường một chiều, vẫn quan sát cả hai phía trước khi sang đường."
+        }
+      },
+      "meanings": {
+        "en": "One-way traffic",
+        "ja": "一方通行",
+        "zh-CN": "单向通行",
+        "zh-TW": "單向通行",
+        "vi": "Đường một chiều"
+      },
+      "photo": {
+        "kind": "generated",
+        "file": "generated/replacement-one-way.jpg",
+        "generator": "OpenAI ImageGen",
+        "prompt": "Photorealistic natural documentary photograph for a Korean sign learning app. Straight-on eye-level close photograph of a real Korean blue rectangular one-way traffic sign mounted on a galvanized street pole in an ordinary quiet Korean neighborhood. Sign centered, entire rectangle visible, occupies 70 percent of width, between 25 and 70 percent of image height. Blue reflective metal with subtle weathering, bolt heads, white right-pointing arrow on upper half and exact bold white Hangul \"일방통행\" on lower half, correctly spelled 일 방 통 행. Soft overcast daylight, everyday muted buildings softly blurred behind, authentic smartphone photograph, no illustration, no CGI, no extra text, no watermark. Square composition."
+      }
+    }
+  ],
+  "retired": [
+    {
+      "cardId": "fixed-price-sign",
+      "word": "정찰제"
+    },
+    {
+      "cardId": "brand-muji-word",
+      "word": "무지"
+    },
+    {
+      "cardId": "food-sampling-sign",
+      "word": "시식"
+    }
+  ]
+}

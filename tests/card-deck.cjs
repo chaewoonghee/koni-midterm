@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict'),path=require('node:path'),{pathToFileURL}=require('node:url');
+const {chromium}=require(process.env.PLAYWRIGHT_PATH||'playwright');
+(async()=>{const b=await chromium.launch({headless:true,channel:'msedge'});try{
+ const p=await b.newPage({viewport:{width:390,height:844}}),errors=[];p.on('pageerror',e=>errors.push(e.message));const action=n=>p.locator(`[data-action="${n}"]`),stored=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('side-street-prototype-v1')));
+ await p.goto(pathToFileURL(path.resolve('index.html')).href);await p.evaluate(()=>localStorage.clear());await p.reload();await action('start-intro').click();await p.waitForTimeout(250);
+ assert.equal(await p.locator('.deck-back').count(),9);assert.equal(await p.locator('.deck-next').getAttribute('data-card'),'exchange-word');assert.equal(await p.locator('.next-caption strong').innerText(),'환전');assert.equal(await p.locator('.deck-next button').count(),0);
+ await p.screenshot({path:'test-results/card-stack.png'});await action('reveal').click();await p.waitForTimeout(250);const area=await p.locator('.photo-area').boundingBox();
+ await p.mouse.move(area.x+area.width*.3,area.y+area.height*.45);await p.mouse.down();await p.mouse.move(area.x+area.width*.78,area.y+area.height*.45,{steps:12});const shifted=await p.locator('#study-card').boundingBox(),next=await p.locator('.deck-next').boundingBox();assert.ok(shifted.x>next.x+70);assert.equal((await stored()).session.index,0);await p.screenshot({path:'test-results/swipe-next-preview.png'});await p.mouse.up();await p.waitForTimeout(250);
+ assert.equal((await stored()).session.index,1);assert.equal(await p.locator('.deck-back').count(),8);assert.equal(await p.locator('.deck-next').getAttribute('data-card'),'entrance-word');await action('undo').click();assert.equal(await p.locator('.deck-back').count(),9);
+ // A short drag returns to the same card without changing the stack.
+ const a=await p.locator('.photo-area').boundingBox();await p.mouse.move(a.x+a.width*.3,a.y+a.height*.4);await p.mouse.down();await p.mouse.move(a.x+a.width*.4,a.y+a.height*.4,{steps:5});await p.mouse.up();await p.waitForTimeout(250);assert.equal((await stored()).session.index,0);assert.equal(await p.locator('.deck-back').count(),9);
+ await action('select-word').click();assert.equal(await p.locator('.deck-next').isVisible(),false);await action('select-word').click();assert.equal(await p.locator('.deck-next').isVisible(),true);
+ while((await stored()).session.index<(await stored()).session.ids.length-1){if(await action('reveal').count())await action('reveal').click();await action('right').click();await p.waitForTimeout(200);}
+ await p.reload();await p.locator('[data-tab="learn"]').click();await action('learn-start').click();await action('continue').click();assert.equal(await p.locator('.deck-back').count(),0);assert.match(await p.locator('.deck-count').innerText(),/마지막/);await action('reveal').click();await action('right').click();await p.locator('[data-screen="result"]').waitFor();
+ assert.deepEqual(errors,[]);console.log('PASS: exact stack count, real next-card preview during drag, advance/undo, short-drag reset, selection mode and last-card completion.');
+}finally{await b.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

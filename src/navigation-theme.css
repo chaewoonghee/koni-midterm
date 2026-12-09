@@ -1,0 +1,70 @@
+/* A persistent dock inside the phone; its own row keeps content unobstructed. */
+.brand-logo{display:block;width:42px;height:42px;object-fit:contain;flex:none}
+.topbar .wordmark:has(.brand-logo){gap:9px}
+.app>.screen{flex:1;height:auto;overflow:hidden}
+.main-navigation{flex:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;margin:5px 12px 10px;padding:7px 5px;border:1px solid #e1e5ee;border-radius:28px;background:#fff;box-shadow:0 4px 18px #2a416a0d;isolation:isolate}
+.main-nav-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;min-height:54px;padding:2px 0;border-radius:19px;background:transparent;color:#747b89;font-size:10px;font-weight:600;line-height:1.3;white-space:nowrap}
+.main-nav-icon{display:grid;place-items:center;width:42px;height:30px;border-radius:14px;transition:background .15s,color .15s}
+.main-nav-item.is-current{color:#3558b5}
+.main-nav-item.is-current .main-nav-icon{background:#e7edff}
+.main-nav-item:hover{background:#f4f6fc}
+.main-nav-item:focus-visible{outline:2px solid #4869ce;outline-offset:1px}
+.app:has(.main-navigation) .bottom-actions{padding-bottom:5px}
+.device:has(.main-navigation)>.toast{bottom:92px}
+.more-body h2{font-size:27px;letter-spacing:-1px;margin:12px 0 10px}
+.more-description{font-size:13px;color:#737b8b;line-height:1.6;margin-bottom:24px}
+.more-menu{display:flex;flex-direction:column;gap:10px}
+.more-row{display:flex;align-items:center;gap:12px;width:100%;min-height:86px;padding:15px 13px;text-align:left;border:1px solid #e5e8ef;border-radius:19px;background:white;color:#293143}
+.more-icon{display:grid;place-items:center;width:43px;height:43px;flex:none;border-radius:14px;background:#eef2ff;color:#4b67bd}
+.more-row:nth-child(2) .more-icon{background:#e7f3ed;color:#3d856c}
+.more-row:nth-child(3) .more-icon{background:#f3edfb;color:#8b68b5}
+.more-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:5px}
+.more-copy strong{font-size:14px;font-weight:650}
+.more-copy small{font-size:11px;color:#747c8b;line-height:1.5}
+.more-row>svg{flex:none;color:#939aaa}
+@media(max-width:350px){.main-navigation{margin-left:9px;margin-right:9px}.main-nav-item{font-size:10px}.more-row{gap:9px;padding:12px 10px}.more-copy small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.main-nav-icon{transition:none}}
+.learning-categories h2{font-size:28px;line-height:1.3;letter-spacing:-1px;margin:9px 0 10px}
+.learning-description{font-size:12px;line-height:1.6;color:#737b8b;margin:0 0 18px}
+.learning-category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-bottom:8px}
+.learning-category{display:flex;flex-direction:column;gap:9px;text-align:left;min-width:0;min-height:130px;padding:14px 12px;border:1px solid #e2e6ef;border-radius:19px;background:#fff;color:#283244}
+.learning-category.selected{border-color:#718be0;background:#edf2ff;box-shadow:inset 0 0 0 1px #718be0}
+.learning-category-top{display:flex;align-items:center;gap:6px;width:100%}
+.learning-category-icon{display:grid;place-items:center;width:32px;height:32px;border-radius:11px;background:#f0f3fa;color:#5270bd}
+.learning-category-count{margin-left:auto;font-size:11px;color:#68788f;white-space:nowrap}
+.learning-category-check{display:grid;place-items:center;flex:none;width:18px;height:18px;border:1px solid #d2d9e7;border-radius:50%}
+.selected .learning-category-check{background:#4e6cc4;border-color:#4e6cc4;color:#fff}
+.learning-category strong{font-size:14px;line-height:1.4}
+.learning-category small{font-size:10px;color:#747f90;line-height:1.6;overflow-wrap:anywhere}
+.learning-brand-option{grid-column:1/-1;min-height:116px}
+.learning-category:focus-visible{outline:2px solid #3558b5;outline-offset:2px}
+.learning-progress-note{font-size:10px;line-height:1.6;color:#7a8494;margin:-8px 0 15px}
+.category-progress{display:flex;flex-direction:column;gap:7px;width:100%;margin-top:auto;padding-top:4px}
+.category-progress-copy{display:flex;justify-content:space-between;align-items:center;gap:4px;font-size:10px;line-height:1.5;color:#66758e;white-space:nowrap}
+.category-progress-percent{font-weight:700;color:#4c67b5}
+.category-progress-track{display:block;height:5px;overflow:hidden;border-radius:8px;background:#e8ecf4}
+.category-progress-track>span{display:block;height:100%;border-radius:inherit;background:#6b85d9}
+.selected .category-progress-track{background:#dbe3fa}
+.learning-selection{margin:0 0 9px;text-align:center;color:#536797;font-size:11px;line-height:1.5}
+.learning-start .foot-hint{margin-bottom:2px}
+.resume-choice{display:flex;flex-direction:column;gap:6px;justify-content:center;align-items:center;padding:13px 12px;line-height:1.4}
+.resume-choice small{font-size:11px;font-weight:400;opacity:.82}
+.resume-choice+.resume-choice{margin-top:10px}
+.resume-dialog .text-button{width:100%}
+@media(max-width:350px){.learning-category{padding:12px 10px}.learning-category strong{font-size:12px}.learning-category-count{font-size:10px}}
+@media(max-height:650px){
+ .learning-categories h2{font-size:22px;margin:5px 0 8px;line-height:1.35}
+ .learning-categories h2 br{display:none}
+ .learning-description{font-size:11px;margin-bottom:11px}
+ .learning-category{min-height:112px;gap:7px;padding:10px}
+ .learning-start .foot-hint{display:none}
+}
+/* Compact home action leaves room for category browsing. */
+[data-screen="home"] .home-start,[data-screen="intro"] .home-start{padding:8px 22px 4px}
+[data-screen="home"] .home-start .primary,[data-screen="intro"] .home-start .primary{min-height:44px;padding:9px 14px;border-radius:13px;font-size:13px}
+.home-start .foot-hint{display:none}
+.travel-welcome+.section-heading{margin-top:22px}
+.section-heading.home-topics-heading{margin-top:28px;margin-bottom:16px}
+.app{overflow:hidden}.app>.screen{flex:1 1 0;min-height:0}.scroll-body{min-height:0;-webkit-overflow-scrolling:touch}
+.study-card{-webkit-user-select:none;-webkit-touch-callout:none}.study-card .photo-area{touch-action:pan-y}.study-card[data-selecting="true"] .photo-area{touch-action:none}
+@media(max-width:740px){.device{height:100vh;height:100dvh}.app{min-height:0}.scroll-body{overscroll-behavior-y:contain}}

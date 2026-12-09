@@ -1,0 +1,1011 @@
+{
+  "name": "Tiếng Việt",
+  "ui": {
+    "home": "Trang chủ",
+    "learn": "Học",
+    "photo": "Đọc biển hiệu",
+    "saved": "Sổ tay du lịch",
+    "more": "Thêm",
+    "settings": "Cài đặt",
+    "tagline": "Học tiếng Hàn du lịch qua biển hiệu",
+    "intro_eyebrow": "KOREA, IN YOUR WORDS",
+    "home_eyebrow": "Đọc biển hiệu, nói tiếng Hàn",
+    "home_title": "Trước chuyến đi, hãy",
+    "home_title_2": "đọc biển hiệu nhé.",
+    "home_description": "Biến biển hiệu trước mắt thành câu tiếng Hàn hữu ích.",
+    "home_description_2": "Học một câu rồi thử dùng khi du lịch Hàn Quốc.",
+    "today_sign": "Biển hiệu hôm nay · thay đổi mỗi ngày",
+    "choose_place": "Hôm nay mình đi đâu?",
+    "choose_place_hint": "Tiếng Hàn dùng khi du lịch",
+    "choose_topic": "Chọn chủ đề",
+    "learn_title": "Bạn muốn học",
+    "learn_title_2": "biển hiệu nào?",
+    "learn_hint": "Chọn một chủ đề để bắt đầu.",
+    "quiz": "Trắc nghiệm điền từ",
+    "quiz_hint": "Hoàn thành câu bằng từ đã học. Tối đa 10 câu.",
+    "all_signs": "Tất cả biển hiệu",
+    "food": "Quán ăn·cà phê",
+    "shops": "Cửa hàng",
+    "transport": "Giao thông·chỉ đường",
+    "places": "Địa điểm thường ngày",
+    "notices": "Giờ mở cửa·thông báo",
+    "brands": "Thương hiệu hữu ích",
+    "study_start": "Bắt đầu học các biển hiệu này",
+    "study_start_brand": "Học tên thương hiệu",
+    "study_progress": "Biển hiệu được đánh giá ít nhất một lần sẽ được tính vào tiến độ.",
+    "all_signs_hint": "Biển hiệu thường gặp khi du lịch Hàn Quốc",
+    "learn_all_hint": "Học tất cả biển hiệu trong chủ đề này theo tốc độ của bạn.",
+    "korean_sign": "Biển hiệu tiếng Hàn",
+    "english_meaning": "Ý nghĩa",
+    "read_as": "Cách đọc",
+    "look_sign": "Hãy quan sát kỹ biển hiệu",
+    "image_notice": "Hình minh họa có thể khác thiết kế và cách ghi trên biển hiệu thực tế.",
+    "photo_zoom": "Phóng to ảnh",
+    "pronounce": "Nghe phát âm",
+    "pronounce_stop": "Dừng phát âm",
+    "typecast_voice": "Typecast · Hyoeun",
+    "travel_tip": "Mẹo du lịch",
+    "know_more": "Nên biết",
+    "travel_tip_view": "Xem mẹo du lịch ↓",
+    "compare": "So sánh cách diễn đạt ↔",
+    "remaining_signs": "Biển hiệu còn lại",
+    "current_card": "bao gồm thẻ này",
+    "swipe_hint": "Cuộn xuống để xem nghĩa, rồi vuốt trái hoặc phải để đánh giá.",
+    "review_again": "Ôn tập lại",
+    "know_it": "Mình biết rồi",
+    "study_close": "Đóng phần học",
+    "undo_last": "Hoàn tác đánh giá gần nhất",
+    "completed": "hoàn thành",
+    "camera_title": "Chụp và kiểm tra biển hiệu",
+    "capture_heading": "Chụp ảnh để đọc biển hiệu",
+    "capture_hint": "Để chữ lớn và chụp thẳng từ phía trước, ảnh sẽ dễ nhận diện hơn.",
+    "take_photo": "Chụp ảnh",
+    "choose_photo": "Chọn ảnh",
+    "photo_library": "Ảnh đã lưu",
+    "capture_read": "Đọc chữ trong ảnh",
+    "capture_reading": "Đang đọc chữ…",
+    "capture_translate": "Dịch sang tiếng Việt",
+    "capture_translating": "Đang dịch sang tiếng Việt…",
+    "capture_check": "So sánh với cụm từ đã học",
+    "capture_retry": "Vui lòng thử lại.",
+    "capture_fail": "Không đọc được chữ trên biển hiệu. Hãy chụp gần hơn để chữ rõ nét rồi thử lại.",
+    "camera_denied": "Không thể dùng máy ảnh. Hãy cấp quyền trong cài đặt trình duyệt hoặc chọn ảnh có sẵn.",
+    "location_denied": "Không thể xác định vị trí. Hãy cho phép truy cập vị trí trong trình duyệt hoặc tìm địa điểm theo tên.",
+    "offline_error": "Không có kết nối Internet. Hãy kiểm tra kết nối rồi thử lại.",
+    "map_error": "Không tải được bản đồ. Vui lòng thử lại sau.",
+    "nearby_error": "Không tìm thấy địa điểm gần đây. Hãy kiểm tra quyền vị trí và kết nối Internet.",
+    "quiz_start": "Bắt đầu trắc nghiệm",
+    "quiz_next": "Câu tiếp theo",
+    "quiz_result": "Xem kết quả",
+    "quiz_blank_prompt": "Chọn từ phù hợp để điền vào chỗ trống.",
+    "quiz_correct": "Chính xác!",
+    "quiz_try_again": "Mình cùng xem lại nhé.",
+    "quiz_answer": "Đáp án đúng",
+    "quiz_my_choice": "Bạn đã chọn",
+    "quiz_progress": "Tiến độ trắc nghiệm",
+    "quiz_no_signs": "Hãy học ít nhất 2 biển hiệu để bắt đầu trắc nghiệm.",
+    "quiz_saved": "Điểm trắc nghiệm không ảnh hưởng đến tiến độ học biển hiệu hay lịch ôn tập.",
+    "settings_title": "Điều chỉnh",
+    "settings_title_2": "cách học của bạn",
+    "language": "Ngôn ngữ giao diện",
+    "rating_position": "Vị trí nút đánh giá",
+    "learning_settings": "Cài đặt học tập",
+    "travel_prep": "Chuẩn bị du lịch",
+    "app_info": "Thông tin ứng dụng",
+    "rating_standard": "Ôn lại ở bên trái · Đã biết ở bên phải",
+    "rating_reversed": "Đã biết ở bên trái · Ôn lại ở bên phải",
+    "saved_on_device": "Lưu trên thiết bị này",
+    "offline_download": "Tải nội dung để học ngoại tuyến",
+    "photo_credits": "Nguồn ảnh",
+    "more_title": "Chuẩn bị chuyến đi và ghi chú",
+    "more_hint": "Tìm các tính năng cần thiết tại đây.",
+    "back": "Quay lại",
+    "home_back": "Về trang chủ",
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "delete": "Xóa",
+    "search": "Tìm kiếm",
+    "loading": "Đang tải…",
+    "permission": "Quyền truy cập",
+    "no_results": "Không tìm thấy kết quả.",
+    "translation_failed": "Không tải được bản dịch. Hãy kiểm tra kết nối rồi thử lại.",
+    "intro_title": "Biển hiệu Hàn Quốc,",
+    "intro_title_2": "thành tiếng Hàn của bạn.",
+    "intro_description": "Đọc biển hiệu, hiểu ý nghĩa,",
+    "intro_description_2": "rồi thử dùng khi du lịch Hàn Quốc.",
+    "intro_greeting": "Xin chào!",
+    "intro_start": "Bắt đầu học biển hiệu",
+    "intro_helper": "Không cần đăng ký · 3 phút mỗi ngày · Câu hữu ích khi du lịch Hàn Quốc",
+    "home_title_3": "Trước chuyến đi, hãy bắt đầu",
+    "home_title_4": "từ biển hiệu nhé.",
+    "home_description_3": "Biến biển hiệu trước mắt thành câu tiếng Hàn hữu ích.",
+    "home_description_4": "Học một câu rồi thử sử dụng trong chuyến đi.",
+    "no_review_now": "Hiện không có biển hiệu nào cần ôn.",
+    "lesson_question": "Hãy thử đọc biển hiệu",
+    "tip_phrase": "Hãy nói như sau",
+    "lesson_skip_hint": "Cuộn xuống để xem nghĩa, rồi vuốt sang trái hoặc phải để đánh giá.",
+    "quiz_intro_badge": "Ôn lại từ đã học",
+    "quiz_intro_title": "Điền từ vào chỗ",
+    "quiz_intro_title_2": "trống trong câu nhé.",
+    "quiz_intro_description": "Chọn từ phù hợp nhất trong những từ bạn đã học.",
+    "quiz_words_learned": "Số từ đã học đến nay",
+    "quiz_limit": "Tối đa 10 câu mỗi lượt",
+    "quiz_too_few": "Hãy học ít nhất 2 biển hiệu để bắt đầu.",
+    "quiz_score_good": "Làm tốt lắm!",
+    "quiz_wrong_description": "Xem lại câu sai rồi thử lại nhé.",
+    "quiz_all_correct": "Bạn đã trả lời đúng tất cả!",
+    "quiz_wrong_answer": "Đáp án của bạn",
+    "quiz_correct_answer": "Đáp án đúng",
+    "quiz_retry_wrong": "Làm lại câu sai",
+    "quiz_new_set": "Bắt đầu bài kiểm tra mới",
+    "quiz_return": "Quay lại học",
+    "quiz_select_one": "Hãy chọn một đáp án.",
+    "quiz_score_label": "điểm",
+    "quiz_lesson_done": "Hoàn thành bài học",
+    "quiz_resume_review": "Biển hiệu được đánh dấu ôn tập",
+    "quiz_next_appearance": "sẽ xuất hiện lại vào thời gian đã định.",
+    "capture_disclosure": "Khi dịch, văn bản phía trên được gửi đến MyMemory. Ảnh không được tải lên.",
+    "capture_result_note": "Hãy đối chiếu ảnh để kiểm tra chữ được nhận dạng hoặc gợi ý có chính xác không.",
+    "capture_privacy": "Ảnh được xử lý trong trình duyệt và không gửi lên máy chủ.",
+    "settings_storage": "Tiến độ được lưu trong trình duyệt này. Dữ liệu có thể mất nếu xóa dữ liệu trình duyệt, dùng chế độ riêng tư hoặc đổi thiết bị.",
+    "settings_typecast": "Phát âm sử dụng giọng Hyoeun của Typecast.",
+    "settings_photo_note": "Ảnh biển hiệu gồm hình minh họa học tập và ảnh chụp thực tế tại Hàn Quốc.",
+    "settings_reset_note": "Chỉ đặt lại tiến độ học; nội dung biển hiệu vẫn được giữ.",
+    "capture_auto_save_note": "Ảnh chụp sẽ tự động được lưu vào thư viện. Với ảnh chọn từ thư viện, hãy nhấn nút lưu bên dưới.",
+    "capture_select_region": "Kéo chọn vùng chữ cần đọc. Nếu không chọn, ứng dụng sẽ đọc toàn bộ ảnh.",
+    "capture_reset_region": "Đặt lại vùng chọn và điều chỉnh ảnh",
+    "capture_adjust": "Chỉnh độ nghiêng và độ sáng",
+    "capture_direction": "Thứ tự đọc",
+    "capture_order_hint": "Ứng dụng tự nhận biết dòng ngang và cột dọc. Nếu sai thứ tự, hãy chọn lại rồi đọc lần nữa.",
+    "capture_stop_ocr": "Dừng nhận dạng",
+    "capture_storage_note": "Ảnh đã giảm dung lượng và chữ bạn xác nhận được lưu trong trình duyệt này.",
+    "capture_empty_title": "Bạn vừa gặp biển hiệu nào?",
+    "capture_empty_hint": "Chụp ảnh hoặc chọn ảnh từ thư viện.",
+    "capture_formats": "JPG · PNG · WebP · BMP, tối đa 12 MB",
+    "capture_layout_candidates": "Thứ tự đọc có thể có · Đối chiếu với ảnh",
+    "capture_text_candidates": "Kết quả gợi ý · Đối chiếu với ảnh",
+    "capture_raw_result": "Kết quả nhận dạng chưa xác nhận",
+    "capture_confirm_ocr": "Chữ này khớp với ảnh · Xác nhận",
+    "capture_edit_label": "Kiểm tra chữ · Có thể chỉnh sửa trực tiếp",
+    "capture_privacy_full": "Ảnh được xử lý trong trình duyệt và không gửi lên máy chủ. Lần đầu nhận dạng, ứng dụng sẽ tải công cụ OCR và dữ liệu tiếng Hàn. Ảnh chụp được lưu tự động; với ảnh chọn từ thư viện, hãy nhấn nút lưu. Có thể mở lại ảnh đã lưu trong thư viện.",
+    "review_header": "Tìm hiểu trải nghiệm ghé thăm và câu tiếng Hàn có thể dùng tại đó.",
+    "review_disclaimer": "Đây là đánh giá mẫu cho bản thử nghiệm, không phải chia sẻ của khách thật. Ghi chú của bạn chỉ lưu trên thiết bị này.",
+    "other_reviews": "Ghi chú của khách khác · Ví dụ",
+    "sample_review": "Đánh giá mẫu",
+    "phrase_used": "Câu có thể thử:",
+    "private_record": "Đây là ghi chú riêng tư, không chia sẻ với người khác.",
+    "satisfaction": "Đánh giá",
+    "visit_and_korean": "Trải nghiệm ghé thăm và câu tiếng Hàn đã dùng",
+    "review_length": "5–500 ký tự · lưu trên thiết bị này",
+    "save_my_review": "Lưu đánh giá của tôi",
+    "review_title_edit": "Sửa đánh giá của tôi",
+    "review_title_write": "Viết đánh giá của tôi",
+    "travel_moments": "Ghi lại chuyến đi",
+    "travel_moments_hint": "Sắp xếp những nơi muốn đến và đã ghé qua, kèm ghi chú.",
+    "saved_places_note": "Danh sách được nhóm theo ảnh biển hiệu. Kết quả gần đây có thể không phải đúng địa điểm trong ảnh.",
+    "visited_empty": "Bạn chưa ghé thăm nơi nào",
+    "want_empty": "Chưa có địa điểm muốn đến",
+    "visited_empty_hint": "Sau khi ghé thăm, hãy chuyển địa điểm từ Muốn đến sang Đã ghé.",
+    "want_empty_hint": "Lưu địa điểm từ thẻ học để xem lại sau.",
+    "place_memo_hint": "Ghi lại cảm nhận, món đã gọi hoặc lý do muốn quay lại. Đây là ghi chú riêng, không phải đánh giá công khai.",
+    "my_memo": "Ghi chú của tôi",
+    "memo_length": "/ 2.000 ký tự · lưu trên thiết bị này",
+    "save_memo": "Lưu ghi chú",
+    "empty_memo_delete": "Lưu ghi chú trống sẽ xóa nội dung hiện tại.",
+    "next_word": "Biển hiệu tiếp theo",
+    "meaning_prompt": "Nghĩa là gì?",
+    "last_review": "← Ôn lại",
+    "known_label": "Tôi biết rồi →",
+    "last_rating": "Lựa chọn trước:",
+    "practice_schedule": "Kết quả luyện tập sẽ thay đổi lịch ôn tập tiếp theo.",
+    "rating_setting_hint": "Đổi thứ tự nút cũng đổi hướng vuốt. Lựa chọn được lưu trong trình duyệt này.",
+    "learning_record": "Tiến độ học",
+    "settings_storage_long": "Được lưu trong trình duyệt này. Dữ liệu có thể mất khi xóa dữ liệu trình duyệt, dùng chế độ riêng tư hoặc đổi thiết bị.",
+    "content_version": "Phiên bản nội dung",
+    "app_version": "Phiên bản ứng dụng",
+    "design_version": "Bản xem trước thiết kế 0.1",
+    "settings_photo_long": "Ảnh biển hiệu gồm hình minh họa học tập và ảnh chụp thực tế tại Hàn Quốc.",
+    "learning_record_manage": "Quản lý tiến độ học",
+    "image_current_status": "Ảnh gồm biển hiệu thực tế và hình minh họa học tập. Thông tin trên ảnh phản ánh thời điểm chụp, không xác nhận giờ mở cửa, hàng tồn hoặc hoạt động hiện tại.",
+    "original_photo_meta": "Ảnh gốc và thông tin chụp",
+    "wikimedia_credit": "Dùng ảnh thu nhỏ do Wikimedia cung cấp. Màn hình học chỉ phóng to vùng hiển thị, không chỉnh sửa chữ hay nội dung trên ảnh.",
+    "sample_image_credit": "Ảnh minh họa để học cách đọc biển hiệu Hàn Quốc.",
+    "starter_photo_credit": "Ba ảnh bên dưới là ví dụ ban đầu cho bài học.",
+    "initial_image_credit": "Ảnh ví dụ ban đầu để học đọc biển hiệu.",
+    "recovery_line1": "Không thể tải",
+    "recovery_line2": "tiến độ học",
+    "recovery_line3": "Hãy thử lại hoặc",
+    "recovery_line4": "đặt lại tiến độ học.",
+    "source_original": "Nguồn gốc",
+    "offline_title1": "Trước chuyến đi,",
+    "offline_title2": "mang bài học biển hiệu theo bạn",
+    "offline_description": "Lưu ảnh, chữ Hàn và nghĩa bằng ngôn ngữ đã chọn vào một tệp. Mở bằng trình duyệt để xem nghĩa và vuốt ôn tập không cần mạng.",
+    "offline_step1": "Tải tệp xuống khi có kết nối Internet.",
+    "offline_step2": "Mở tệp HTML trong thư mục Tải xuống bằng trình duyệt.",
+    "offline_step3": "Trước khi đi, bật chế độ máy bay để kiểm tra tệp vẫn mở được.",
+    "offline_warning": "Ứng dụng xem trước tệp trên điện thoại có thể không chạy được nút học. Hãy mở bằng trình duyệt hỗ trợ JavaScript.",
+    "offline_limit": "Tệp này chỉ dùng để ôn biển hiệu; không có nhận dạng và dịch ảnh mới, bản đồ hay âm thanh. Lịch sử ôn tập được lưu riêng trong trình duyệt mở tệp và không đồng bộ với ứng dụng chính.",
+    "offline_brand": "koni · Sổ tay biển hiệu du lịch",
+    "offline_review": "Ôn tập ngoại tuyến",
+    "offline_swipe_hint": "Cuộn xuống dưới ảnh để xem nghĩa, rồi vuốt để đánh giá.",
+    "offline_complete": "Đã ôn tập xong!",
+    "offline_restart": "Xem lại từ đầu",
+    "offline_undo": "↶ Hoàn tác lựa chọn cuối",
+    "offline_brand_title": "koni · Ôn tập ngoại tuyến",
+    "capture_greeting_line": "Học từng biển hiệu",
+    "tmap_car": "Chỉ đường bằng ô tô với TMAP",
+    "tmap_search": "Tìm kiếm bằng TMAP",
+    "tmap_ready": "Đang kết nối TMAP…",
+    "naver_app_note": "Muốn xem chỉ đường trong ứng dụng Naver Map, bạn cần cài ứng dụng trên điện thoại. Trên máy tính hoặc nếu chưa cài, hãy dùng tìm kiếm web Naver Map bên dưới.",
+    "nearby_title1": "Tìm địa điểm",
+    "nearby_title2": "gần vị trí hiện tại",
+    "nearby_intro": "Tìm địa điểm thực tế gần bạn, không nhất thiết là nơi trong ảnh.",
+    "nearby_privacy": "Vị trí chỉ dùng để tìm địa điểm gần đây và chỉ đường, không được lưu. Khi tìm kiếm, vị trí và từ khóa sẽ được gửi đến Kakao.",
+    "nearby_distance": "Theo đường chim bay · bán kính 20 km",
+    "nearby_open_note": "Xem bản đồ để biết quãng đường, thời gian và tình trạng mở cửa hiện tại.",
+    "nearest_result": "Địa điểm phù hợp gần nhất",
+    "kakao_source": "Thông tin địa điểm: tìm kiếm của Kakao · Sắp xếp kết quả phù hợp theo đường chim bay.",
+    "browse_map": "Tìm trực tiếp trên bản đồ",
+    "map_pick_note": "Chọn địa điểm gần bạn trên bản đồ rồi nhấn Chỉ đường. Kakao Map cũng có thể dùng tính năng định vị của ứng dụng.",
+    "map_app_note": "Tìm kiếm và chỉ đường trong ứng dụng bản đồ cần cài ứng dụng đó trên điện thoại. Hãy dùng dịch vụ bản đồ khác cho đến khi kết nối TMAP.",
+    "archive_title": "Biển hiệu bạn đã gặp",
+    "archive_privacy": "Chỉ lưu trong trình duyệt này. Xóa dữ liệu trình duyệt cũng sẽ xóa ảnh.",
+    "archive_retry": "Thử lại",
+    "archive_loading": "Đang tải ảnh…",
+    "archive_empty": "Chưa có ảnh nào được lưu",
+    "archive_empty_hint": "Chụp ảnh trong mục “Chụp và xác nhận biển hiệu”",
+    "archive_empty_hint2": "ảnh sẽ tự động được lưu tại đây.",
+    "archive_take": "Chụp hoặc chọn ảnh",
+    "archive_rename": "Đổi tên",
+    "archive_name": "Tên ảnh",
+    "archive_text": "Chữ đã lưu",
+    "archive_open": "Mở lại ảnh",
+    "archive_delete_confirm": "Xóa ảnh này khỏi thư viện?",
+    "restaurant_say": "Có thể trả lời như sau",
+    "restaurant_title": "Tiếng Hàn dùng ở nhà hàng",
+    "restaurant_intro": "Chọn câu phù hợp từ chào hỏi, gọi món đến thanh toán.",
+    "restaurant_ask": "Bạn cũng có thể hỏi:",
+    "party_size": "Số người đi cùng",
+    "restaurant_offline": "Đây là những câu thường dùng ở nhà hàng. Có thể xem nghĩa tiếng Anh ngoại tuyến.",
+    "compare_title": "So sánh những cụm từ dễ nhầm",
+    "compare_description": "Các chữ khác nhau được tô màu. Hãy xem điểm khác biệt giữa hai cụm từ.",
+    "compare_disclaimer": "Phần so sánh không tính vào tiến độ học. Xem nguồn ảnh của từng biển hiệu để biết loại ảnh và nguồn gốc.",
+    "lens_title": "Ký tự Hàn tương tự · Gợi ý",
+    "lens_check_photo": "Đối chiếu chữ với ảnh",
+    "lens_show_meaning": "Xem nghĩa của chữ đã xác nhận",
+    "lens_read_again": "Nhận dạng ảnh lần nữa",
+    "lens_select_other": "Chọn chữ khác",
+    "lens_swipe_hint": "Vuốt sẽ lưu câu trả lời học tập",
+    "lens_instruction": "Kéo chọn toàn bộ chữ; có thể chọn nhiều dòng và cột dọc cùng lúc. Nếu sai thứ tự, hãy đổi bên dưới. Chỉ phần chữ nhận dạng được gửi đến MyMemory để tra nghĩa tiếng Anh; ảnh không được tải lên.",
+    "lens_order": "Thứ tự đọc",
+    "lens_auto": "Tự động",
+    "lens_horizontal_left": "Ngang · trái sang phải, từ dòng trên xuống",
+    "lens_horizontal_right": "Ngang · phải sang trái, từ dòng trên xuống",
+    "lens_vertical_left": "Dọc · trên xuống dưới, bắt đầu từ cột trái",
+    "lens_vertical_right": "Dọc · trên xuống dưới, bắt đầu từ cột phải",
+    "lens_registered": "Chữ đã đăng ký trong ảnh học này",
+    "lens_registered_hint": "Nhấn vào chữ để xem cách viết và nghĩa đã xác nhận. Khác với kết quả tự nhận dạng ảnh.",
+    "lens_reading": "Đang đọc phần chữ đã chọn…",
+    "lens_translating": "Đang tra nghĩa tiếng Anh…",
+    "lens_selected": "Chữ đã chọn",
+    "lens_edit_if_needed": "Nếu chữ sai, hãy sửa trực tiếp",
+    "lens_edit_meaning": "Xem nghĩa của chữ đã sửa",
+    "quiz_rules": "Mỗi lượt tối đa 10 câu, mỗi câu có {count} lựa chọn. Chọn đáp án để xem đúng sai và lời giải.",
+    "quiz_result_title": "Kết quả bài kiểm tra",
+    "quiz_score_format": "Đúng {score}/{total} câu",
+    "quiz_wrong_prefix": "Đáp án của bạn:",
+    "quiz_correct_prefix": "Đáp án đúng:",
+    "quiz_blank_label": "chỗ trống",
+    "quiz_options_label": "Chọn đáp án",
+    "quiz_learning_heading": "Bạn muốn học thế nào?",
+    "quiz_resume": "Lần học trước đã được tự động lưu.",
+    "answer_save_error": "Không thể lưu lựa chọn này. Hãy thử lại.",
+    "try_again": "Thử lại",
+    "undo_answer": "Hoàn tác lựa chọn",
+    "sign_photo_label": "Ảnh biển hiệu",
+    "zoom_hint": "Chụm hai ngón tay để phóng to · 1×",
+    "failed_photo": "Không thể tải ảnh biển hiệu.",
+    "failed_photo_hint": "Việc này không ảnh hưởng đến tiến độ học.",
+    "capture_bad_format": "Hãy chọn ảnh JPG, PNG, WebP hoặc BMP.",
+    "capture_too_large": "Hãy chọn ảnh nhỏ hơn 12 MB.",
+    "capture_pixel_limit": "Ảnh quá lớn. Hãy giảm xuống còn tối đa 24 megapixel.",
+    "capture_region_small": "Vùng chọn quá nhỏ. Hãy lấy rộng thêm một chút quanh chữ.",
+    "capture_read_done": "Đã đọc được chữ. Hãy đối chiếu với ảnh để xác nhận.",
+    "capture_suggestions": "Kết quả chưa chắc chắn. Hãy đối chiếu các gợi ý chữ Hàn với ảnh rồi chọn.",
+    "capture_no_read": "Không thể đọc chắc chắn tiếng Hàn nên ứng dụng không đoán chữ. Hãy chụp gần hơn hoặc tự nhập.",
+    "capture_translation_network": "Kiểm tra kết nối Internet rồi thử dịch lại.",
+    "capture_saved": "Đã lưu ảnh và chữ vào thư viện.",
+    "capture_auto_save_failed": "Không thể tự động lưu ảnh. Hãy thử lưu lại.",
+    "ocr_engine_timeout": "Tải công cụ nhận dạng quá lâu. Hãy kiểm tra kết nối Internet.",
+    "ocr_engine_download": "Không thể tải công cụ nhận dạng. Hãy kiểm tra kết nối Internet.",
+    "ocr_timeout": "Nhận dạng chữ quá lâu. Hãy chụp gần hơn và chỉ lấy vùng chữ cần đọc.",
+    "ocr_failed": "Không thể nhận dạng tiếng Hàn. Hãy chụp gần chữ hơn hoặc tự nhập.",
+    "location_checking": "Đang xác định vị trí hiện tại của thiết bị…",
+    "nearby_searching": "Đang tìm địa điểm thực tế gần vị trí của bạn…",
+    "nearby_nearest_hint": "Kết quả được sắp xếp theo khoảng cách. Hãy chọn nơi bạn muốn đến để xem đường đi.",
+    "nearby_no_results": "Không tìm thấy địa điểm phù hợp trong bán kính 20 km. Hãy tìm trên bản đồ bên dưới.",
+    "nearby_permission": "Quyền vị trí đang tắt. Hãy cho phép trong trình duyệt hoặc tìm trực tiếp trên bản đồ bên dưới.",
+    "nearby_position_failed": "Không thể lấy vị trí hiện tại. Hãy kiểm tra cài đặt vị trí rồi thử lại.",
+    "nearby_timeout": "Đã hết thời gian xác định vị trí. Hãy thử lại hoặc tìm trực tiếp trên bản đồ.",
+    "nearby_network": "Cần kết nối Internet để tìm kiếm. Hãy kết nối rồi thử lại.",
+    "nearby_rate_limit": "Đã đạt giới hạn tìm kiếm bản đồ. Hãy thử lại sau hoặc dùng bản đồ bên dưới.",
+    "nearby_unavailable": "Tính năng tìm địa điểm gần đây trong ứng dụng chưa khả dụng. Hãy tìm trên bản đồ bên dưới.",
+    "tmap_car_note": "Có thể dùng TMAP khi chọn phương tiện ô tô.",
+    "location_request": "Nhấn nút để trình duyệt yêu cầu quyền truy cập vị trí.",
+    "distance_basis": "đường chim bay",
+    "travel_mode": "Phương tiện di chuyển",
+    "lens_drag_heading": "Kéo chọn chữ trong ảnh",
+    "lens_uncertain": "Kết quả chưa chắc chắn. Hãy so sánh gợi ý với ảnh hoặc tự nhập chữ.",
+    "lens_privacy": "Dịch tự động qua MyMemory · Nếu chữ bị đọc sai, hãy chọn lại.",
+    "lens_region": "Vùng chữ đã chọn",
+    "lens_network": "Kiểm tra kết nối hoặc tự nhập chữ.",
+    "google_directions": "Chỉ đường trên Google Maps",
+    "naver_directions": "Chỉ đường trên ứng dụng Naver Map",
+    "kakao_search": "Tìm trên Kakao Map",
+    "google_search": "Tìm trên Google Maps",
+    "naver_web_search": "Tìm trên web Naver Map",
+    "naver_app_search": "Tìm trong ứng dụng Naver Map",
+    "completed_suffix": "hoàn thành",
+    "learned_fraction": "Đã học {done} / {total}",
+    "new_expression": "Cách diễn đạt mới",
+    "save_future": "Nơi muốn đến",
+    "reset_learning": "Đặt lại lịch sử học",
+    "real_photo": "Ảnh chụp thực tế",
+    "nearby_header": "Địa điểm gần đây · Chỉ đường",
+    "nearby_find": "Tìm địa điểm gần tôi",
+    "nearby_places": "Địa điểm gần đây",
+    "next_review_prefix": "Lần ôn tiếp theo:",
+    "session_count": "{count} biển hiệu trong buổi này",
+    "known_station": "Ga Đại học Nữ Sungshin",
+    "known_donam": "Donam · tên gọi khác của ga",
+    "restaurant_phrase_0": "Xin chào.",
+    "restaurant_phrase_1": "Anh/chị đi mấy người?",
+    "restaurant_phrase_2": "Nhân viên hỏi tổng số người đi cùng, bao gồm cả bạn.",
+    "restaurant_phrase_3": "Anh/chị đã đặt bàn chưa?",
+    "restaurant_phrase_4": "Nhân viên hỏi bạn đã đặt bàn hay chưa.",
+    "restaurant_phrase_5": "Tôi chưa đặt bàn.",
+    "restaurant_phrase_6": "Ăn tại đây hay mang đi?",
+    "restaurant_phrase_7": "Nhân viên hỏi bạn muốn ăn tại chỗ hay mang đồ ăn đi.",
+    "restaurant_phrase_8": "Tôi ăn tại đây.",
+    "restaurant_phrase_9": "Cho tôi mang đi.",
+    "restaurant_phrase_10": "Anh/chị sẵn sàng gọi món chưa?",
+    "restaurant_phrase_11": "Nhân viên hỏi bạn có muốn gọi món bây giờ không.",
+    "restaurant_phrase_12": "Vâng, tôi muốn gọi món.",
+    "restaurant_phrase_13": "Cho tôi xin thực đơn.",
+    "restaurant_phrase_14": "Cho tôi một phần món này.",
+    "restaurant_phrase_15": "Chỉ vào món trên thực đơn.",
+    "restaurant_phrase_16": "Bạn gợi ý món nào?",
+    "restaurant_phrase_17": "Món này có cay không?",
+    "restaurant_phrase_18": "Xin làm ít cay hơn.",
+    "restaurant_phrase_19": "Cho tôi xin nước.",
+    "restaurant_phrase_20": "Cho tôi xin khăn giấy.",
+    "restaurant_phrase_21": "Cho tôi xin thêm món ăn kèm.",
+    "restaurant_phrase_22": "Nhà vệ sinh ở đâu?",
+    "restaurant_phrase_23": "Cho tôi thanh toán.",
+    "restaurant_phrase_24": "Tôi có thể trả bằng thẻ không?",
+    "restaurant_phrase_25": "Cho tôi xin hóa đơn.",
+    "restaurant_phrase_26": "Cảm ơn vì bữa ăn.",
+    "restaurant_phrase_27": "Cảm ơn.",
+    "restaurant_phrase_28": "Tiếng Hàn hữu ích khi đi ăn.",
+    "party_count": "Chúng tôi có {count} người.",
+    "people_count": "{count} người",
+    "guide_offline_note": "Các câu thường dùng ở nhà hàng. Có thể xem nghĩa khi ngoại tuyến.",
+    "guide_reply": "Bạn có thể đáp",
+    "guide_staff": "Nhân viên hỏi",
+    "guide_you": "Bạn nói",
+    "guide_party": "Số người đi cùng",
+    "guide_alternative": "Bạn cũng có thể nghe:",
+    "comparison_0": "Đi vào qua 입구 và đi ra qua 출구.",
+    "comparison_1": "타는 곳 là nơi lên xe, 내리는 곳 là nơi xuống xe.",
+    "comparison_2": "선불 là trả trước, 후불 là trả sau khi dùng dịch vụ.",
+    "comparison_3": "금연구역 cấm hút thuốc, 흡연구역 là khu vực hút thuốc được chỉ định.",
+    "comparison_4": "영업 중 là đang mở cửa, 영업 종료 là đã hết giờ kinh doanh trong ngày.",
+    "comparison_5": "운행 종료 nói về phương tiện ngừng chạy, 영업 종료 nói về cửa hàng hết giờ kinh doanh.",
+    "comparison_6": "오늘 휴무 là nghỉ hôm nay, 임시휴무 là tạm nghỉ, có thể lâu hơn một ngày.",
+    "comparison_7": "Giờ nghỉ là tạm dừng giữa giờ kinh doanh; 영업 종료 là hết giờ trong ngày.",
+    "comparison_8": "품절 là hết hàng; 재료 소진 chỉ việc hết nguyên liệu.",
+    "comparison_9": "출입금지 là cấm vào; 관계자 외 출입금지 chỉ cho người được phép vào.",
+    "comparison_10": "환전 là đổi tiền, 환승 là chuyển tuyến hoặc phương tiện.",
+    "comparison_11": "출구 là lối ra thông thường, 비상구 là lối thoát hiểm.",
+    "comparison_12": "은행 là ngân hàng, 현금인출기 là máy rút tiền.",
+    "comparison_13": "출입구 là lối cả vào và ra, 입구 chỉ lối vào.",
+    "comparison_opposites": "Nghĩa trái ngược",
+    "comparison_opposite_similar": "Nghĩa trái ngược · Chữ gần giống",
+    "comparison_payment": "Chữ gần giống · Thời điểm trả tiền",
+    "comparison_notice": "Chữ gần giống · Chỉ dẫn trái ngược",
+    "comparison_subject": "Chữ gần giống · Đối tượng khác nhau",
+    "comparison_similar": "Nghĩa tương tự",
+    "comparison_resume": "Tình huống tương tự · Có phục vụ lại không",
+    "comparison_stock": "Nghĩa tương tự · Lý do hết hàng",
+    "comparison_access": "Chữ gần giống · Ai được vào",
+    "comparison_spelling": "Chữ gần giống",
+    "comparison_situation": "Nghĩa tương tự · Tình huống sử dụng",
+    "comparison_facility": "Công dụng tương tự · Cơ sở và máy",
+    "comparison_direction": "Chữ gần giống · Hướng vào và ra"
+  },
+  "topicTips": {
+    "food": "Hãy xem thực đơn và hướng dẫn gọi món. Nếu chưa rõ món cay đến mức nào hoặc khẩu phần ra sao, hãy hỏi trước khi gọi.",
+    "shops": "Trước khi trả tiền, hãy kiểm tra giá, phương thức thanh toán và điều kiện mua hàng.",
+    "transport": "Đi theo tuyến và hướng đến ghi trên biển. Trước khi lên xe, hãy xác nhận tuyến, sân ga hoặc chiều đi.",
+    "places": "Kiểm tra giờ mở cửa và dịch vụ có sẵn. Biển hiệu không phải lúc nào cũng có nghĩa là nơi đó đang mở cửa.",
+    "notices": "Đọc kỹ thông báo áp dụng cho ai và vào thời điểm nào. Nếu chưa rõ, hãy hỏi nhân viên trước khi làm theo.",
+    "brands": "Tên thương hiệu được viết theo cách phát âm tiếng Hàn. Hãy xem cửa hàng hoặc thực đơn để biết chi nhánh bán gì."
+  },
+  "contextTemplate": "Đây là biển hiệu tiếng Hàn có nghĩa là “{meaning}”. Nó giúp bạn nhận biết địa điểm, dịch vụ hoặc hướng dẫn; hãy xem thêm thông tin xung quanh trước khi làm theo.",
+  "signs": {
+    "pharmacy-word": {
+      "meaning": "Nhà thuốc",
+      "tip": "Hãy nói với dược sĩ về triệu chứng, thời điểm bắt đầu, thuốc đang dùng và dị ứng thuốc. Hỏi rõ cách dùng thuốc.",
+      "context": "Nơi mua thuốc và hỏi dược sĩ cách dùng; khác với phòng khám (의원).",
+      "phrase": "Tôi nên uống thuốc này như thế nào?"
+    },
+    "exchange-word": {
+      "meaning": "Đổi tiền",
+      "tip": "Hỏi tỷ giá, phí và giấy tờ cần thiết; xác nhận tỷ giá mua vào và bán ra áp dụng thế nào.",
+      "context": "Đổi tiền từ loại tiền tệ này sang loại khác; trên biển hiệu, chỉ quầy đổi tiền.",
+      "phrase": "Tôi có thể đổi sang tiền won Hàn Quốc không?"
+    },
+    "entrance-word": {
+      "meaning": "Lối vào / lối ra",
+      "tip": "Đối chiếu số lối ra của ga với bản đồ; mỗi lối ra dẫn tới một vị trí khác nhau.",
+      "context": "Lối dùng để đi vào hoặc đi ra; bao gồm cả hai hướng."
+    },
+    "no-smoking": {
+      "meaning": "Khu vực cấm hút thuốc",
+      "tip": "Nếu muốn hút thuốc, hãy tìm khu vực được chỉ định. Mức phạt trong ảnh mẫu có thể đã thay đổi.",
+      "context": "Khu vực này cấm hút thuốc."
+    },
+    "pull-door": {
+      "meaning": "Kéo cửa để mở",
+      "tip": "Cầm tay nắm và kéo nhẹ về phía mình. Với cửa tự động hoặc cửa khóa, hãy xem hướng dẫn riêng.",
+      "context": "Kéo cửa về phía mình để mở. 미세요 nghĩa là đẩy."
+    },
+    "sold-out": {
+      "meaning": "Đã bán hết",
+      "tip": "Có thể chỉ một mặt hàng, cỡ hoặc màu đã hết. Hãy hỏi khi nào có hàng lại.",
+      "context": "Một mặt hàng hiện đã hết, không có nghĩa là cả cửa hàng đóng cửa.",
+      "phrase": "Khi nào có hàng trở lại?"
+    },
+    "smoking-area": {
+      "meaning": "Khu vực hút thuốc",
+      "tip": "Chỉ hút trong khu vực có biển cho phép và làm theo hướng dẫn; không phải toàn bộ khu vực xung quanh đều được hút.",
+      "context": "Nơi được chỉ định cho phép hút thuốc."
+    },
+    "bank-word": {
+      "meaning": "Ngân hàng",
+      "tip": "Nói rõ việc cần làm trước khi lấy số thứ tự. Khi đổi tiền, hỏi cần giấy tờ tùy thân nào.",
+      "context": "Nơi gửi, rút hoặc chuyển tiền. Giao dịch tại quầy khác với dùng ATM.",
+      "phrase": "Tôi muốn đổi sang tiền won Hàn Quốc. Tôi có cần lấy số thứ tự không?"
+    },
+    "rest-area": {
+      "meaning": "Trạm dừng nghỉ trên cao tốc",
+      "tip": "Kiểm tra số đơn và quầy nhận món. Nếu đi xe khách, nhớ vị trí xe đỗ và giờ khởi hành.",
+      "context": "Nơi nghỉ trên đường đi, thường có nhà vệ sinh và chỗ ăn uống.",
+      "phrase": "Tôi nhận đồ ăn ở đâu?"
+    },
+    "line-four": {
+      "meaning": "Tuyến số 4",
+      "tip": "Kiểm tra hướng tàu và ga tiếp theo, không chỉ số tuyến, để tránh đi ngược chiều.",
+      "context": "Tuyến tàu điện số 4, đọc là 사호선; không phải cửa ra số 4."
+    },
+    "takeout": {
+      "meaning": "Có thể mua mang đi",
+      "tip": "Khi gọi món, nói rõ mang đi hay ăn tại chỗ; hỏi món đã chọn có thể mang đi không.",
+      "context": "Có thể mang đồ ăn đi; 포장 là đóng gói để mang đi.",
+      "phrase": "Cho tôi mang đi nhé."
+    },
+    "exit": {
+      "meaning": "Lối ra",
+      "tip": "Xem cả mũi tên và số cửa ra. Trong ga, lối ra cũng có thể ghi 나가는 곳.",
+      "context": "Lối từ trong tòa nhà hoặc ga ra ngoài. Lối vào là 입구.",
+      "phrase": "Lối ra số 3 ở đâu?"
+    },
+    "laundry": {
+      "meaning": "Tiệm giặt là",
+      "tip": "Chỉ rõ vết bẩn và nhãn hướng dẫn giặt, hẹn ngày lấy đồ và giữ phiếu nhận.",
+      "context": "Tiệm nhận giặt quần áo hoặc chăn ga, khác với tiệm tự giặt bằng máy.",
+      "phrase": "Vết bẩn này cũng có thể tẩy được không?"
+    },
+    "open": {
+      "meaning": "Đang mở cửa",
+      "tip": "Giờ nhận đơn cuối có thể sớm hơn giờ đóng cửa. Ảnh biển hiệu cũ không xác nhận cửa hàng đang mở.",
+      "context": "Cửa hàng đang phục vụ khách. 영업 종료 nghĩa là đã hết giờ kinh doanh.",
+      "phrase": "Bây giờ tôi có thể gọi món không?"
+    },
+    "restroom": {
+      "meaning": "Nhà vệ sinh",
+      "tip": "Xem dấu hiệu buồng đang có người hay còn trống. Mã cửa nhà vệ sinh ở quán cà phê có thể ở trên hóa đơn; hãy hỏi nhân viên.",
+      "context": "Nhà vệ sinh; có thể kèm chữ chỉ nam hoặc nữ.",
+      "phrase": "Nhà vệ sinh có cần mã vào cửa không?"
+    },
+    "repairs": {
+      "meaning": "Sửa quần áo",
+      "tip": "Khi lên gấu quần, nhờ đánh dấu lúc đang mặc. Thống nhất chỗ sửa, chiều dài và ngày lấy.",
+      "context": "Sửa quần áo, chẳng hạn chỉnh chiều dài hoặc kích cỡ.",
+      "phrase": "Vui lòng sửa ngắn đến độ dài này."
+    },
+    "snacks": {
+      "meaning": "Quán ăn nhẹ Hàn Quốc (bunsik)",
+      "tip": "Xem giá tính theo cuộn, đĩa hay suất. Hỏi độ cay trước khi gọi món.",
+      "context": "Nhóm món ăn bình dân Hàn Quốc như tteokbokki và gimbap, không phải tên một món riêng.",
+      "phrase": "Món bánh gạo cay tteokbokki có cay lắm không?"
+    },
+    "elevator": {
+      "meaning": "Thang máy",
+      "tip": "Để người bên trong ra trước rồi mới vào; kiểm tra tầng và chiều lên xuống.",
+      "context": "Thang máy đi giữa các tầng, khác với thang cuốn."
+    },
+    "closed": {
+      "meaning": "Hôm nay nghỉ",
+      "tip": "Kiểm tra ngày mở lại. Ngày nghỉ định kỳ có thể được ghi là 정기휴무.",
+      "context": "Cửa hàng nghỉ hôm nay, không phải đóng cửa vĩnh viễn (폐업)."
+    },
+    "cash": {
+      "meaning": "Thanh toán bằng tiền mặt",
+      "tip": "Chỉ ghi 현금 결제 không có nghĩa là không nhận thẻ. Hãy hỏi trước khi gọi món nếu cần.",
+      "context": "Thanh toán bằng tiền giấy hoặc tiền xu; không phải thanh toán bằng thẻ.",
+      "phrase": "Tôi cũng có thể thanh toán bằng thẻ không?"
+    },
+    "entrance-sign": {
+      "meaning": "Lối vào",
+      "tip": "Đi theo mũi tên và kiểm tra thêm giờ mở cửa hoặc biển cấm vào.",
+      "context": "Lối vào tòa nhà hoặc khu vực; đối nghĩa là 출구, lối ra."
+    },
+    "transfer-sign": {
+      "meaning": "Chuyển tuyến",
+      "tip": "Kiểm tra tuyến và hướng cần đi, rồi theo biển chuyển tuyến thay vì đi ra ngoài.",
+      "context": "Chuyển sang tuyến hoặc phương tiện khác; biển trong ga chỉ đường chuyển tuyến.",
+      "phrase": "Muốn chuyển sang tuyến số 2 thì tôi đi hướng nào?"
+    },
+    "boarding-sign": {
+      "meaning": "Nơi lên xe",
+      "tip": "Kiểm tra điểm lên xe, tuyến, điểm đến và giờ đi; nhiều tuyến có thể dùng chung một điểm.",
+      "context": "Nơi lên xe buýt hoặc tàu; 승차 có nghĩa tương tự."
+    },
+    "alighting-sign": {
+      "meaning": "Nơi xuống xe",
+      "tip": "Phân biệt với nơi lên xe và nhường lối cho hành khách xuống.",
+      "context": "Nơi xuống xe buýt hoặc tàu; việc xuống xe cũng gọi là 하차."
+    },
+    "ticket-office-sign": {
+      "meaning": "Quầy bán vé",
+      "tip": "Nói điểm đến, ngày giờ và số người; kiểm tra vé và số ghế trước khi rời quầy.",
+      "context": "Quầy bán vé đi lại hoặc vé vào cửa; gần đó có thể có máy bán vé.",
+      "phrase": "Cho tôi một vé đi Busan hôm nay."
+    },
+    "last-train-sign": {
+      "meaning": "Chuyến cuối",
+      "tip": "Kiểm tra chuyến cuối có đến điểm cần xuống không; nếu chuyển tuyến, kiểm tra chuyến cuối của tuyến tiếp theo.",
+      "context": "Chuyến cuối trong ngày của tuyến hoặc hướng đó. 첫차 là chuyến đầu."
+    },
+    "service-ended-sign": {
+      "meaning": "Đã ngừng hoạt động",
+      "tip": "Xác nhận tuyến hoặc hướng đã ngừng chạy, rồi tìm phương án khác và thông tin chuyến tiếp theo.",
+      "context": "Phương tiện đã ngừng chạy, khác với cửa hàng hết giờ kinh doanh."
+    },
+    "business-closed-sign": {
+      "meaning": "Đã đóng cửa hôm nay",
+      "tip": "Đèn còn sáng có thể vì nhân viên đang dọn dẹp. Xem thông báo giờ mở lại.",
+      "context": "Đã hết giờ kinh doanh trong ngày, không phải đóng cửa vĩnh viễn."
+    },
+    "break-time-sign": {
+      "meaning": "Giờ nghỉ giữa buổi",
+      "context": "Tạm ngừng nhận đơn hoặc khách giữa giờ kinh doanh, không phải nghỉ cả ngày.",
+      "tip": "Kiểm tra giờ phục vụ trở lại và giờ nhận đơn cuối nếu có.",
+      "phrase": "Mấy giờ tôi có thể gọi món lại?"
+    },
+    "prepay-sign": {
+      "meaning": "Thanh toán trước",
+      "context": "Trả tiền trước khi nhận đồ ăn hoặc dịch vụ; trái với 후불.",
+      "tip": "Xem cần trả trước tại quầy hay máy đặt món; giữ hóa đơn hoặc số đơn đến lúc nhận."
+    },
+    "postpay-sign": {
+      "meaning": "Thanh toán sau",
+      "context": "Trả tiền sau khi ăn hoặc dùng dịch vụ; trái với 선불.",
+      "tip": "Trước khi rời đi, kiểm tra cần thanh toán tại bàn hay tại quầy.",
+      "phrase": "Cho tôi thanh toán."
+    },
+    "self-service-sign": {
+      "meaning": "Quầy tự phục vụ",
+      "context": "Nơi khách tự lấy nước, món phụ hoặc dụng cụ ăn; những gì được lấy tùy cửa hàng.",
+      "tip": "Xem những gì được tự lấy, lấy vừa đủ và hỏi nếu chưa rõ có tính thêm phí không."
+    },
+    "unmanned-sign": {
+      "meaning": "Không có nhân viên",
+      "tip": "Nếu thanh toán bằng mã vạch, quét từng món và kiểm tra số lượng. Xác nhận trả tiền xong trước khi rời đi.",
+      "context": "Sử dụng máy hoặc làm theo hướng dẫn khi không có nhân viên trực; không có nghĩa là miễn phí.",
+      "phrase": "Tôi không quét được mã vạch."
+    },
+    "no-entry-sign": {
+      "meaning": "Cấm vào",
+      "tip": "Không vào khu vực có biển cấm. Nếu lạc đường, hỏi nhân viên lối khác.",
+      "context": "Không được vào khu vực này; đây không phải lối vào dành cho khách."
+    },
+    "staff-only-sign": {
+      "meaning": "Chỉ dành cho nhân viên được phép",
+      "context": "Chỉ nhân viên hoặc người được phép mới được vào.",
+      "tip": "Cửa mở không có nghĩa là được vào. Hỏi nhân viên nếu đang tìm nhà vệ sinh hoặc lối ra."
+    },
+    "no-outside-food-sign": {
+      "meaning": "Không mang đồ ăn bên ngoài vào",
+      "tip": "Xem quy định trước khi vào; hỏi xem đồ uống mang từ ngoài có bị cấm không.",
+      "context": "Không mang vào đồ ăn mua hoặc chuẩn bị từ nơi khác.",
+      "phrase": "Đồ uống này cũng không được mang vào sao?"
+    },
+    "remove-shoes-sign": {
+      "meaning": "Vui lòng cởi giày trước khi vào",
+      "context": "Lời đề nghị lịch sự cởi giày trước khi vào.",
+      "tip": "Tìm chỗ để giày và xem dép đi trong nhà được dùng ở khu vực nào."
+    },
+    "platform-sign": {
+      "meaning": "Sân ga",
+      "tip": "Kiểm tra số sân ga và điểm đến. Đứng sau vạch an toàn khi chờ.",
+      "context": "Nơi chờ, lên hoặc xuống tàu; cũng có thể ghi 타는 곳."
+    },
+    "express-sign": {
+      "meaning": "Tàu nhanh",
+      "tip": "Kiểm tra tàu có dừng ở ga đích không; cùng tuyến nhưng các chuyến có thể dừng khác nhau.",
+      "context": "Tàu bỏ qua một số ga, khác với tàu dừng ở mọi ga."
+    },
+    "card-recharge-sign": {
+      "meaning": "Nạp tiền thẻ giao thông",
+      "tip": "Đặt thẻ lên đầu đọc và làm theo hướng dẫn thanh toán. Kiểm tra số dư mới rồi lấy lại thẻ.",
+      "context": "Nạp thêm tiền vào thẻ giao thông đang có, không phải mua thẻ mới.",
+      "phrase": "Vui lòng nạp thêm 10.000 won."
+    },
+    "taxi-stand-sign": {
+      "meaning": "Điểm đón taxi",
+      "tip": "Xếp hàng theo hướng dẫn và cho tài xế xem tên hoặc địa chỉ điểm đến bằng tiếng Hàn.",
+      "context": "Nơi được chỉ định để chờ và lên taxi, không phải trạm xe buýt."
+    },
+    "ingredients-sold-out-sign": {
+      "meaning": "Đã hết nguyên liệu",
+      "context": "Nguyên liệu đã hết nên một số hoặc tất cả món không thể làm thêm.",
+      "tip": "Hỏi còn món nào gọi được; có thể chỉ hết một món hoặc quán sẽ đóng sớm.",
+      "phrase": "Còn món nào tôi có thể gọi không?"
+    },
+    "waitlist-sign": {
+      "meaning": "Đăng ký chờ lượt",
+      "tip": "Xem cách đăng ký số người và nhận thông báo; hỏi trước nếu muốn rời khu chờ một lúc.",
+      "context": "Đăng ký để được gọi khi có bàn trống; không có nghĩa là được vào ngay.",
+      "phrase": "Tôi muốn đăng ký chờ bàn cho hai người."
+    },
+    "one-menu-sign": {
+      "meaning": "Mỗi người gọi một món",
+      "context": "Mỗi người được yêu cầu gọi một món, không phải cả bàn chỉ gọi một món.",
+      "tip": "Hỏi đồ uống hoặc suất combo có được tính không, nhất là khi định ăn chung."
+    },
+    "self-water-sign": {
+      "meaning": "Tự lấy nước",
+      "tip": "Tìm cốc và máy hoặc bình nước; làm theo hướng dẫn trả cốc nếu có.",
+      "context": "Khách tự lấy nước uống thay vì nhân viên mang ra.",
+      "phrase": "Tôi có thể lấy nước ở đâu?"
+    },
+    "checkout-sign": {
+      "meaning": "Quầy thanh toán",
+      "tip": "Xếp hàng thanh toán và giữ hóa đơn để hỏi về đổi hoặc trả hàng nếu cần.",
+      "context": "Nơi trả tiền hàng hoặc đồ ăn; có thể khác với quầy gọi món.",
+      "phrase": "Cho tôi xin biên lai."
+    },
+    "tax-free-sign": {
+      "meaning": "Thông tin miễn thuế / hoàn thuế",
+      "tip": "Biển hiệu không bảo đảm bạn đủ điều kiện. Kiểm tra điều kiện, giấy tờ và thủ tục với cửa hàng và hướng dẫn chính thức.",
+      "context": "Thông tin bán hàng miễn thuế hoặc hoàn thuế; Duty Free và Tax Refund có thể có thủ tục khác nhau.",
+      "phrase": "Tôi có được hoàn thuế không?"
+    },
+    "atm-sign": {
+      "meaning": "ATM / máy rút tiền",
+      "tip": "Kiểm tra thẻ được chấp nhận và phí; lấy lại thẻ, tiền và chắc chắn giao dịch đã kết thúc.",
+      "context": "Máy rút tiền mặt bằng tài khoản hoặc thẻ, cũng ghi là ATM."
+    },
+    "emergency-exit-sign": {
+      "meaning": "Lối thoát hiểm",
+      "tip": "Xem trước mũi tên và đường thoát; không chắn cửa và làm theo hướng dẫn tại chỗ khi khẩn cấp.",
+      "context": "Lối thoát khi khẩn cấp như hỏa hoạn; có thể khác lối ra thường dùng."
+    },
+    "slippery-sign": {
+      "meaning": "Cẩn thận sàn trơn",
+      "tip": "Đi chậm, bước ngắn, tránh đổi hướng đột ngột và dùng tay vịn ở cầu thang.",
+      "context": "Cảnh báo sàn có thể ướt hoặc trơn, dễ gây ngã."
+    },
+    "temporarily-closed-sign": {
+      "meaning": "Tạm thời đóng cửa",
+      "tip": "Xem ngày mở lại hoặc thời gian nghỉ; nếu không ghi, liên hệ cửa hàng trước khi đến.",
+      "context": "Tạm nghỉ ngoài lịch thường lệ, không phải đóng cửa vĩnh viễn."
+    },
+    "storage-lockers-sign": {
+      "meaning": "Tủ gửi hành lý",
+      "tip": "Kiểm tra hành lý có vừa trước khi trả tiền. Ghi lại vị trí, số tủ và giữ kín mã hoặc phiếu gửi.",
+      "context": "Tủ để tạm hành lý hoặc đồ đạc, khác với gửi cho nhân viên giữ.",
+      "phrase": "Có tủ gửi đồ lớn đủ để đựng vali không?"
+    },
+    "brand-starbucks-word": {
+      "meaning": "Starbucks · quán cà phê",
+      "tip": "Nói tên đồ uống, cỡ và nóng hay đá; nếu chưa biết tên cỡ, chỉ vào cốc để hỏi.",
+      "context": "Starbucks · quán cà phê",
+      "phrase": "Cho tôi một ly Americano đá cỡ này."
+    },
+    "brand-ediya-word": {
+      "meaning": "Ediya Coffee · quán cà phê",
+      "tip": "Đồ uống lạnh có thể nói 아이스, nóng nói 따뜻하게; kiểm tra món chọn có tùy chọn đó không.",
+      "context": "Ediya Coffee · quán cà phê",
+      "phrase": "Cho tôi loại nóng nhé."
+    },
+    "brand-compose-word": {
+      "meaning": "Compose Coffee · quán cà phê",
+      "tip": "Chọn nóng hoặc đá, rồi kiểm tra phần thêm cà phê hay thay đổi siro trên đơn.",
+      "context": "Compose Coffee · quán cà phê",
+      "phrase": "Đừng cho siro nhé."
+    },
+    "brand-paik-word": {
+      "meaning": "Paik's Coffee · quán cà phê",
+      "tip": "Giữ số đơn đến lúc nhận đồ uống; chỗ nhận có thể ghi 픽업.",
+      "context": "Paik's Coffee · quán cà phê",
+      "phrase": "Tôi nhận đồ uống đã gọi ở đâu?"
+    },
+    "brand-touslesjours-word": {
+      "meaning": "Tous les Jours · tiệm bánh",
+      "tip": "Kiểm tra giá từng chiếc và xem có cần tự lấy bánh bằng khay, kẹp không.",
+      "context": "Tous les Jours · tiệm bánh",
+      "phrase": "Cho tôi một chiếc bánh mì này."
+    },
+    "brand-subway-word": {
+      "meaning": "Subway · tiệm bánh mì sandwich",
+      "tip": "Bạn có thể được hỏi chọn bánh, rau và sốt. Muốn bỏ nguyên liệu nào, nói tên rồi thêm 빼 주세요.",
+      "context": "Subway · tiệm bánh mì sandwich",
+      "phrase": "Đừng cho hành tây nhé."
+    },
+    "brand-mcdonalds-word": {
+      "meaning": "McDonald's · nhà hàng hamburger",
+      "tip": "단품 là món lẻ, 세트 là combo. Kiểm tra thành phần combo và chọn đồ uống.",
+      "context": "McDonald's · nhà hàng hamburger",
+      "phrase": "Cho tôi phần combo nhé."
+    },
+    "brand-lotteria-word": {
+      "meaning": "Lotteria · nhà hàng hamburger",
+      "tip": "Kiểm tra mang đi hay ăn tại chỗ và theo dõi số đơn khi nhận món.",
+      "context": "Lotteria · nhà hàng hamburger",
+      "phrase": "Tôi ăn tại đây."
+    },
+    "brand-seveneleven-word": {
+      "meaning": "7-Eleven · cửa hàng tiện lợi",
+      "tip": "Xem hướng dẫn hâm đồ ăn trên bao bì và cách dùng lò vi sóng của cửa hàng; hỏi xin dụng cụ ăn nếu cần.",
+      "context": "7-Eleven · cửa hàng tiện lợi",
+      "phrase": "Cho tôi thêm đôi đũa nhé."
+    },
+    "brand-oliveyoung-word": {
+      "meaning": "Olive Young · cửa hàng mỹ phẩm và chăm sóc sức khỏe",
+      "tip": "Cùng tên mỹ phẩm có thể khác mã màu và dung tích; đối chiếu mã màu với sản phẩm đã thử.",
+      "context": "Olive Young · cửa hàng mỹ phẩm và chăm sóc sức khỏe",
+      "phrase": "Cho tôi màu có mã số này."
+    },
+    "brand-daiso-word": {
+      "meaning": "Daiso · cửa hàng đồ gia dụng",
+      "tip": "Kiểm tra kích thước, thông số đồ du lịch; chọn đầu cáp sạc phù hợp với điện thoại.",
+      "context": "Daiso · cửa hàng đồ gia dụng",
+      "phrase": "Có cáp nào dùng được với điện thoại này không?"
+    },
+    "brand-cu-word": {
+      "meaning": "CU · cửa hàng tiện lợi",
+      "tip": "1+1 là mua một sản phẩm khuyến mãi được tặng thêm một; kiểm tra sản phẩm và cách kết hợp được áp dụng.",
+      "context": "CU · cửa hàng tiện lợi",
+      "phrase": "Hai món này cũng được áp dụng ưu đãi mua một tặng một phải không?"
+    },
+    "brand-gs25-word": {
+      "meaning": "GS25 · cửa hàng tiện lợi",
+      "tip": "Nếu ăn mì ly, tìm chỗ lấy nước nóng và hỏi có được ăn tại cửa hàng không.",
+      "context": "GS25 · cửa hàng tiện lợi",
+      "phrase": "Tôi có thể ăn mì ly ở đây không?"
+    },
+    "brand-uniqlo-word": {
+      "meaning": "Uniqlo · cửa hàng quần áo",
+      "tip": "Kiểm tra cả cỡ và độ vừa. Phòng thử đồ có thể ghi 피팅룸 hoặc 탈의실.",
+      "context": "Uniqlo · cửa hàng quần áo",
+      "phrase": "Tôi có thể mặc thử không?"
+    },
+    "brand-megacoffee-word": {
+      "meaning": "Mega MGC Coffee · quán cà phê",
+      "tip": "Nếu tên đồ uống có latte, hỏi có sữa không. Hỏi trước khi gọi nếu muốn đổi sữa hoặc siro.",
+      "context": "Mega MGC Coffee · quán cà phê",
+      "phrase": "Đồ uống này có sữa không?"
+    },
+    "brand-parisbaguette-word": {
+      "meaning": "Paris Baguette · tiệm bánh",
+      "tip": "Kiểm tra giá theo ổ hoặc túi và bánh đã cắt lát chưa; hỏi ở quầy có thể cắt giúp không.",
+      "context": "Paris Baguette · tiệm bánh",
+      "phrase": "Bạn có thể cắt lát bánh mì này giúp tôi không?"
+    },
+    "last-order-sign": {
+      "meaning": "Giờ nhận đơn cuối",
+      "context": "Thời điểm cuối nhận đơn trước khi đóng cửa.",
+      "tip": "Kiểm tra giờ nhận đơn cuối riêng với giờ đóng cửa.",
+      "phrase": "Bây giờ tôi có thể gọi món không?"
+    },
+    "order-here-sign": {
+      "meaning": "Nơi gọi món",
+      "context": "Nơi gọi món với nhân viên hoặc máy đặt món.",
+      "tip": "Sau khi gọi, kiểm tra số đơn và nơi nhận món.",
+      "phrase": "Tôi gọi món ở đây phải không?"
+    },
+    "food-pickup-sign": {
+      "meaning": "Nơi nhận món",
+      "context": "Nơi nhận đồ ăn đã làm xong, khác nơi gọi món hoặc trả khay.",
+      "tip": "Đối chiếu số được gọi với hóa đơn trước khi lấy món.",
+      "phrase": "Đây có đúng là số đơn của tôi không?"
+    },
+    "tray-return-sign": {
+      "meaning": "Nơi trả khay",
+      "context": "Nơi trả bát đĩa hoặc khay đã dùng.",
+      "tip": "Làm theo hướng dẫn phân loại thức ăn thừa, rác và bát đĩa.",
+      "phrase": "Tôi để khay ở đây phải không?"
+    },
+    "additional-order-sign": {
+      "meaning": "Gọi thêm món",
+      "context": "Gọi thêm đồ ăn hoặc đồ uống sau đơn ban đầu.",
+      "tip": "Hỏi cách gọi thêm và có thanh toán riêng không.",
+      "phrase": "Cho tôi thêm một phần món này."
+    },
+    "reserved-seat-sign": {
+      "meaning": "Chỗ đã đặt trước",
+      "context": "Chỗ ngồi hoặc bàn đã được khách khác đặt trước.",
+      "tip": "Hỏi nhân viên trước khi ngồi vào bàn trống có biển này.",
+      "phrase": "Tôi có thể ngồi chỗ này không?"
+    },
+    "card-payment-sign": {
+      "meaning": "Chấp nhận thanh toán bằng thẻ",
+      "context": "Cửa hàng nhận thanh toán bằng thẻ thay cho tiền mặt.",
+      "tip": "Hỏi riêng về thẻ phát hành ở nước ngoài và cách thanh toán của bạn.",
+      "phrase": "Có dùng được thẻ phát hành ngoài Hàn Quốc không?"
+    },
+    "exchange-refund-sign": {
+      "meaning": "Đổi hàng · Hoàn tiền",
+      "context": "Đổi món hàng đã mua hoặc nhận lại tiền đã trả.",
+      "tip": "Kiểm tra thời hạn, điều kiện hàng hóa và giữ hóa đơn cùng bao bì.",
+      "phrase": "Điều kiện đổi hoặc hoàn tiền là gì?"
+    },
+    "discount-sign": {
+      "meaning": "Giảm giá",
+      "context": "Bán với giá thấp hơn giá thông thường đã niêm yết.",
+      "tip": "Kiểm tra mặt hàng áp dụng, điều kiện thành viên và giá cuối cùng.",
+      "phrase": "Sản phẩm này cũng được giảm giá phải không?"
+    },
+    "bag-fee-sign": {
+      "meaning": "Túi tính phí",
+      "context": "Túi đựng hàng được tính thêm phí.",
+      "tip": "Nói rõ có cần túi không và hỏi giá trước khi trả tiền.",
+      "phrase": "Túi đựng hàng giá bao nhiêu?"
+    },
+    "bus-stop-sign": {
+      "meaning": "Trạm xe buýt",
+      "context": "Nơi xe buýt dừng để khách lên xuống.",
+      "tip": "Kiểm tra số tuyến và hướng đi; trạm cùng tên có thể nằm bên kia đường.",
+      "phrase": "Xe buýt này có đến ga Seoul không?"
+    },
+    "airport-railroad-sign": {
+      "meaning": "Đường sắt sân bay",
+      "context": "Tuyến đường sắt nối sân bay với thành phố.",
+      "tip": "Kiểm tra loại tàu, điểm dừng và giá vé; tàu thường và tàu chạy thẳng có thể khác nhau.",
+      "phrase": "Đây có phải tàu đi sân bay Incheon không?"
+    },
+    "first-train-sign": {
+      "meaning": "Chuyến đầu tiên",
+      "context": "Chuyến đầu trong ngày của một tuyến hoặc hướng, trái với chuyến cuối.",
+      "tip": "Xem thời khóa biểu theo ga, hướng và ngày đi.",
+      "phrase": "Chuyến đầu tiên lúc mấy giờ?"
+    },
+    "local-train-sign": {
+      "meaning": "Tàu thường",
+      "context": "Tàu thường, phân biệt với tàu nhanh hoặc chạy thẳng; điểm dừng tùy tuyến.",
+      "tip": "Đừng mặc định dừng mọi ga; kiểm tra tàu có dừng ở ga đích không.",
+      "phrase": "Tàu này có dừng ở ga Hongik University không?"
+    },
+    "ticket-machine-sign": {
+      "meaning": "Máy bán vé tự động",
+      "context": "Máy mua vé đi lại mà không cần đến quầy có nhân viên.",
+      "tip": "Kiểm tra điểm đến, số người, cách trả tiền và lấy vé cùng tiền thừa.",
+      "phrase": "Tôi có thể mua vé ở đây không?"
+    },
+    "tourist-information-sign": {
+      "meaning": "Trung tâm thông tin du lịch",
+      "context": "Nơi hỏi thông tin tham quan và du lịch.",
+      "tip": "Có thể hỏi bản đồ hoặc giao thông; kiểm tra giờ và ngôn ngữ hỗ trợ tại chỗ.",
+      "phrase": "Tôi có thể xin bản đồ du lịch khu vực này không?"
+    },
+    "customer-service-sign": {
+      "meaning": "Trung tâm dịch vụ khách hàng",
+      "context": "Nơi hỏi về cách dùng cơ sở, cửa hàng hoặc phản ánh vấn đề.",
+      "tip": "Chuẩn bị thông tin mua hàng hay món đồ và hỏi quầy xử lý dịch vụ nào.",
+      "phrase": "Tôi có thể hỏi ai để được hỗ trợ về vấn đề này?"
+    },
+    "post-office-sign": {
+      "meaning": "Bưu điện",
+      "context": "Nơi gửi thư và bưu kiện.",
+      "tip": "Nói nước nhận, đồ bên trong rồi hỏi cách đóng gói, phí và giờ quầy bưu điện.",
+      "phrase": "Tôi có thể gửi bưu kiện này ra nước ngoài không?"
+    },
+    "hospital-sign": {
+      "meaning": "Bệnh viện",
+      "context": "Cơ sở y tế để được nhân viên y tế khám chữa, khác với nhà thuốc.",
+      "tip": "Kiểm tra chuyên khoa, giờ tiếp nhận, giấy tờ và hỗ trợ ngôn ngữ.",
+      "phrase": "Tôi đăng ký khám bệnh ở đâu?"
+    },
+    "emergency-room-sign": {
+      "meaning": "Khoa cấp cứu",
+      "context": "Khu vực y tế tiếp nhận người bệnh trong tình trạng khẩn cấp.",
+      "tip": "Lối vào có thể khác khu khám thường; làm theo hướng dẫn của nhân viên khi tiếp nhận.",
+      "phrase": "Lối vào phòng cấp cứu ở đâu?"
+    },
+    "police-station-sign": {
+      "meaning": "Đồn cảnh sát",
+      "context": "Nơi trình báo sự việc hoặc nhờ cảnh sát hỗ trợ.",
+      "tip": "Chuẩn bị mô tả việc xảy ra, địa điểm và hỏi bộ phận phụ trách.",
+      "phrase": "Tôi đến đâu để trình báo mất đồ?"
+    },
+    "lost-property-sign": {
+      "meaning": "Trung tâm đồ thất lạc",
+      "context": "Nơi hỏi về đồ bị mất hoặc được nhặt thấy.",
+      "tip": "Mô tả món đồ, nơi và giờ mất; hỏi cách xác minh chủ sở hữu.",
+      "phrase": "Có ai giao nộp một chiếc túi màu đen không?"
+    },
+    "information-desk-sign": {
+      "meaning": "Quầy thông tin",
+      "context": "Quầy hỏi vị trí hoặc cách sử dụng tòa nhà.",
+      "tip": "Cho xem tên nơi cần đến rồi xác nhận tầng và đường đi.",
+      "phrase": "Nhà vệ sinh ở tầng mấy?"
+    },
+    "coin-laundry-sign": {
+      "meaning": "Tiệm giặt tự phục vụ",
+      "context": "Tiệm để khách tự dùng máy giặt và máy sấy.",
+      "tip": "Kiểm tra sức chứa, giá, cách trả tiền và có sẵn chất giặt không.",
+      "phrase": "Máy có tự động thêm nước giặt không?"
+    },
+    "push-door-sign": {
+      "meaning": "Đẩy cửa",
+      "context": "Đẩy cửa ra xa mình để mở, trái với kéo cửa.",
+      "tip": "Đẩy nhẹ và xem hướng dẫn riêng nếu cửa tự động hoặc đang khóa.",
+      "phrase": "Cửa này phải đẩy để mở đúng không?"
+    },
+    "construction-sign": {
+      "meaning": "Đang thi công",
+      "context": "Đang có hoạt động xây dựng hoặc sửa chữa.",
+      "tip": "Không vượt rào chắn; đi theo lối tạm hoặc biển chỉ đường vòng.",
+      "phrase": "Lối đi khác ở đâu?"
+    },
+    "no-photography-sign": {
+      "meaning": "Cấm chụp ảnh, quay phim",
+      "context": "Không được chụp ảnh hoặc quay phim ở đây.",
+      "tip": "Kiểm tra phạm vi áp dụng và hỏi nhân viên nếu chưa rõ.",
+      "phrase": "Tôi có thể chụp ảnh ở đây không?"
+    },
+    "regular-closing-sign": {
+      "meaning": "Ngày nghỉ định kỳ",
+      "context": "Ngày nghỉ lặp lại theo lịch cố định, khác với tạm nghỉ đột xuất.",
+      "tip": "Kiểm tra nghỉ vào thứ mấy hoặc tuần nào trước khi đến.",
+      "phrase": "Ở đây có nghỉ vào thứ Hai hằng tuần không?"
+    },
+    "opening-hours-sign": {
+      "meaning": "Giờ sử dụng",
+      "context": "Khoảng thời gian có thể sử dụng cơ sở hoặc dịch vụ.",
+      "tip": "Kiểm tra giờ vào cuối, giờ đóng và khác biệt theo ngày thường hay ngày nghỉ.",
+      "phrase": "Tôi có thể sử dụng đến mấy giờ?"
+    },
+    "reservation-required-sign": {
+      "meaning": "Phải đặt trước",
+      "context": "Phải đặt trước khi đến hoặc dùng dịch vụ.",
+      "tip": "Kiểm tra cách đặt, số người, ngày giờ và điều kiện đổi hoặc hủy.",
+      "phrase": "Tôi đặt chỗ như thế nào?"
+    },
+    "receipt-sign": {
+      "meaning": "Biên lai thanh toán",
+      "context": "Chứng từ ghi việc đã trả tiền cho hàng hóa hoặc dịch vụ, thường có tên hàng và số tiền.",
+      "tip": "Kiểm tra món hàng và tổng tiền, rồi giữ lại để hỏi về đổi hoặc trả hàng khi cần.",
+      "phrase": "Cho tôi xin biên lai."
+    },
+    "one-way-sign": {
+      "meaning": "Đường một chiều",
+      "context": "Các phương tiện chỉ được đi theo hướng mũi tên trên đường này.",
+      "tip": "Khi lái xe hoặc đi xe đạp, hãy kiểm tra mũi tên và biển báo tại chỗ. Dù là đường một chiều, vẫn quan sát cả hai phía trước khi sang đường.",
+      "phrase": "Đường này có phải đường một chiều không?"
+    }
+  }
+}

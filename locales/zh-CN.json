@@ -1,0 +1,1011 @@
+{
+  "name": "简体中文",
+  "ui": {
+    "home": "首页",
+    "learn": "学习",
+    "photo": "识别招牌",
+    "saved": "旅行手记",
+    "more": "更多",
+    "settings": "设置",
+    "tagline": "通过韩国招牌学习旅行韩语",
+    "intro_eyebrow": "KOREA, IN YOUR WORDS",
+    "home_eyebrow": "读懂招牌，说好韩语",
+    "home_title": "出发前，先读懂",
+    "home_title_2": "韩国街头招牌。",
+    "home_description": "把眼前的招牌变成实用韩语。",
+    "home_description_2": "学会一句，就在韩国旅行时试着说出来。",
+    "today_sign": "今日招牌 · 每天更新",
+    "choose_place": "今天想去哪里？",
+    "choose_place_hint": "旅行场景韩语",
+    "choose_topic": "请选择主题",
+    "learn_title": "想学习哪些",
+    "learn_title_2": "韩国招牌？",
+    "learn_hint": "选择主题，开始学习。",
+    "quiz": "选词填空测验",
+    "quiz_hint": "用学过的词完成句子，最多10题。",
+    "all_signs": "全部招牌",
+    "food": "餐厅·咖啡馆",
+    "shops": "商店",
+    "transport": "交通·问路",
+    "places": "生活场所",
+    "notices": "营业时间·提示",
+    "brands": "实用品牌",
+    "study_start": "开始学习所选招牌",
+    "study_start_brand": "学习品牌名称",
+    "study_progress": "至少判断过一次的招牌会计入学习进度。",
+    "all_signs_hint": "韩国旅行中常见的招牌",
+    "learn_all_hint": "按照自己的节奏学完该主题的全部招牌。",
+    "korean_sign": "韩语招牌",
+    "english_meaning": "意思",
+    "read_as": "读音",
+    "look_sign": "仔细看看招牌",
+    "image_notice": "示例图片与实际招牌的设计和文字可能不同。",
+    "photo_zoom": "放大照片",
+    "pronounce": "听发音",
+    "pronounce_stop": "停止播放",
+    "typecast_voice": "Typecast · Hyoeun",
+    "travel_tip": "旅行提示",
+    "know_more": "小贴士",
+    "travel_tip_view": "查看旅行提示 ↓",
+    "compare": "表达对比 ↔",
+    "remaining_signs": "剩余招牌",
+    "current_card": "含当前卡片",
+    "swipe_hint": "向下滚动查看意思，再向左或向右滑动进行判断。",
+    "review_again": "再复习一次",
+    "know_it": "我知道了",
+    "study_close": "退出学习",
+    "undo_last": "撤销上次判断",
+    "completed": "已完成",
+    "camera_title": "拍摄并识别招牌",
+    "capture_heading": "拍张照片，读懂招牌",
+    "capture_hint": "让文字尽量充满画面，并正对招牌拍摄，识别效果会更好。",
+    "take_photo": "拍照",
+    "choose_photo": "选择照片",
+    "photo_library": "我的照片库",
+    "capture_read": "识别照片中的文字",
+    "capture_reading": "正在识别文字…",
+    "capture_translate": "翻译成中文",
+    "capture_translating": "正在翻译成中文…",
+    "capture_check": "与学过的表达比较",
+    "capture_retry": "请重试。",
+    "capture_fail": "没有识别出招牌文字。请靠近一些，确保文字清晰后重试。",
+    "camera_denied": "无法使用相机。请在浏览器设置中允许相机权限，或改为选择照片。",
+    "location_denied": "无法获取你的位置。请在浏览器设置中允许定位，或直接搜索地点名称。",
+    "offline_error": "当前没有网络连接。请检查网络后重试。",
+    "map_error": "地图加载失败，请稍后重试。",
+    "nearby_error": "没有找到附近地点。请检查定位权限和网络连接。",
+    "quiz_start": "开始测验",
+    "quiz_next": "下一题",
+    "quiz_result": "查看结果",
+    "quiz_blank_prompt": "请选择适合填入句子的词语。",
+    "quiz_correct": "答对了！",
+    "quiz_try_again": "再来确认一下吧。",
+    "quiz_answer": "正确答案",
+    "quiz_my_choice": "你的选择",
+    "quiz_progress": "测验进度",
+    "quiz_no_signs": "至少学习2个招牌后即可开始测验。",
+    "quiz_saved": "测验成绩不会影响招牌学习进度或复习计划。",
+    "settings_title": "调整你的",
+    "settings_title_2": "让学习更适合你",
+    "language": "界面语言",
+    "rating_position": "判断按钮顺序",
+    "learning_settings": "学习设置",
+    "travel_prep": "旅行准备",
+    "app_info": "应用信息",
+    "rating_standard": "左：再复习 · 右：我知道了",
+    "rating_reversed": "左：我知道了 · 右：再复习",
+    "saved_on_device": "保存在此设备",
+    "offline_download": "下载离线学习内容",
+    "photo_credits": "照片来源",
+    "more_title": "旅行准备与个人记录",
+    "more_hint": "在这里找到你需要的功能。",
+    "back": "返回",
+    "home_back": "返回首页",
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "search": "搜索",
+    "loading": "加载中…",
+    "permission": "权限",
+    "no_results": "没有找到结果。",
+    "translation_failed": "无法加载翻译。请检查网络连接后重试。",
+    "intro_title": "韩国招牌，",
+    "intro_title_2": "读成自己的韩语。",
+    "intro_description": "读懂招牌，记住含义，",
+    "intro_description_2": "再到韩国旅行时亲自试着说。",
+    "intro_greeting": "你好！",
+    "intro_start": "开始学习招牌",
+    "intro_helper": "无需注册 · 每天3分钟 · 韩国旅行常用表达",
+    "home_title_3": "出发前先从招牌",
+    "home_title_4": "开始读起吧。",
+    "home_description_3": "把眼前的招牌变成实用韩语。",
+    "home_description_4": "学会表达，再在旅行中试着使用。",
+    "no_review_now": "现在没有需要复习的招牌。",
+    "lesson_question": "试着读读招牌",
+    "tip_phrase": "可以这样说",
+    "lesson_skip_hint": "向下滚动查看含义，再向左或向右滑动进行判断。",
+    "quiz_intro_badge": "复习学过的单词",
+    "quiz_intro_title": "填入句子中的",
+    "quiz_intro_title_2": "空缺部分吧。",
+    "quiz_intro_description": "从学过的单词中选择最合适的一项。",
+    "quiz_words_learned": "目前学过的单词",
+    "quiz_limit": "每轮最多10题",
+    "quiz_too_few": "学习至少2个招牌后即可开始。",
+    "quiz_score_good": "做得好！",
+    "quiz_wrong_description": "查看答错的句子，再试一次吧。",
+    "quiz_all_correct": "全部答对了！",
+    "quiz_wrong_answer": "你的选择",
+    "quiz_correct_answer": "正确答案",
+    "quiz_retry_wrong": "重做错题",
+    "quiz_new_set": "开始新测验",
+    "quiz_return": "返回学习",
+    "quiz_select_one": "请选择一个答案。",
+    "quiz_score_label": "分",
+    "quiz_lesson_done": "学习完成",
+    "quiz_resume_review": "标记为复习的招牌会",
+    "quiz_next_appearance": "在预定时间再次出现。",
+    "capture_disclosure": "点击翻译后，上方文字会发送至MyMemory。照片不会上传。",
+    "capture_result_note": "请对照照片，确认识别或建议的文字是否正确。",
+    "capture_privacy": "照片只在浏览器中处理，不会发送到服务器。",
+    "settings_storage": "学习记录保存在此浏览器中。清除浏览器数据、使用无痕模式或更换设备后，记录可能无法保留。",
+    "settings_typecast": "发音使用Typecast的Hyoeun语音。",
+    "settings_photo_note": "招牌照片包括学习示例和在韩国实地拍摄的照片。",
+    "settings_reset_note": "只重置学习记录，招牌内容会保留。",
+    "capture_auto_save_note": "拍摄的照片会自动保存到照片库。从相册选择的照片请点击下方保存按钮。",
+    "capture_select_region": "拖动选择需要识别的文字区域。不选择时会识别整张照片。",
+    "capture_reset_region": "重置选区和图像调整",
+    "capture_adjust": "调整倾斜与亮度",
+    "capture_direction": "阅读顺序",
+    "capture_order_hint": "系统会自动判断横行和竖列。顺序不对时，请重新选择后再识别。",
+    "capture_stop_ocr": "停止识别",
+    "capture_storage_note": "缩小后的照片和你确认的文字会保存在此浏览器中。",
+    "capture_empty_title": "你遇到了什么招牌？",
+    "capture_empty_hint": "拍照或从相册中选择照片。",
+    "capture_formats": "JPG、PNG、WebP、BMP，最大12MB",
+    "capture_layout_candidates": "可能的阅读顺序 · 请对照照片选择",
+    "capture_text_candidates": "识别候选 · 请对照照片选择",
+    "capture_raw_result": "尚未确认的识别结果",
+    "capture_confirm_ocr": "这与照片一致 · 确认",
+    "capture_edit_label": "确认文字 · 可直接修改",
+    "capture_privacy_full": "照片只在浏览器中处理，不会发送到服务器。首次识别时会下载识别引擎和韩语数据。拍摄的照片会自动保存；从相册选择的照片请点击保存按钮。已保存的照片可在照片库中重新打开。",
+    "review_header": "了解其他访客的体验，以及现场能用的韩语表达。",
+    "review_disclaimer": "这些评价是原型示例，并非真实访客撰写。你的记录只保存在这台设备上。",
+    "other_reviews": "其他访客 · 示例",
+    "sample_review": "示例评价",
+    "phrase_used": "可以试着说：",
+    "private_record": "这是私人记录，不会向其他人公开。",
+    "satisfaction": "评分",
+    "visit_and_korean": "到访体验与使用过的韩语",
+    "review_length": "5–500字 · 内容保存在此设备",
+    "save_my_review": "保存我的评价",
+    "review_title_edit": "修改我的评价",
+    "review_title_write": "写下我的评价",
+    "travel_moments": "记录旅途中的片刻",
+    "travel_moments_hint": "整理想去和去过的地方，并添加备注。",
+    "saved_places_note": "列表按招牌照片归类。附近搜索结果可能不是照片中的同一家店。",
+    "visited_empty": "还没有去过的地方",
+    "want_empty": "还没有想去的地方",
+    "visited_empty_hint": "到访后可将地点从想去列表移到去过列表。",
+    "want_empty_hint": "在学习卡片中收藏地点，方便之后查看。",
+    "place_memo_hint": "记下到访感受、点过的菜，或想再次前往的原因。这是私人备注，不会公开。",
+    "my_memo": "我的备注",
+    "memo_length": "/ 2,000字 · 保存在此设备",
+    "save_memo": "保存备注",
+    "empty_memo_delete": "保存空白备注会删除现有内容。",
+    "next_word": "下一个要读的招牌",
+    "meaning_prompt": "这是什么意思？",
+    "last_review": "← 再复习一次",
+    "known_label": "我会了 →",
+    "last_rating": "上次选择：",
+    "practice_schedule": "练习结果会影响下次复习安排。",
+    "rating_setting_hint": "调整按钮顺序时，滑动方向也会一起改变。设置保存在此浏览器中。",
+    "learning_record": "学习记录",
+    "settings_storage_long": "记录保存在此浏览器。清除浏览器数据、使用无痕模式或更换设备后，记录可能会丢失。",
+    "content_version": "内容版本",
+    "app_version": "应用版本",
+    "design_version": "设计预览 0.1",
+    "settings_photo_long": "招牌照片包括学习示例和在韩国实地拍摄的照片。",
+    "learning_record_manage": "管理学习记录",
+    "image_current_status": "照片包括真实招牌和学习示例。照片只记录拍摄时的告示，不代表当前营业时间、库存或运营状态。",
+    "original_photo_meta": "原始照片与拍摄信息",
+    "wikimedia_credit": "使用Wikimedia提供的缩小版图片。学习画面只放大显示区域，不会修改照片中的文字或内容。",
+    "sample_image_credit": "用于学习阅读韩国招牌的示例图片。",
+    "starter_photo_credit": "下方三张照片是入门学习示例。",
+    "initial_image_credit": "用于学习阅读招牌的初始示例图片。",
+    "recovery_line1": "无法加载",
+    "recovery_line2": "学习记录",
+    "recovery_line3": "请重试或",
+    "recovery_line4": "重置学习记录。",
+    "source_original": "原始来源",
+    "offline_title1": "出发前，",
+    "offline_title2": "学会读懂韩国招牌",
+    "offline_description": "将照片、韩文和所选语言的释义保存到一个文件中。在浏览器中打开即可离线查看释义和滑动复习。",
+    "offline_step1": "请在联网时下载文件。",
+    "offline_step2": "在浏览器中打开设备下载文件夹里的HTML文件。",
+    "offline_step3": "出发前请开启飞行模式，确认文件仍能打开。",
+    "offline_warning": "手机的文件预览工具可能无法运行学习按钮。请使用支持JavaScript的浏览器打开。",
+    "offline_limit": "此文件仅用于复习招牌，不包含新照片识别与翻译、地图或发音。复习记录单独保存在打开文件的浏览器中，不会与主应用合并。",
+    "offline_brand": "koni · 招牌旅行手册",
+    "offline_review": "离线复习",
+    "offline_swipe_hint": "向下滚动照片查看含义，再左右滑动进行判断。",
+    "offline_complete": "复习完成！",
+    "offline_restart": "从头再看一次",
+    "offline_undo": "↶ 撤销上次选择",
+    "offline_brand_title": "koni · 离线复习",
+    "capture_greeting_line": "逐字学习",
+    "tmap_car": "使用TMAP驾车导航",
+    "tmap_search": "使用TMAP搜索",
+    "tmap_ready": "正在连接TMAP…",
+    "naver_app_note": "使用Naver Map应用导航需要先在手机安装该应用。电脑上或未安装应用时，请使用下方的Naver Map网页搜索。",
+    "nearby_title1": "查找当前位置",
+    "nearby_title2": "周边地点",
+    "nearby_intro": "搜索你附近的真实地点，不一定是照片中的位置。",
+    "nearby_privacy": "位置信息仅用于附近搜索和地图导航，不会保存。搜索附近地点时，位置和关键词会发送给Kakao。",
+    "nearby_distance": "按直线距离排序 · 半径20公里",
+    "nearby_open_note": "请在地图中确认实际路程、时间和当前营业状态。",
+    "nearest_result": "最接近的匹配地点",
+    "kakao_source": "地点信息：Kakao地点搜索 · 按符合条件结果的直线距离排序。",
+    "browse_map": "在地图上浏览",
+    "map_pick_note": "在地图上选择附近地点，然后点击路线。Kakao地图也可以使用地图服务自带的定位功能。",
+    "map_app_note": "在地图应用中搜索或导航需要先在手机安装相应应用。TMAP连接完成前，请使用其他地图服务。",
+    "archive_title": "遇见的招牌照片",
+    "archive_privacy": "仅保存在此浏览器中。清除浏览器数据也会删除照片。",
+    "archive_retry": "重试",
+    "archive_loading": "正在加载照片…",
+    "archive_empty": "还没有保存的照片",
+    "archive_empty_hint": "在“招牌拍摄·确认”中拍照后",
+    "archive_empty_hint2": "照片会自动保存到这里。",
+    "archive_take": "拍照或选择照片",
+    "archive_rename": "修改名称",
+    "archive_name": "照片名称",
+    "archive_text": "保存的文字",
+    "archive_open": "重新打开照片",
+    "archive_delete_confirm": "要从照片库删除这张照片吗？",
+    "restaurant_say": "可以这样回答",
+    "restaurant_title": "餐厅常用韩语",
+    "restaurant_intro": "从问候、点餐到结账，按场景选择合适的表达。",
+    "restaurant_ask": "也可以这样问：",
+    "party_size": "同行人数",
+    "restaurant_offline": "这些是餐厅常用表达。英语释义可离线查看。",
+    "compare_title": "容易混淆的表达对比",
+    "compare_description": "不同文字已用颜色标出，请看看两种表达的区别。",
+    "compare_disclaimer": "表达对比不会计入学习进度。照片类型和来源请查看各招牌的照片来源。",
+    "lens_title": "相似韩文 · 识别候选",
+    "lens_check_photo": "请对照照片确认文字",
+    "lens_show_meaning": "查看确认文字的含义",
+    "lens_read_again": "重新识别照片",
+    "lens_select_other": "选择其他文字",
+    "lens_swipe_hint": "滑动会记录学习判断",
+    "lens_instruction": "拖动选择完整文字，也可同时选中多行和竖列。如顺序不正确，请在下方调整。只有识别出的文字会发送至MyMemory查询英文释义，照片不会上传。",
+    "lens_order": "阅读顺序",
+    "lens_auto": "自动",
+    "lens_horizontal_left": "横排 · 从左到右、从上到下",
+    "lens_horizontal_right": "横排 · 从右到左、从上到下",
+    "lens_vertical_left": "竖排 · 从上到下、从左列开始",
+    "lens_vertical_right": "竖排 · 从上到下、从右列开始",
+    "lens_registered": "此学习照片中登记的文字",
+    "lens_registered_hint": "点击文字可查看已确认的写法和含义。它与照片自动识别结果不同。",
+    "lens_reading": "正在识别所选文字…",
+    "lens_translating": "正在查询英文释义…",
+    "lens_selected": "已选文字",
+    "lens_edit_if_needed": "文字不对时可直接修改",
+    "lens_edit_meaning": "查看修改后文字的含义",
+    "quiz_rules": "每轮最多10题，每题有{count}个选项。选择答案后可查看正误和解析。",
+    "quiz_result_title": "测验结果",
+    "quiz_score_format": "{total}题答对{score}题",
+    "quiz_wrong_prefix": "你的选择：",
+    "quiz_correct_prefix": "正确答案：",
+    "quiz_blank_label": "空缺处",
+    "quiz_options_label": "选择答案",
+    "quiz_learning_heading": "想怎样学习？",
+    "quiz_resume": "上次学习已自动保存。",
+    "answer_save_error": "无法保存本次选择，请重试。",
+    "try_again": "重试",
+    "undo_answer": "撤销选择",
+    "sign_photo_label": "招牌照片",
+    "zoom_hint": "双指缩放 · 1×",
+    "failed_photo": "无法加载招牌照片。",
+    "failed_photo_hint": "不会影响学习记录。",
+    "capture_bad_format": "请选择JPG、PNG、WebP或BMP照片。",
+    "capture_too_large": "请选择小于12MB的照片。",
+    "capture_pixel_limit": "照片过大，请将分辨率缩小到2400万像素以内。",
+    "capture_region_small": "选取区域太小，请多包含一些文字周围的部分。",
+    "capture_read_done": "已识别文字，请对照照片确认。",
+    "capture_suggestions": "识别结果不确定，请对照照片选择相符的韩文候选。",
+    "capture_no_read": "无法确定地识别韩文，因此没有猜测结果。请靠近拍摄或手动输入。",
+    "capture_translation_network": "请检查网络连接后重试翻译。",
+    "capture_saved": "照片和文字已保存到照片库。",
+    "capture_auto_save_failed": "无法自动保存照片，请重试保存。",
+    "ocr_engine_timeout": "识别引擎加载超时，请检查网络连接。",
+    "ocr_engine_download": "无法下载识别引擎，请检查网络连接。",
+    "ocr_timeout": "文字识别超时，请靠近文字拍摄并缩小识别范围。",
+    "ocr_failed": "无法识别韩文，请靠近文字重新拍摄或手动输入。",
+    "location_checking": "正在确认设备的当前位置…",
+    "nearby_searching": "正在搜索当前位置附近的实际地点…",
+    "nearby_nearest_hint": "结果按距离排序。请选择想去的地点查看路线。",
+    "nearby_no_results": "20公里范围内没有符合条件的地点，请使用下方地图搜索。",
+    "nearby_permission": "定位权限已关闭。请在浏览器中允许定位，或直接使用下方地图搜索。",
+    "nearby_position_failed": "无法获取当前位置，请检查定位设置后重试。",
+    "nearby_timeout": "定位超时，请重试或直接在地图上搜索。",
+    "nearby_network": "需要联网才能搜索，请连接网络后重试。",
+    "nearby_rate_limit": "地图搜索次数已达上限，请稍后重试或使用下方地图。",
+    "nearby_unavailable": "应用内附近搜索暂不可用，请在下方地图中查找地点。",
+    "tmap_car_note": "选择驾车时可使用TMAP。",
+    "location_request": "点击按钮后，浏览器会请求位置权限。",
+    "distance_basis": "直线距离",
+    "travel_mode": "出行方式",
+    "lens_drag_heading": "拖动选择照片中的文字",
+    "lens_uncertain": "识别结果不确定。请对照照片比较候选文字，或手动输入。",
+    "lens_privacy": "MyMemory自动翻译 · 如果文字识别错误，请重新选择。",
+    "lens_region": "已选文字区域",
+    "lens_network": "请检查网络连接或手动输入文字。",
+    "google_directions": "Google地图路线",
+    "naver_directions": "Naver Map应用导航",
+    "kakao_search": "搜索Kakao地图",
+    "google_search": "搜索Google地图",
+    "naver_web_search": "搜索Naver Map网页",
+    "naver_app_search": "在Naver Map应用中搜索",
+    "completed_suffix": "完成",
+    "learned_fraction": "已学 {done} / {total}",
+    "new_expression": "新表达",
+    "save_future": "想去的地方",
+    "reset_learning": "重置学习记录",
+    "real_photo": "实拍照片",
+    "nearby_header": "附近地点 · 路线",
+    "nearby_find": "查找我附近的地点",
+    "nearby_places": "附近地点",
+    "next_review_prefix": "下次复习：",
+    "session_count": "本次学习 {count} 个招牌",
+    "known_station": "诚信女大入口站",
+    "known_donam": "敦岩（车站副站名）",
+    "restaurant_phrase_0": "你好。",
+    "restaurant_phrase_1": "请问几位？",
+    "restaurant_phrase_2": "店员在问包括您在内一共有几位。",
+    "restaurant_phrase_3": "您有预约吗？",
+    "restaurant_phrase_4": "店员在问您是否预订了座位。",
+    "restaurant_phrase_5": "我没有预约。",
+    "restaurant_phrase_6": "堂食还是打包？",
+    "restaurant_phrase_7": "店员在问您是在店内用餐还是带走。",
+    "restaurant_phrase_8": "我在这里吃。",
+    "restaurant_phrase_9": "请帮我打包。",
+    "restaurant_phrase_10": "您准备好点餐了吗？",
+    "restaurant_phrase_11": "店员在问您现在是否要点餐。",
+    "restaurant_phrase_12": "是的，我要点餐。",
+    "restaurant_phrase_13": "请给我菜单。",
+    "restaurant_phrase_14": "请给我一份这个。",
+    "restaurant_phrase_15": "指着菜单上的菜品说即可。",
+    "restaurant_phrase_16": "请推荐一下。",
+    "restaurant_phrase_17": "这个辣吗？",
+    "restaurant_phrase_18": "请做得不那么辣。",
+    "restaurant_phrase_19": "请给我一些水。",
+    "restaurant_phrase_20": "请给我一些纸巾。",
+    "restaurant_phrase_21": "请再给我一些小菜。",
+    "restaurant_phrase_22": "洗手间在哪里？",
+    "restaurant_phrase_23": "请结账。",
+    "restaurant_phrase_24": "可以刷卡吗？",
+    "restaurant_phrase_25": "请给我小票。",
+    "restaurant_phrase_26": "谢谢款待。",
+    "restaurant_phrase_27": "谢谢。",
+    "restaurant_phrase_28": "在餐厅实用的韩语。",
+    "party_count": "我们一共{count}位。",
+    "people_count": "{count}位",
+    "guide_offline_note": "常用餐厅表达，离线也能查看释义。",
+    "guide_reply": "可以这样回答",
+    "guide_staff": "店员提问",
+    "guide_you": "我来说",
+    "guide_party": "同行人数",
+    "guide_alternative": "也可能这样问：",
+    "comparison_0": "入口用来进入，出口用来出去。",
+    "comparison_1": "타는 곳是上车处，내리는 곳是下车处。",
+    "comparison_2": "선불是先付款，후불是使用服务后付款。",
+    "comparison_3": "금연구역禁止吸烟，흡연구역是指定吸烟区。",
+    "comparison_4": "영업 중表示正在营业，영업 종료表示当天营业结束。",
+    "comparison_5": "운행 종료指交通运营结束，영업 종료指店铺营业结束。",
+    "comparison_6": "오늘 휴무指今天休息，임시휴무指临时休业，可能不止一天。",
+    "comparison_7": "中场休息是营业中的短暂停歇，영업 종료是当天营业结束。",
+    "comparison_8": "품절指商品售罄，재료 소진特指食材用完。",
+    "comparison_9": "출입금지禁止进入，관계자 외 출입금지只允许获准人员进入。",
+    "comparison_10": "환전是换汇，환승是换乘交通工具或线路。",
+    "comparison_11": "출구是普通出口，비상구是紧急疏散出口。",
+    "comparison_12": "은행是银行，현금인출기是取款机。",
+    "comparison_13": "출입구兼指进出通道，입구专指入口。",
+    "comparison_opposites": "相反含义",
+    "comparison_opposite_similar": "含义相反 · 字形相似",
+    "comparison_payment": "字形相似 · 付款时点",
+    "comparison_notice": "字形相似 · 指示相反",
+    "comparison_subject": "字形相似 · 使用对象不同",
+    "comparison_similar": "相近含义",
+    "comparison_resume": "情况相似 · 是否恢复营业",
+    "comparison_stock": "含义相似 · 售罄原因",
+    "comparison_access": "字形相似 · 可进入人员",
+    "comparison_spelling": "字形相似",
+    "comparison_situation": "含义相似 · 使用场景",
+    "comparison_facility": "用途相近 · 场所与机器",
+    "comparison_direction": "字形相似 · 进出方向"
+  },
+  "topicTips": {
+    "food": "先看看菜单和点餐说明。如果不清楚辣度或份量，点餐前可以先问店员。",
+    "shops": "付款前确认价格、可用的支付方式和购买条件。",
+    "transport": "按照标牌上的线路和目的地方向走。上车前再确认线路、站台和行驶方向。",
+    "places": "确认营业时间和可提供的服务。招牌本身不一定表示店铺现在正在营业。",
+    "notices": "看清提示适用于谁、何时生效。不确定时，先向工作人员确认再行动。",
+    "brands": "品牌名会按韩语读音书写。可查看店面或菜单，确认这家店提供什么。"
+  },
+  "contextTemplate": "这是表示“{meaning}”的韩语招牌，可帮助你辨认地点、服务或提示。行动前也请留意附近的其他说明。",
+  "signs": {
+    "pharmacy-word": {
+      "meaning": "药店",
+      "tip": "向药师说明症状、开始时间、正在服用的药物及药物过敏情况，并确认用药方法。",
+      "context": "买药或向药师咨询用药的地方，与诊所“의원”不同。",
+      "phrase": "这个药应该怎么吃？"
+    },
+    "exchange-word": {
+      "meaning": "货币兑换",
+      "tip": "确认汇率、手续费和所需证件，并问清“买入”和“卖出”各指哪种交易。",
+      "context": "把一种货币换成另一种货币，招牌上指可办理换汇的柜台。",
+      "phrase": "可以换成韩元吗？"
+    },
+    "entrance-word": {
+      "meaning": "出入口",
+      "tip": "乘地铁时核对地图和出入口编号，不同出口通往不同位置。",
+      "context": "供人进出的通道，兼有入口和出口的意思。"
+    },
+    "no-smoking": {
+      "meaning": "禁烟区",
+      "tip": "如需吸烟，请找指定吸烟区。示例照片上的罚款金额可能已过时。",
+      "context": "此区域禁止吸烟。"
+    },
+    "pull-door": {
+      "meaning": "请拉门",
+      "tip": "握住把手，轻轻向自己拉。自动门或上锁的门需另看说明。",
+      "context": "向自己方向拉门打开，反方向的“미세요”意为推。"
+    },
+    "sold-out": {
+      "meaning": "售罄",
+      "tip": "可能只有某种商品、尺码或颜色售罄，可询问补货时间。",
+      "context": "商品暂时无货，不表示整家店停止营业。",
+      "phrase": "什么时候会补货？"
+    },
+    "smoking-area": {
+      "meaning": "吸烟区",
+      "tip": "遵守吸烟区边界和现场指示，不代表周边都可吸烟。",
+      "context": "指定允许吸烟的区域。"
+    },
+    "bank-word": {
+      "meaning": "银行",
+      "tip": "先说明要办理的业务，再取对应号码；换汇时询问所需身份证件。",
+      "context": "办理存取款、转账等业务的场所，柜台和ATM的使用方式不同。",
+      "phrase": "我想换韩元，需要先取号吗？"
+    },
+    "rest-area": {
+      "meaning": "高速公路服务区",
+      "tip": "确认订单号和取餐窗口。乘大巴出行时记住停车位置和发车时间。",
+      "context": "旅途中休息或使用厕所、餐饮设施的地方，常见于公路沿线。",
+      "phrase": "在哪里取餐？"
+    },
+    "line-four": {
+      "meaning": "4号线",
+      "tip": "除线路号外，还要核对终点方向和下一站，避免坐反方向。",
+      "context": "地铁4号线，读作“사호선”，不是4号出口。"
+    },
+    "takeout": {
+      "meaning": "可以打包",
+      "tip": "点餐时说明打包还是堂食，并确认所选菜品能否外带。",
+      "context": "表示食物可以外带，“포장”指打包。",
+      "phrase": "请帮我打包带走。"
+    },
+    "exit": {
+      "meaning": "出口",
+      "tip": "同时查看箭头和出口编号，车站也可能写作“나가는 곳”。",
+      "context": "从建筑或车站通往外面的通道，入口是“입구”。",
+      "phrase": "3号出口在哪里？"
+    },
+    "laundry": {
+      "meaning": "洗衣店",
+      "tip": "指出污渍并出示洗护标签，约定取衣日期，保管好取衣凭证。",
+      "context": "把衣物或床品交给店家清洗的店铺，与自助洗衣店不同。",
+      "phrase": "这个污渍也能去掉吗？"
+    },
+    "open": {
+      "meaning": "营业中",
+      "tip": "最后点单时间可能早于关门时间，旧照片不能证明店铺现在营业。",
+      "context": "店铺正在接待顾客，“영업 종료”表示营业结束。",
+      "phrase": "现在可以点餐吗？"
+    },
+    "restroom": {
+      "meaning": "洗手间",
+      "tip": "查看“使用中”和“空闲”标志。咖啡店厕所密码可查看小票或询问店员。",
+      "context": "厕所，可能同时标有男、女等字样。",
+      "phrase": "洗手间需要密码吗？"
+    },
+    "repairs": {
+      "meaning": "衣物修改",
+      "tip": "改裤长时可试穿后请店员标记，确认修改位置、长度和取衣日期。",
+      "context": "修改或修补衣物，例如调整长度、尺寸。",
+      "phrase": "请改短到这个长度。"
+    },
+    "snacks": {
+      "meaning": "韩国小吃店（粉食店）",
+      "tip": "留意价格是按条、盘还是人份计算，担心辣度可先询问。",
+      "context": "指炒年糕、紫菜包饭等韩式简餐，不是某一道菜的名称。",
+      "phrase": "炒年糕很辣吗？"
+    },
+    "elevator": {
+      "meaning": "电梯",
+      "tip": "先下后上，并确认楼层和上下行方向。",
+      "context": "往返楼层的电梯，与自动扶梯不同。"
+    },
+    "closed": {
+      "meaning": "今日休息",
+      "tip": "确认下次营业日期，固定休息日也可能标为“정기휴무”。",
+      "context": "今天休息不营业，不是永久停业“폐업”。"
+    },
+    "cash": {
+      "meaning": "现金支付",
+      "tip": "仅写“现金支付”不等于不能刷卡，付款方式有要求时请提前询问。",
+      "context": "用纸币或硬币付款，不是指刷卡付款。",
+      "phrase": "也可以刷卡吗？"
+    },
+    "entrance-sign": {
+      "meaning": "入口",
+      "tip": "沿箭头前进，同时留意开放时间或禁止进入等附加说明。",
+      "context": "进入建筑或空间的通道，反义词为出口“출구”。"
+    },
+    "transfer-sign": {
+      "meaning": "换乘",
+      "tip": "确认目标线路和方向，跟随换乘指示，不要误走出口。",
+      "context": "换乘另一条线路或交通工具，车站标示用来指引换乘路线。",
+      "phrase": "换乘2号线要往哪边走？"
+    },
+    "boarding-sign": {
+      "meaning": "乘车处",
+      "tip": "核对站台号、线路、目的地和发车时间，同一站台可能停靠多条线路。",
+      "context": "乘坐公交或列车的上车地点，“승차”意思相近。"
+    },
+    "alighting-sign": {
+      "meaning": "下车处",
+      "tip": "注意区分上车处，并为下车乘客留出通道。",
+      "context": "从公交或列车下车的地点，也称“하차”。"
+    },
+    "ticket-office-sign": {
+      "meaning": "售票处",
+      "tip": "说明目的地、日期、时间和人数，离开窗口前核对车票及座位号。",
+      "context": "购买车票或入场票的窗口，附近也可能有自动售票机。",
+      "phrase": "请给我一张今天去釜山的票。"
+    },
+    "last-train-sign": {
+      "meaning": "末班车",
+      "tip": "确认末班车是否到达目的站，换乘时还要查下一条线路的末班时间。",
+      "context": "某线路或方向当天的最后一班车，“첫차”是首班车。"
+    },
+    "service-ended-sign": {
+      "meaning": "停止运行",
+      "tip": "确认停运的是哪条线路或方向，再查看其他交通方式和下次运营信息。",
+      "context": "公交、列车等交通运营已结束，与店铺打烊不同。"
+    },
+    "business-closed-sign": {
+      "meaning": "停止营业",
+      "tip": "店内亮灯也可能是在收尾清洁，下次营业时间请查看公告。",
+      "context": "当天营业已结束，不表示永久停业。"
+    },
+    "break-time-sign": {
+      "meaning": "休息时间",
+      "context": "营业期间暂时暂停接单或入店，不是全天休息。",
+      "tip": "确认恢复营业时间，以及是否另有最后点单时间。",
+      "phrase": "几点开始可以重新点餐？"
+    },
+    "prepay-sign": {
+      "meaning": "先付款",
+      "context": "在获得餐食或服务前付款，与“후불”相反。",
+      "tip": "确认先在柜台还是点餐机付款，取餐前保留小票或号码。"
+    },
+    "postpay-sign": {
+      "meaning": "后付款",
+      "context": "用餐或使用服务后付款，与“선불”相反。",
+      "tip": "离开前确认是在桌边还是收银台结账。",
+      "phrase": "请帮我结账。"
+    },
+    "self-service-sign": {
+      "meaning": "自助区",
+      "context": "顾客自行取水、小菜或餐具的区域，供应内容因店而异。",
+      "tip": "先看供应品项，按需取用，不清楚是否收费时询问店员。"
+    },
+    "unmanned-sign": {
+      "meaning": "无人值守",
+      "tip": "条码结账时逐一扫描并核对数量，确认付款完成后再离开。",
+      "context": "没有常驻员工，按机器或公告操作，不表示免费。",
+      "phrase": "条形码扫不出来。"
+    },
+    "no-entry-sign": {
+      "meaning": "禁止入内",
+      "tip": "不要进入标示区域，找不到路时向工作人员询问其他通道。",
+      "context": "禁止进入该区域，不是普通顾客入口。"
+    },
+    "staff-only-sign": {
+      "meaning": "仅限工作人员进入",
+      "context": "仅工作人员或其他获准人员可进入。",
+      "tip": "门开着也不代表可以通行，找厕所或出口时请询问工作人员。"
+    },
+    "no-outside-food-sign": {
+      "meaning": "禁止携带外食",
+      "tip": "入内前查看规定，不确定外带饮料是否也受限时请询问。",
+      "context": "禁止把在其他地方购买或准备的食物带入。",
+      "phrase": "这杯饮料也不能带进去吗？"
+    },
+    "remove-shoes-sign": {
+      "meaning": "请脱鞋后进入",
+      "context": "礼貌地请客人在进入前脱鞋。",
+      "tip": "查看鞋柜位置，如有室内拖鞋，请确认使用区域。"
+    },
+    "platform-sign": {
+      "meaning": "站台",
+      "tip": "核对站台号和目的地，在安全线以内候车。",
+      "context": "等候、上下列车的站台，也可能标为“타는 곳”。"
+    },
+    "express-sign": {
+      "meaning": "快车",
+      "tip": "上车前确认是否停靠目的站，同一线路的列车也可能停站不同。",
+      "context": "只停部分车站、经过其他车站不停的列车。"
+    },
+    "card-recharge-sign": {
+      "meaning": "交通卡充值",
+      "tip": "将卡放到读卡区，按提示付款，确认完成及新余额后取回卡片。",
+      "context": "向现有交通卡加值，不是购买新卡。",
+      "phrase": "请充值一万韩元。"
+    },
+    "taxi-stand-sign": {
+      "meaning": "出租车乘车处",
+      "tip": "按现场要求排队，准备好目的地的韩文名称或地址给司机看。",
+      "context": "指定等候或乘坐出租车的地点，不是公交站。"
+    },
+    "ingredients-sold-out-sign": {
+      "meaning": "食材售罄",
+      "context": "备好的食材已用完，部分或全部菜品无法继续制作。",
+      "tip": "询问还有哪些菜可点，可能仅某菜售罄，也可能因此提前打烊。",
+      "phrase": "还有可以点的菜吗？"
+    },
+    "waitlist-sign": {
+      "meaning": "登记候位",
+      "tip": "确认人数登记及叫号方式，暂时离开前先询问店员。",
+      "context": "登记排队等候空位，不表示登记后马上入座。",
+      "phrase": "我想登记两个人等位。"
+    },
+    "one-menu-sign": {
+      "meaning": "每人点一份",
+      "context": "要求每人点一份餐品，不是每桌只点一份。",
+      "tip": "饮料或套餐是否算在内因店而异，打算分食时请先确认。"
+    },
+    "self-water-sign": {
+      "meaning": "饮用水请自取",
+      "tip": "寻找杯子、饮水机或水壶，并留意杯子回收说明。",
+      "context": "饮水由顾客自行取用，不由店员送来。",
+      "phrase": "哪里可以取水？"
+    },
+    "checkout-sign": {
+      "meaning": "收银台",
+      "tip": "按顺序排队结账，保留小票以便咨询换货或退款。",
+      "context": "支付商品或餐食费用的地方，可能与点单柜台分开。",
+      "phrase": "请给我收据。"
+    },
+    "tax-free-sign": {
+      "meaning": "免税·退税信息",
+      "tip": "看到标志不代表一定符合资格，请向店家及官方渠道确认条件、证件和退税流程。",
+      "context": "有关免税销售或退税的说明，Duty Free与Tax Refund的手续可能不同。",
+      "phrase": "可以办理退税吗？"
+    },
+    "atm-sign": {
+      "meaning": "ATM·自动取款机",
+      "tip": "确认支持的卡和手续费，取回卡片、现金并确认交易已结束。",
+      "context": "使用账户或卡片提取现金的机器，也标为ATM。"
+    },
+    "emergency-exit-sign": {
+      "meaning": "紧急出口",
+      "tip": "提前查看箭头和疏散路线，勿堵出口，紧急情况听从现场指引。",
+      "context": "火灾等紧急情况用于疏散的出口，位置可能不同于普通出口。"
+    },
+    "slippery-sign": {
+      "meaning": "小心地滑",
+      "tip": "小步慢走，避免突然转向，上下楼梯时扶住扶手。",
+      "context": "提醒地面潮湿或湿滑，可能摔倒。"
+    },
+    "temporarily-closed-sign": {
+      "meaning": "临时休息",
+      "tip": "查看恢复营业日期或休业期限，未注明时请在到访前联系店家。",
+      "context": "因特殊情况暂时休业，不是永久停业。"
+    },
+    "storage-lockers-sign": {
+      "meaning": "行李寄存柜",
+      "tip": "付款前确认行李能否放入，记下位置和柜号，妥善保管密码或凭证。",
+      "context": "临时存放行李或物品的储物柜，与交由工作人员保管不同。",
+      "phrase": "有能放下行李箱的大储物柜吗？"
+    },
+    "brand-starbucks-word": {
+      "meaning": "星巴克（咖啡店）",
+      "tip": "一起说明饮品、杯型及冰或热，不熟悉杯型名称可指着杯子询问。",
+      "context": "星巴克（咖啡店）",
+      "phrase": "请给我一杯这个杯型的冰美式。"
+    },
+    "brand-ediya-word": {
+      "meaning": "EDIYA COFFEE（咖啡店）",
+      "tip": "冷饮可说“아이스”，热饮可说“따뜻하게”，并确认所选饮品是否支持。",
+      "context": "EDIYA COFFEE（咖啡店）",
+      "phrase": "请给我热的。"
+    },
+    "brand-compose-word": {
+      "meaning": "Compose Coffee（咖啡店）",
+      "tip": "选择冰或热，核对订单中的浓缩份数或糖浆调整是否正确。",
+      "context": "Compose Coffee（咖啡店）",
+      "phrase": "请不要加糖浆。"
+    },
+    "brand-paik-word": {
+      "meaning": "Paik's Coffee（咖啡店）",
+      "tip": "取到饮品前保留订单号，取餐区可能标为“픽업”。",
+      "context": "Paik's Coffee（咖啡店）",
+      "phrase": "我点的饮料在哪里取？"
+    },
+    "brand-touslesjours-word": {
+      "meaning": "Tous les Jours（面包店）",
+      "tip": "确认单个价格，并看看是否需用托盘和夹子自取面包。",
+      "context": "Tous les Jours（面包店）",
+      "phrase": "请给我一个这个面包。"
+    },
+    "brand-subway-word": {
+      "meaning": "赛百味（Subway）",
+      "tip": "可能需要选择面包、蔬菜和酱料，不要某种食材时可在名称后加“빼 주세요”。",
+      "context": "赛百味（Subway）",
+      "phrase": "请不要加洋葱。"
+    },
+    "brand-mcdonalds-word": {
+      "meaning": "麦当劳",
+      "tip": "“단품”是单品，“세트”是套餐，确认套餐内容和饮品选择。",
+      "context": "麦当劳",
+      "phrase": "请给我套餐。"
+    },
+    "brand-lotteria-word": {
+      "meaning": "乐天利",
+      "tip": "确认外带或堂食，并留意取餐提示中的订单号。",
+      "context": "乐天利",
+      "phrase": "我在店里吃。"
+    },
+    "brand-seveneleven-word": {
+      "meaning": "7-Eleven便利店",
+      "tip": "加热便当前查看包装和店内微波炉说明，需要餐具可在结账时说明。",
+      "context": "7-Eleven便利店",
+      "phrase": "也请给我一双筷子。"
+    },
+    "brand-oliveyoung-word": {
+      "meaning": "Olive Young（美妆健康用品店）",
+      "tip": "同名化妆品可能有不同色号和容量，购买前核对试用品与正装色号。",
+      "context": "Olive Young（美妆健康用品店）",
+      "phrase": "请给我这个色号的。"
+    },
+    "brand-daiso-word": {
+      "meaning": "大创（生活用品店）",
+      "tip": "查看旅行用品的尺寸和规格，购买充电线时核对手机接口。",
+      "context": "大创（生活用品店）",
+      "phrase": "有适配这部手机的数据线吗？"
+    },
+    "brand-cu-word": {
+      "meaning": "CU便利店",
+      "tip": "“1+1”表示指定促销商品买一送一，查看价签确认适用商品及组合。",
+      "context": "CU便利店",
+      "phrase": "这两件商品也参加买一送一活动吗？"
+    },
+    "brand-gs25-word": {
+      "meaning": "GS25便利店",
+      "tip": "吃杯面前找到热水处，并确认是否可以在店内用餐。",
+      "context": "GS25便利店",
+      "phrase": "可以在这里吃杯面吗？"
+    },
+    "brand-uniqlo-word": {
+      "meaning": "优衣库",
+      "tip": "除尺码外也要确认合身程度，试衣间可能标为“피팅룸”或“탈의실”。",
+      "context": "优衣库",
+      "phrase": "可以试穿吗？"
+    },
+    "brand-megacoffee-word": {
+      "meaning": "Mega MGC Coffee（咖啡店）",
+      "tip": "名称带“拿铁”的饮品请确认是否含奶，想更换奶或糖浆时先询问。",
+      "context": "Mega MGC Coffee（咖啡店）",
+      "phrase": "这杯饮料含牛奶吗？"
+    },
+    "brand-parisbaguette-word": {
+      "meaning": "Paris Baguette（面包店）",
+      "tip": "确认每袋价格及是否切片，未切片的面包可在结账时询问能否代切。",
+      "context": "Paris Baguette（面包店）",
+      "phrase": "可以帮我把这个面包切片吗？"
+    },
+    "last-order-sign": {
+      "meaning": "最后点单",
+      "context": "关门前最后接受点单的时间。",
+      "tip": "最后点单时间和关门时间可能不同，请分别确认。",
+      "phrase": "现在可以点餐吗？"
+    },
+    "order-here-sign": {
+      "meaning": "点单处",
+      "context": "向工作人员或机器点餐的地方。",
+      "tip": "点餐后核对订单号和取餐位置。",
+      "phrase": "是在这里点餐吗？"
+    },
+    "food-pickup-sign": {
+      "meaning": "取餐处",
+      "context": "领取已做好的餐食，与点餐处或餐具归还处不同。",
+      "tip": "先核对叫到的号码与自己的订单，再取餐。",
+      "phrase": "这是我的取餐号吗？"
+    },
+    "tray-return-sign": {
+      "meaning": "餐具归还处",
+      "context": "归还用过的餐具或托盘的地方。",
+      "tip": "按现场说明分类处理剩饭、垃圾和餐具。",
+      "phrase": "托盘放在这里就可以吗？"
+    },
+    "additional-order-sign": {
+      "meaning": "追加点单",
+      "context": "第一次点单后再加点餐食或饮料。",
+      "tip": "确认加点方式和是否需要单独付款。",
+      "phrase": "这个菜请再来一份。"
+    },
+    "reserved-seat-sign": {
+      "meaning": "预订座位",
+      "context": "其他顾客已经预订的座位。",
+      "tip": "即使座位空着，也请先询问店员能否使用。",
+      "phrase": "可以坐这个座位吗？"
+    },
+    "card-payment-sign": {
+      "meaning": "可以刷卡",
+      "context": "店铺可以接受银行卡付款。",
+      "tip": "海外发行的卡或特定支付方式是否可用需另行确认。",
+      "phrase": "可以使用境外发行的银行卡吗？"
+    },
+    "exchange-refund-sign": {
+      "meaning": "换货·退款",
+      "context": "把购买的商品换成其他商品或退回已付款项。",
+      "tip": "购买前确认期限和商品状态要求，并保存小票及包装。",
+      "phrase": "换货或退款需要满足什么条件？"
+    },
+    "discount-sign": {
+      "meaning": "打折",
+      "context": "以低于原标价的价格出售。",
+      "tip": "确认适用商品、会员条件和最终付款金额。",
+      "phrase": "这件商品也打折吗？"
+    },
+    "bag-fee-sign": {
+      "meaning": "购物袋收费",
+      "context": "购物袋需要另外收费。",
+      "tip": "结账前说明是否需要袋子，并询问价格。",
+      "phrase": "袋子多少钱？"
+    },
+    "bus-stop-sign": {
+      "meaning": "公交车站",
+      "context": "公交车停靠、供乘客上下车的地方。",
+      "tip": "同名车站可能在道路两侧，请核对线路号和方向。",
+      "phrase": "这辆公交车到首尔站吗？"
+    },
+    "airport-railroad-sign": {
+      "meaning": "机场铁路",
+      "context": "连接机场与城市的铁路线。",
+      "tip": "普通列车和直达列车的停站、票价及乘坐方式可能不同。",
+      "phrase": "这是去仁川机场的列车吗？"
+    },
+    "first-train-sign": {
+      "meaning": "首班车",
+      "context": "某线路或方向当天的第一班车，与末班车相对。",
+      "tip": "根据车站、方向和出行日期核对时刻表。",
+      "phrase": "首班车是几点？"
+    },
+    "local-train-sign": {
+      "meaning": "普通列车",
+      "context": "与急行或直达服务区分的普通列车，具体停站取决于线路。",
+      "tip": "不要仅凭标志认为每站都停，请确认目的站。",
+      "phrase": "这趟列车在弘大入口站停吗？"
+    },
+    "ticket-machine-sign": {
+      "meaning": "自动售票机",
+      "context": "无需到人工窗口即可购买车票的机器。",
+      "tip": "核对目的地、人数和付款方式，取走车票与找零。",
+      "phrase": "可以在这里买票吗？"
+    },
+    "tourist-information-sign": {
+      "meaning": "旅游咨询处",
+      "context": "提供旅游景点和旅行咨询的地方。",
+      "tip": "可以询问地图和交通，服务时间及语言请现场确认。",
+      "phrase": "可以给我一张这附近的旅游地图吗？"
+    },
+    "customer-service-sign": {
+      "meaning": "顾客服务中心",
+      "context": "咨询设施或店铺使用问题、反映情况的服务窗口。",
+      "tip": "准备购买记录或相关物品，先确认此处负责的业务。",
+      "phrase": "这个问题应该去哪里咨询？"
+    },
+    "post-office-sign": {
+      "meaning": "邮局",
+      "context": "办理信件和包裹寄送等邮政业务的地方。",
+      "tip": "说明寄往的国家和内容物，确认包装、费用及窗口时间。",
+      "phrase": "这个包裹可以寄到国外吗？"
+    },
+    "hospital-sign": {
+      "meaning": "医院",
+      "context": "由医护人员提供诊疗的医疗机构，与药店不同。",
+      "tip": "确认科室、挂号时间、所需证件及可用的语言协助。",
+      "phrase": "请问在哪里挂号看病？"
+    },
+    "emergency-room-sign": {
+      "meaning": "急诊室",
+      "context": "接诊紧急状况患者的医疗区域。",
+      "tip": "入口可能与普通门诊不同，请按现场指引办理接诊。",
+      "phrase": "急诊室入口在哪里？"
+    },
+    "police-station-sign": {
+      "meaning": "警察局",
+      "context": "报案或寻求警务协助的地方。",
+      "tip": "准备说明发生了什么、在哪里发生，并询问负责窗口。",
+      "phrase": "报失物品应该去哪里？"
+    },
+    "lost-property-sign": {
+      "meaning": "失物招领中心",
+      "context": "咨询遗失或拾获物品的窗口。",
+      "tip": "说明物品特征、遗失地点和时间，并确认认领方式。",
+      "phrase": "有人送来一个黑色包吗？"
+    },
+    "information-desk-sign": {
+      "meaning": "咨询台",
+      "context": "询问建筑内位置或使用方法的服务柜台。",
+      "tip": "出示目的地名称，并确认楼层和路线。",
+      "phrase": "洗手间在几楼？"
+    },
+    "coin-laundry-sign": {
+      "meaning": "自助洗衣店",
+      "context": "顾客自行操作洗衣机和烘干机的店。",
+      "tip": "确认机器容量、价格、支付方式及是否自动加入洗涤剂。",
+      "phrase": "洗衣液会自动加入吗？"
+    },
+    "push-door-sign": {
+      "meaning": "请推",
+      "context": "把门向远离自己的方向推开，与拉门相反。",
+      "tip": "轻轻推门，自动门或上锁的门需另看说明。",
+      "phrase": "这扇门是推开的吗？"
+    },
+    "construction-sign": {
+      "meaning": "施工中",
+      "context": "表示正在进行建造或维修。",
+      "tip": "不要进入围挡区域，请按临时通道或绕行标志行走。",
+      "phrase": "其他通道在哪里？"
+    },
+    "no-photography-sign": {
+      "meaning": "禁止拍摄",
+      "context": "表示此处不允许拍照或录像。",
+      "tip": "确认禁止范围，不确定时先询问工作人员。",
+      "phrase": "这里可以拍照吗？"
+    },
+    "regular-closing-sign": {
+      "meaning": "固定休息日",
+      "context": "按固定周期重复的休息日，与临时休业不同。",
+      "tip": "确认具体是星期几或哪一周休息，再安排到访。",
+      "phrase": "每周一都休息吗？"
+    },
+    "opening-hours-sign": {
+      "meaning": "使用时间",
+      "context": "设施或服务可供使用的时间范围。",
+      "tip": "留意最后入场与结束时间，以及平日、假日的区别。",
+      "phrase": "可以使用到几点？"
+    },
+    "reservation-required-sign": {
+      "meaning": "必须预约",
+      "context": "表示到访或使用服务前必须先预约。",
+      "tip": "确认预约方式、人数、日期、时间及变更取消条件。",
+      "phrase": "怎么预约？"
+    },
+    "receipt-sign": {
+      "meaning": "购物小票",
+      "context": "证明已支付商品或服务费用的凭据，通常列有商品名称和金额。",
+      "tip": "核对商品与付款金额，并保留小票，以便咨询换货或退款。",
+      "phrase": "请给我收据。"
+    },
+    "one-way-sign": {
+      "meaning": "单向通行",
+      "context": "表示车辆只能按照箭头所指的方向通行。",
+      "tip": "开车或骑自行车时，请确认箭头和现场标志。即使是单行道，过马路前也要观察两边。",
+      "phrase": "这条路是单行道吗？"
+    }
+  }
+}

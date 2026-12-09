@@ -1,0 +1,23 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      '@neosapience/typecast-js':
+        specifier: 0.4.15
+        version: 0.4.15
+
+packages:
+
+  '@neosapience/typecast-js@0.4.15':
+    resolution: {integrity: sha512-lkvSYmTYRIa0ejWL9RN1ShU/7b+SO/tLn7ED52LsHy9dQdZG6SxZ9QwaAxcrFfXJqRUl6A9KxTYg+y/ehEXiaw==}
+    engines: {node: '>=16.0.0'}
+
+snapshots:
+
+  '@neosapience/typecast-js@0.4.15': {}

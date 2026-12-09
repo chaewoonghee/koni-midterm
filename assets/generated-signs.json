@@ -1,0 +1,1639 @@
+[
+  {
+    "id": "natural-laundry",
+    "word": "세탁소",
+    "cardId": "laundry",
+    "region": [
+      0.22,
+      0.21,
+      0.57,
+      0.113
+    ],
+    "hint": "매장 위 파란 간판의 흰 글자",
+    "file": "generated/natural-laundry.jpg",
+    "generator": "OpenAI ImageGen",
+    "kind": "generated",
+    "prompt": "Use case: photorealistic-natural. Asset type: a separate photograph for a Korean sign-learning mobile app. Primary request: A small independent Korean dry cleaner on a modest residential street. Aged cream facade and aluminum glass entrance, garments on a rack faintly visible inside. One genuine-looking blue acrylic fascia sign reading 세탁소 in large white Korean block letters above the doorway. Photograph must look like an ordinary unedited smartphone travel photo in South Korea, not an illustration, CGI, mockup or shiny AI advertising. Portrait composition 3:4, show the entire main sign plus enough surrounding scene to identify its use. Main target text near the middle of the image, front-facing and physically printed on the sign, large and legible, occupying roughly 40-60% of frame width. Text verbatim: \"세탁소\". Correct Hangul strokes and syllables, preserve spaces exactly. Natural overcast daylight or ambient indoor daylight appropriate to the scene; slightly uneven lighting, authentic material grain, mild grime, small wear, realistic perspective and reflections. Avoid fake bokeh, fantasy buildings, overly perfect symmetry, cinematic color grading, over-sharpening, watermarks, decorative icons, UI labels, caption overlays, collages, mosaics and any gibberish writing. Use minimal other readable text. One photograph only."
+  },
+  {
+    "id": "natural-pharmacy",
+    "word": "약국",
+    "cardId": "pharmacy-word",
+    "region": [
+      0.37,
+      0.19,
+      0.49,
+      0.186
+    ],
+    "hint": "초록 십자 오른쪽의 붉은 글자",
+    "file": "generated/natural-pharmacy.jpg",
+    "generator": "OpenAI ImageGen",
+    "kind": "generated",
+    "prompt": "Use case: photorealistic-natural. Asset type: a separate photograph for a Korean sign-learning mobile app. Primary request: An ordinary neighborhood Korean pharmacy street frontage, glass door with shelves faintly visible, pale tiled facade. Main white fascia contains a simple green medical cross and large dark red Korean text 약국. No brand names. Photograph must look like an ordinary unedited smartphone travel photo in South Korea, not an illustration, CGI, mockup or shiny AI advertising. Portrait composition 3:4, show the entire main sign plus enough surrounding scene to identify its use. Main target text near the middle of the image, front-facing and physically printed on the sign, large and legible, occupying roughly 40-60% of frame width. Text verbatim: \"약국\". Correct Hangul strokes and syllables, preserve spaces exactly. Natural overcast daylight or ambient indoor daylight appropriate to the scene; slightly uneven lighting, authentic material grain, mild grime, small wear, realistic perspective and reflections. Avoid fake bokeh, fantasy buildings, overly perfect symmetry, cinematic color grading, over-sharpening, watermarks, decorative icons, UI labels, caption overlays, collages, mosaics and any gibberish writing. Use minimal other readable text. One photograph only."
+  },
+  {
+    "id": "natural-bank",
+    "word": "은행",
+    "cardId": "bank-word",
+    "region": [
+      0.69,
+      0.252,
+      0.216,
+      0.09
+    ],
+    "hint": "농협은행 간판의 마지막 두 글자",
+    "file": "generated/natural-bank.jpg",
+    "generator": "OpenAI ImageGen",
+    "kind": "generated",
+    "prompt": "Use case: photorealistic-natural. Generate one portrait 3:4 ordinary unretouched smartphone street photo of a realistic NongHyup bank branch in South Korea, viewed close to straight on from the pavement with mild real perspective. Modest street-level bank entrance in a gray granite commercial building, blue-and-white NH bank fascia above glass automatic double doors, practical ATM corner faintly visible, aluminum framing, worn paving, tactile wall texture, slightly uneven daylight and glass reflections. The conventional bank fascia shows the familiar yellow-and-blue NH emblem at left, small Latin \"NH\", and exact large Korean letters \"농협은행\" beside it, all correctly spelled and physically printed. Avoid a giant generic sign with only 은행. Keep main fascia and entire entrance visible, Korean text large enough to read but true commercial-sign proportions. Do not use a pristine architectural render or staged luxury ad. No fantasy logos, nonsensical letter strings, overlay captions, watermark, fabricated rates, extra marketing slogans or people facing camera. This is an AI educational illustration of bank signage, not a claim to document an actual branch. Main Korean target is 농협은행; the last two syllables 은행 must be clearly identifiable.",
+    "signText": "농협은행"
+  },
+  {
+    "id": "natural-smoking",
+    "word": "흡연구역",
+    "cardId": "smoking-area",
+    "region": [
+      0.193,
+      0.363,
+      0.36,
+      0.079
+    ],
+    "hint": "흰 안내판 가운데 검은 글자",
+    "file": "generated/natural-smoking.jpg",
+    "generator": "OpenAI ImageGen",
+    "kind": "generated",
+    "prompt": "Use case: photorealistic-natural. Asset type: a separate photograph for a Korean sign-learning mobile app. Primary request: A designated outdoor smoking area near an ordinary South Korean office building. Weathered metal standing sign by a simple empty smoking shelter and discreet ash receptacle. White sign with plain black Korean lettering 흡연구역. No smokers, no cigarette marketing. Photograph must look like an ordinary unedited smartphone travel photo in South Korea, not an illustration, CGI, mockup or shiny AI advertising. Portrait composition 3:4, show the entire main sign plus enough surrounding scene to identify its use. Main target text near the middle of the image, front-facing and physically printed on the sign, large and legible, occupying roughly 40-60% of frame width. Text verbatim: \"흡연구역\". Correct Hangul strokes and syllables, preserve spaces exactly. Natural overcast daylight or ambient indoor daylight appropriate to the scene; slightly uneven lighting, authentic material grain, mild grime, small wear, realistic perspective and reflections. Avoid fake bokeh, fantasy buildings, overly perfect symmetry, cinematic color grading, over-sharpening, watermarks, decorative icons, UI labels, caption overlays, collages, mosaics and any gibberish writing. Use minimal other readable text. One photograph only."
+  },
+  {
+    "id": "natural-open",
+    "word": "영업 중",
+    "cardId": "open",
+    "region": [
+      0.323,
+      0.44,
+      0.38,
+      0.102
+    ],
+    "hint": "유리문에 걸린 안내판의 초록 글자",
+    "file": "generated/natural-open.jpg",
+    "generator": "OpenAI ImageGen",
+    "kind": "generated",
+    "prompt": "Use case: photorealistic-natural. Asset type: a separate photograph for a Korean sign-learning mobile app. Primary request: Close contextual street photograph of the entrance of a small Korean neighborhood cafe. A slightly worn hanging rectangular sign on the glass door, off-white background, dark green Korean lettering 영업 중. Glass reflections and door handle, entrance and a glimpse of cafe interior. No brand names. Photograph must look like an ordinary unedited smartphone travel photo in South Korea, not an illustration, CGI, mockup or shiny AI advertising. Portrait composition 3:4, show the entire main sign plus enough surrounding scene to identify its use. Main target text near the middle of the image, front-facing and physically printed on the sign, large and legible, occupying roughly 40-60% of frame width. Text verbatim: \"영업 중\". Correct Hangul strokes and syllables, preserve spaces exactly. Natural overcast daylight or ambient indoor daylight appropriate to the scene; slightly uneven lighting, authentic material grain, mild grime, small wear, realistic perspective and reflections. Avoid fake bokeh, fantasy buildings, overly perfect symmetry, cinematic color grading, over-sharpening, watermarks, decorative icons, UI labels, caption overlays, collages, mosaics and any gibberish writing. Use minimal other readable text. One photograph only."
+  },
+  {
+    "id": "natural-exchange",
+    "word": "환전",
+    "cardId": "exchange-word",
+    "region": [
+      0.322,
+      0.171,
+      0.39,
+      0.121
+    ],
+    "hint": "노란 간판 가운데 검은 글자",
+    "file": "generated/natural-exchange.jpg",
+    "generator": "OpenAI ImageGen",
+    "kind": "generated",
+    "prompt": "Use case: photorealistic-natural. Asset type: a separate photograph for a Korean sign-learning mobile app. Primary request: A modest Korean currency exchange shop street entrance. Beige wall, aluminum storefront frame and glass door, mundane pavement. Practical rectangular yellow fascia sign with plain black Korean letters 환전. No other currencies, rates, brand names or complex text. Photograph must look like an ordinary unedited smartphone travel photo in South Korea, not an illustration, CGI, mockup or shiny AI advertising. Portrait composition 3:4, show the entire main sign plus enough surrounding scene to identify its use. Main target text near the middle of the image, front-facing and physically printed on the sign, large and legible, occupying roughly 40-60% of frame width. Text verbatim: \"환전\". Correct Hangul strokes and syllables, preserve spaces exactly. Natural overcast daylight or ambient indoor daylight appropriate to the scene; slightly uneven lighting, authentic material grain, mild grime, small wear, realistic perspective and reflections. Avoid fake bokeh, fantasy buildings, overly perfect symmetry, cinematic color grading, over-sharpening, watermarks, decorative icons, UI labels, caption overlays, collages, mosaics and any gibberish writing. Use minimal other readable text. One photograph only."
+  },
+  {
+    "id": "natural-sold-out",
+    "word": "품절",
+    "cardId": "sold-out",
+    "region": [
+      0.307,
+      0.323,
+      0.395,
+      0.204
+    ],
+    "hint": "종이 안내문에 손으로 쓴 글자",
+    "file": "generated/natural-sold-out.jpg",
+    "generator": "OpenAI ImageGen",
+    "kind": "generated",
+    "prompt": "Use case: photorealistic-natural. Asset type: a separate photograph for a Korean sign-learning mobile app. Primary request: Close contextual photograph of a small Korean bakery display counter through glass. A slightly crumpled off-white paper notice taped beside an empty bread tray, large dark handwritten Korean letters 품절. A few trays and realistic fingerprints on glass, not a staged food advertisement. Photograph must look like an ordinary unedited smartphone travel photo in South Korea, not an illustration, CGI, mockup or shiny AI advertising. Portrait composition 3:4, show the entire main sign plus enough surrounding scene to identify its use. Main target text near the middle of the image, front-facing and physically printed on the sign, large and legible, occupying roughly 40-60% of frame width. Text verbatim: \"품절\". Correct Hangul strokes and syllables, preserve spaces exactly. Natural overcast daylight or ambient indoor daylight appropriate to the scene; slightly uneven lighting, authentic material grain, mild grime, small wear, realistic perspective and reflections. Avoid fake bokeh, fantasy buildings, overly perfect symmetry, cinematic color grading, over-sharpening, watermarks, decorative icons, UI labels, caption overlays, collages, mosaics and any gibberish writing. Use minimal other readable text. One photograph only."
+  },
+  {
+    "id": "natural-pull",
+    "word": "당기세요",
+    "cardId": "pull-door",
+    "region": [
+      0.284,
+      0.435,
+      0.32,
+      0.077
+    ],
+    "hint": "문손잡이 옆 파란 스티커의 흰 글자",
+    "file": "generated/natural-pull.jpg",
+    "generator": "OpenAI ImageGen",
+    "kind": "generated",
+    "prompt": "Use case: photorealistic-natural. Asset type: a separate photograph for a Korean sign-learning mobile app. Primary request: Close contextual photograph of a Korean shop glass entrance door. A normal blue rounded rectangular adhesive sticker reads 당기세요 in clean white Korean letters directly beside a brushed metal pull handle. Glass reflections and a little ordinary interior visible, straight physical sticker attached to glass. Photograph must look like an ordinary unedited smartphone travel photo in South Korea, not an illustration, CGI, mockup or shiny AI advertising. Portrait composition 3:4, show the entire main sign plus enough surrounding scene to identify its use. Main target text near the middle of the image, front-facing and physically printed on the sign, large and legible, occupying roughly 40-60% of frame width. Text verbatim: \"당기세요\". Correct Hangul strokes and syllables, preserve spaces exactly. Natural overcast daylight or ambient indoor daylight appropriate to the scene; slightly uneven lighting, authentic material grain, mild grime, small wear, realistic perspective and reflections. Avoid fake bokeh, fantasy buildings, overly perfect symmetry, cinematic color grading, over-sharpening, watermarks, decorative icons, UI labels, caption overlays, collages, mosaics and any gibberish writing. Use minimal other readable text. One photograph only."
+  },
+  {
+    "id": "travel-entrance-sign",
+    "cardId": "entrance-sign",
+    "word": "입구",
+    "category": "transport",
+    "en": "Entrance",
+    "context": "들어가는 곳을 안내하는 글자예요.",
+    "scene": "The entrance door of an ordinary Korean subway station. Practical white sign with blue letters 입구 above the glass entrance, tiled walls and a view of stairs.",
+    "region": [
+      0.418,
+      0.23,
+      0.292,
+      0.102
+    ],
+    "hint": "사진 속 안내판의 입구",
+    "file": "generated/travel-entrance-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: The entrance door of an ordinary Korean subway station. Practical white sign with blue letters 입구 above the glass entrance, tiled walls and a view of stairs. Exact main text, verbatim: \"입구\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-transfer-sign",
+    "cardId": "transfer-sign",
+    "word": "환승",
+    "category": "transport",
+    "en": "Transfer",
+    "context": "다른 노선이나 교통수단으로 갈아타는 곳을 안내해요.",
+    "scene": "Inside a Korean subway station corridor, suspended navy wayfinding sign reads 환승 in large white letters beside a simple direction arrow. Real ceiling tiles and fluorescent lights.",
+    "region": [
+      0.413,
+      0.421,
+      0.321,
+      0.122
+    ],
+    "hint": "사진 속 안내판의 환승",
+    "file": "generated/travel-transfer-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: Inside a Korean subway station corridor, suspended navy wayfinding sign reads 환승 in large white letters beside a simple direction arrow. Real ceiling tiles and fluorescent lights. Exact main text, verbatim: \"환승\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-boarding-sign",
+    "cardId": "boarding-sign",
+    "word": "타는 곳",
+    "category": "transport",
+    "en": "Boarding area",
+    "context": "버스나 기차에 탑승하는 곳을 안내해요.",
+    "scene": "An ordinary Korean intercity bus terminal bay. A practical rectangular overhead sign with large Korean letters 타는 곳 and a simple arrow, with a bus and platform edge in the background.",
+    "region": [
+      0.2,
+      0.285,
+      0.43,
+      0.12
+    ],
+    "hint": "사진 속 안내판의 타는 곳",
+    "file": "generated/travel-boarding-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: An ordinary Korean intercity bus terminal bay. A practical rectangular overhead sign with large Korean letters 타는 곳 and a simple arrow, with a bus and platform edge in the background. Exact main text, verbatim: \"타는 곳\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-alighting-sign",
+    "cardId": "alighting-sign",
+    "word": "내리는 곳",
+    "category": "transport",
+    "en": "Alighting area",
+    "context": "승객이 버스나 기차에서 내리는 곳을 안내해요.",
+    "scene": "A Korean bus terminal arrivals curb. A blue-and-white freestanding sign reading 내리는 곳 with an arriving bus partly visible, ordinary pavement and canopy.",
+    "region": [
+      0.274,
+      0.534,
+      0.39,
+      0.087
+    ],
+    "hint": "사진 속 안내판의 내리는 곳",
+    "file": "generated/travel-alighting-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: A Korean bus terminal arrivals curb. A blue-and-white freestanding sign reading 내리는 곳 with an arriving bus partly visible, ordinary pavement and canopy. Exact main text, verbatim: \"내리는 곳\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-ticket-office-sign",
+    "cardId": "ticket-office-sign",
+    "word": "매표소",
+    "category": "transport",
+    "en": "Ticket office",
+    "context": "표를 구입하는 곳이에요.",
+    "scene": "A modest Korean bus terminal ticket window. Mounted white fascia sign reading 매표소 in dark blue Korean lettering, glass counter and ticket booth context.",
+    "region": [
+      0.226,
+      0.258,
+      0.553,
+      0.149
+    ],
+    "hint": "사진 속 안내판의 매표소",
+    "file": "generated/travel-ticket-office-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: A modest Korean bus terminal ticket window. Mounted white fascia sign reading 매표소 in dark blue Korean lettering, glass counter and ticket booth context. Exact main text, verbatim: \"매표소\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-last-train-sign",
+    "cardId": "last-train-sign",
+    "word": "막차",
+    "category": "transport",
+    "en": "Last departure",
+    "context": "그날 마지막으로 출발하는 차를 뜻해요. 정확한 시간은 현장 안내를 확인하세요.",
+    "scene": "A Korean train station information board. A simple paper notice with a large bold heading 막차, attached behind a glass timetable case. No fabricated times, no other readable sentences.",
+    "region": [
+      0.327,
+      0.385,
+      0.458,
+      0.186
+    ],
+    "hint": "사진 속 안내판의 막차",
+    "file": "generated/travel-last-train-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: A Korean train station information board. A simple paper notice with a large bold heading 막차, attached behind a glass timetable case. No fabricated times, no other readable sentences. Exact main text, verbatim: \"막차\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-service-ended-sign",
+    "cardId": "service-ended-sign",
+    "word": "운행 종료",
+    "category": "transport",
+    "en": "Service ended",
+    "context": "교통수단의 운행이 끝났다는 안내예요.",
+    "scene": "A closed Korean subway access gate at night with a practical white sign on a stanchion reading 운행 종료 in red Korean letters. Normal station lighting, not dramatic.",
+    "region": [
+      0.314,
+      0.277,
+      0.394,
+      0.075
+    ],
+    "hint": "사진 속 안내판의 운행 종료",
+    "file": "generated/travel-service-ended-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: A closed Korean subway access gate at night with a practical white sign on a stanchion reading 운행 종료 in red Korean letters. Normal station lighting, not dramatic. Exact main text, verbatim: \"운행 종료\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-business-closed-sign",
+    "cardId": "business-closed-sign",
+    "word": "영업 종료",
+    "category": "notices",
+    "en": "Closed for business",
+    "context": "매장이 오늘의 영업을 마쳤다는 뜻이에요.",
+    "scene": "A Korean neighborhood restaurant glass entrance in the evening. A normal hanging board reading 영업 종료 in dark letters on cream background, a dim empty interior beyond.",
+    "region": [
+      0.283,
+      0.41,
+      0.451,
+      0.096
+    ],
+    "hint": "사진 속 안내판의 영업 종료",
+    "file": "generated/travel-business-closed-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: A Korean neighborhood restaurant glass entrance in the evening. A normal hanging board reading 영업 종료 in dark letters on cream background, a dim empty interior beyond. Exact main text, verbatim: \"영업 종료\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-break-time-sign",
+    "cardId": "break-time-sign",
+    "word": "브레이크 타임",
+    "category": "notices",
+    "en": "Break time",
+    "context": "매장이 잠시 쉬는 시간이에요. 다시 여는 시간은 현장 안내를 확인하세요.",
+    "scene": "A small Korean restaurant entrance in daylight. An everyday laminated paper sign reading 브레이크 타임 in large black Korean letters, taped to the glass door. Avoid additional hours or invented times.",
+    "region": [
+      0.186,
+      0.42,
+      0.606,
+      0.1
+    ],
+    "hint": "사진 속 안내판의 브레이크 타임",
+    "file": "generated/travel-break-time-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: A small Korean restaurant entrance in daylight. An everyday laminated paper sign reading 브레이크 타임 in large black Korean letters, taped to the glass door. Avoid additional hours or invented times. Exact main text, verbatim: \"브레이크 타임\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-prepay-sign",
+    "cardId": "prepay-sign",
+    "word": "선불",
+    "category": "shops",
+    "en": "Pay in advance",
+    "context": "주문하거나 이용하기 전에 먼저 결제한다는 뜻이에요.",
+    "scene": "A Korean casual eatery order counter. A small upright practical laminated card reading 선불 in bold dark lettering, beside an ordinary card payment terminal.",
+    "region": [
+      0.24,
+      0.373,
+      0.455,
+      0.179
+    ],
+    "hint": "사진 속 안내판의 선불",
+    "file": "generated/travel-prepay-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: A Korean casual eatery order counter. A small upright practical laminated card reading 선불 in bold dark lettering, beside an ordinary card payment terminal. Exact main text, verbatim: \"선불\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-postpay-sign",
+    "cardId": "postpay-sign",
+    "word": "후불",
+    "category": "shops",
+    "en": "Pay afterward",
+    "context": "식사나 이용을 마친 뒤 결제한다는 뜻이에요.",
+    "scene": "A Korean neighborhood restaurant checkout counter. A simple off-white notice board reading 후불 in bold dark Korean lettering near the cash register and card reader.",
+    "region": [
+      0.256,
+      0.435,
+      0.443,
+      0.159
+    ],
+    "hint": "사진 속 안내판의 후불",
+    "file": "generated/travel-postpay-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: A Korean neighborhood restaurant checkout counter. A simple off-white notice board reading 후불 in bold dark Korean lettering near the cash register and card reader. Exact main text, verbatim: \"후불\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-self-service-sign",
+    "cardId": "self-service-sign",
+    "word": "셀프바",
+    "category": "food",
+    "en": "Self-service counter",
+    "context": "물이나 반찬 등을 직접 가져가는 곳이에요.",
+    "scene": "An ordinary Korean restaurant side-dish station, steel trays with a few Korean side dishes and stacked bowls. Simple wall sign above it reading 셀프바 in clear dark Korean lettering.",
+    "region": [
+      0.252,
+      0.158,
+      0.556,
+      0.138
+    ],
+    "hint": "사진 속 안내판의 셀프바",
+    "file": "generated/travel-self-service-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: An ordinary Korean restaurant side-dish station, steel trays with a few Korean side dishes and stacked bowls. Simple wall sign above it reading 셀프바 in clear dark Korean lettering. Exact main text, verbatim: \"셀프바\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-unmanned-sign",
+    "cardId": "unmanned-sign",
+    "word": "무인",
+    "category": "shops",
+    "en": "Unstaffed / self-service",
+    "context": "직원 없이 기계나 안내에 따라 이용하는 곳을 뜻해요.",
+    "scene": "A small unstaffed Korean shop entrance. A modest practical blue sign on glass reading 무인, with a self-checkout kiosk visible behind the glass. No brand names or extra slogans.",
+    "region": [
+      0.292,
+      0.379,
+      0.444,
+      0.211
+    ],
+    "hint": "사진 속 안내판의 무인",
+    "file": "generated/travel-unmanned-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: A small unstaffed Korean shop entrance. A modest practical blue sign on glass reading 무인, with a self-checkout kiosk visible behind the glass. No brand names or extra slogans. Exact main text, verbatim: \"무인\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-no-entry-sign",
+    "cardId": "no-entry-sign",
+    "word": "출입금지",
+    "category": "notices",
+    "en": "No entry",
+    "context": "들어가면 안 되는 곳을 안내해요.",
+    "scene": "An ordinary Korean building service corridor with a closed gray metal door. A slightly worn white sign mounted on the door reading 출입금지 in large red Korean letters.",
+    "region": [
+      0.3,
+      0.415,
+      0.446,
+      0.106
+    ],
+    "hint": "사진 속 안내판의 출입금지",
+    "file": "generated/travel-no-entry-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: An ordinary Korean building service corridor with a closed gray metal door. A slightly worn white sign mounted on the door reading 출입금지 in large red Korean letters. Exact main text, verbatim: \"출입금지\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-staff-only-sign",
+    "cardId": "staff-only-sign",
+    "word": "관계자 외 출입금지",
+    "category": "notices",
+    "en": "Authorized personnel only",
+    "context": "허가받은 관계자만 들어갈 수 있다는 뜻이에요.",
+    "scene": "A Korean shop backroom door near a mundane service corridor. White rectangular sign with a narrow red border reading exactly 관계자 외 출입금지, preferably on one horizontal line, clear dark Korean sans-serif.",
+    "region": [
+      0.27,
+      0.34,
+      0.532,
+      0.065
+    ],
+    "hint": "사진 속 안내판의 관계자 외 출입금지",
+    "file": "generated/travel-staff-only-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: A Korean shop backroom door near a mundane service corridor. White rectangular sign with a narrow red border reading exactly 관계자 외 출입금지, preferably on one horizontal line, clear dark Korean sans-serif. Exact main text, verbatim: \"관계자 외 출입금지\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-no-outside-food-sign",
+    "cardId": "no-outside-food-sign",
+    "word": "외부 음식 반입금지",
+    "category": "notices",
+    "en": "No outside food",
+    "context": "밖에서 가져온 음식을 안으로 가지고 들어갈 수 없다는 안내예요.",
+    "scene": "The entrance of an ordinary Korean cafe, with a practical white laminated notice mounted to the glass reading exactly 외부 음식 반입금지 in large dark Korean lettering. Prefer one horizontal line, no extra rules.",
+    "region": [
+      0.2,
+      0.45,
+      0.646,
+      0.081
+    ],
+    "hint": "사진 속 안내판의 외부 음식 반입금지",
+    "file": "generated/travel-no-outside-food-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: The entrance of an ordinary Korean cafe, with a practical white laminated notice mounted to the glass reading exactly 외부 음식 반입금지 in large dark Korean lettering. Prefer one horizontal line, no extra rules. Exact main text, verbatim: \"외부 음식 반입금지\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "travel-remove-shoes-sign",
+    "cardId": "remove-shoes-sign",
+    "word": "신발을 벗고 들어오세요",
+    "category": "notices",
+    "en": "Please take off your shoes before entering",
+    "context": "신발을 벗은 뒤 들어가 달라는 정중한 안내예요.",
+    "scene": "Entrance of a modest Korean traditional floor-seating restaurant. A genuine-looking simple paper notice reads exactly 신발을 벗고 들어오세요, two natural lines allowed, attached beside a raised wooden threshold and an ordinary shoe rack.",
+    "region": [
+      0.476,
+      0.276,
+      0.278,
+      0.137
+    ],
+    "hint": "사진 속 안내판의 신발을 벗고 들어오세요",
+    "file": "generated/travel-remove-shoes-sign.jpg",
+    "newCard": true,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Make ONE separate portrait 3:4 realistic ordinary smartphone photograph of a Korean sign in its everyday setting for a travel language learning app. Scene: Entrance of a modest Korean traditional floor-seating restaurant. A genuine-looking simple paper notice reads exactly 신발을 벗고 들어오세요, two natural lines allowed, attached beside a raised wooden threshold and an ordinary shoe rack. Exact main text, verbatim: \"신발을 벗고 들어오세요\". Correctly spelled Hangul, preserve word spaces. Use a simple authentic physical printed sign, not text overlaid on the photo. Main target sign fully visible and front-facing, main Korean lettering around the middle of the photo, occupying 45–70% of frame width; sufficient surrounding context to understand use. Natural mundane lighting, slight everyday wear, believable reflections, ordinary material texture, uneven imperfections. No cinematic stylization, pristine CGI architecture, illustration, fake depth-of-field, glamour, branding, watermark, collage, frame or UI. Avoid any additional readable text or fabricated schedules. One scene only. Photorealistic educational example, not a claim to document an actual business."
+  },
+  {
+    "id": "natural-closed",
+    "cardId": "closed",
+    "word": "오늘 휴무",
+    "scene": "A small Korean neighborhood shop closed for the day. A plain paper note taped to a slightly dusty aluminum-framed glass entrance reads 오늘 휴무 in bold black Hangul. Closed blinds behind it, modest threshold, subtle street reflections. Note is centered and fills about half the image width. Ordinary daylight.",
+    "file": "generated/natural-closed.jpg",
+    "region": [
+      0.361,
+      0.38,
+      0.286,
+      0.079
+    ],
+    "hint": "사진 속 오늘 휴무 안내 글자",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Asset: one standalone portrait 3:4 smartphone photograph for a Korean sign reading learning app. A small Korean neighborhood shop closed for the day. A plain paper note taped to a slightly dusty aluminum-framed glass entrance reads 오늘 휴무 in bold black Hangul. Closed blinds behind it, modest threshold, subtle street reflections. Note is centered and fills about half the image width. Ordinary daylight. Main Korean text verbatim: \"오늘 휴무\". Correctly formed Korean syllables and spaces, front-facing physical sign, no graphic text overlay. Keep the main sign legible in the central half of the photo, show surrounding context naturally. Genuine mundane textures, normal imperfect surfaces, subtle signs of use rather than exaggerated dirt. Ordinary phone camera optics, realistic perspective, natural shadows and reflections. Avoid stylized cinematic photography, artificial bokeh, CGI, glossy advertising, pristine symmetric render, illustration, collage, UI, watermark, gibberish or additional readable signs. One image only. Synthetic educational example, not documentation of an actual named establishment."
+  },
+  {
+    "id": "natural-repairs",
+    "cardId": "repairs",
+    "word": "수선",
+    "scene": "An ordinary independent Korean clothing alterations shop on a residential street, a modest weathered green-white sign physically mounted above its doorway reads 수선 in big dark green Korean letters. Sewing machine and a few hanging trousers glimpsed through a window. Show the entire small facade and entrance, natural overcast daylight, no extra lettering.",
+    "file": "generated/natural-repairs.jpg",
+    "region": [
+      0.287,
+      0.165,
+      0.418,
+      0.126
+    ],
+    "hint": "사진 속 수선 안내 글자",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Asset: one standalone portrait 3:4 smartphone photograph for a Korean sign reading learning app. An ordinary independent Korean clothing alterations shop on a residential street, a modest weathered green-white sign physically mounted above its doorway reads 수선 in big dark green Korean letters. Sewing machine and a few hanging trousers glimpsed through a window. Show the entire small facade and entrance, natural overcast daylight, no extra lettering. Main Korean text verbatim: \"수선\". Correctly formed Korean syllables and spaces, front-facing physical sign, no graphic text overlay. Keep the main sign legible in the central half of the photo, show surrounding context naturally. Genuine mundane textures, normal imperfect surfaces, subtle signs of use rather than exaggerated dirt. Ordinary phone camera optics, realistic perspective, natural shadows and reflections. Avoid stylized cinematic photography, artificial bokeh, CGI, glossy advertising, pristine symmetric render, illustration, collage, UI, watermark, gibberish or additional readable signs. One image only. Synthetic educational example, not documentation of an actual named establishment."
+  },
+  {
+    "id": "natural-cash",
+    "cardId": "cash",
+    "word": "현금 결제",
+    "scene": "A very ordinary Korean traditional market stall counter. A laminated white notice physically taped to the counter reads 현금 결제 in clear dark black Korean letters, one horizontal line. A small practical cash tray and portions of everyday produce crates around it. Eye level close view with enough surrounding stall context. Uneven natural market daylight.",
+    "file": "generated/natural-cash.jpg",
+    "region": [
+      0.276,
+      0.484,
+      0.48,
+      0.095
+    ],
+    "hint": "사진 속 현금 결제 안내 글자",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Asset: one standalone portrait 3:4 smartphone photograph for a Korean sign reading learning app. A very ordinary Korean traditional market stall counter. A laminated white notice physically taped to the counter reads 현금 결제 in clear dark black Korean letters, one horizontal line. A small practical cash tray and portions of everyday produce crates around it. Eye level close view with enough surrounding stall context. Uneven natural market daylight. Main Korean text verbatim: \"현금 결제\". Correctly formed Korean syllables and spaces, front-facing physical sign, no graphic text overlay. Keep the main sign legible in the central half of the photo, show surrounding context naturally. Genuine mundane textures, normal imperfect surfaces, subtle signs of use rather than exaggerated dirt. Ordinary phone camera optics, realistic perspective, natural shadows and reflections. Avoid stylized cinematic photography, artificial bokeh, CGI, glossy advertising, pristine symmetric render, illustration, collage, UI, watermark, gibberish or additional readable signs. One image only. Synthetic educational example, not documentation of an actual named establishment."
+  },
+  {
+    "id": "natural-rest-area-v2",
+    "cardId": "rest-area",
+    "word": "휴게소",
+    "scene": "A modest believable Korean highway rest stop building, low broad facade with a blue fascia sign reading 휴게소 in three large white Hangul syllables, centered and prominent. Ordinary parking forecourt, a couple of parked cars at the edge, glass entrances, low roof, distant wooded slope. Bright overcast daylight. Everyday roadside snapshot, not luxurious futuristic architecture. Do not name a specific real rest area or invent any business name. Main sign fully visible and large, enough of whole building to understand the rest stop.",
+    "file": "generated/natural-rest-area-v2.jpg",
+    "region": [
+      0.351,
+      0.354,
+      0.34,
+      0.066
+    ],
+    "hint": "사진 속 휴게소 안내 글자",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Asset: one standalone portrait 3:4 smartphone photograph for a Korean sign reading learning app. A modest believable Korean highway rest stop building, low broad facade with a blue fascia sign reading 휴게소 in three large white Hangul syllables, centered and prominent. Ordinary parking forecourt, a couple of parked cars at the edge, glass entrances, low roof, distant wooded slope. Bright overcast daylight. Everyday roadside snapshot, not luxurious futuristic architecture. Do not name a specific real rest area or invent any business name. Main sign fully visible and large, enough of whole building to understand the rest stop. Main Korean text verbatim: \"휴게소\". Correctly formed Korean syllables and spaces, front-facing physical sign, no graphic text overlay. Keep the main sign legible in the central half of the photo, show surrounding context naturally. Genuine mundane textures, normal imperfect surfaces, subtle signs of use rather than exaggerated dirt. Ordinary phone camera optics, realistic perspective, natural shadows and reflections. Avoid stylized cinematic photography, artificial bokeh, CGI, glossy advertising, pristine symmetric render, illustration, collage, UI, watermark, gibberish or additional readable signs. One image only. Synthetic educational example, not documentation of an actual named establishment."
+  },
+  {
+    "id": "brand-starbucks",
+    "cardId": "brand-starbucks-word",
+    "word": "스타벅스",
+    "en": "Starbucks · coffee shop",
+    "context": "STARBUCKS COFFEE는 스타벅스 커피라고 읽어요. 커피와 음료 등을 주문할 수 있는 카페예요.",
+    "newCard": true,
+    "category": "food",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/brand-starbucks-front.jpg",
+    "region": [
+      0.091,
+      0.263,
+      0.824,
+      0.05
+    ],
+    "hint": "정면 간판의 STARBUCKS COFFEE 표시",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 everyday smartphone photograph of a Korean Starbucks cafe, muted dark green fascia and glass doors, warm wood tables visible inside. Strict camera position: directly opposite the storefront, level and straight-on front elevation, zero sideways oblique angle, horizontal fascia edges parallel to image top. Show the main storefront entrance, main sign in its entirety, and small amount of pavement. Target brand text exactly \"STARBUCKS COFFEE\", authentic readable letter forms, physically mounted on the fascia near upper-middle around 30 percent image height, occupying 45–70 percent of photo width. Preserve brand spelling and word spacing exactly. Plausible ordinary South Korean street architecture, natural cloudy daylight, ordinary glass reflections, small realistic signs of everyday use, no exaggerated dirt, no cinematic processing, no CGI sheen, no mockup, no text overlays, no UI, no collage or watermark. Avoid other readable text, prices and fabricated branch names. Brand-identification educational scene; invented storefront example, not documentation of an actual branch, no claim of sponsorship. One storefront only."
+  },
+  {
+    "id": "brand-ediya",
+    "cardId": "brand-ediya-word",
+    "word": "이디야커피",
+    "en": "Ediya Coffee · coffee shop",
+    "context": "EDIYA COFFEE는 이디야커피라고 읽어요. 커피와 음료 등을 주문할 수 있는 카페예요.",
+    "newCard": true,
+    "category": "food",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/brand-ediya-front.jpg",
+    "region": [
+      0.127,
+      0.238,
+      0.76,
+      0.06
+    ],
+    "hint": "정면 간판의 EDIYA COFFEE 표시",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 everyday smartphone photograph of a modest Korean Ediya Coffee cafe, navy blue fascia with clean white block letters and glass entrance. Strict camera position: directly opposite the storefront, level and straight-on front elevation, zero sideways oblique angle, horizontal fascia edges parallel to image top. Show the main storefront entrance, main sign in its entirety, and small amount of pavement. Target brand text exactly \"EDIYA COFFEE\", authentic readable letter forms, physically mounted on the fascia near upper-middle around 30 percent image height, occupying 45–70 percent of photo width. Preserve brand spelling and word spacing exactly. Plausible ordinary South Korean street architecture, natural cloudy daylight, ordinary glass reflections, small realistic signs of everyday use, no exaggerated dirt, no cinematic processing, no CGI sheen, no mockup, no text overlays, no UI, no collage or watermark. Avoid other readable text, prices and fabricated branch names. Brand-identification educational scene; invented storefront example, not documentation of an actual branch, no claim of sponsorship. One storefront only."
+  },
+  {
+    "id": "brand-compose",
+    "cardId": "brand-compose-word",
+    "word": "컴포즈커피",
+    "en": "Compose Coffee · coffee shop",
+    "context": "COMPOSE COFFEE는 컴포즈커피라고 읽어요. 커피와 음료 등을 주문할 수 있는 카페예요.",
+    "newCard": true,
+    "category": "food",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/brand-compose-front.jpg",
+    "region": [
+      0.098,
+      0.219,
+      0.831,
+      0.067
+    ],
+    "hint": "정면 간판의 COMPOSE COFFEE 표시",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 everyday smartphone photograph of a small Korean Compose Coffee cafe, bright yellow and black fascia and takeout window. Strict camera position: directly opposite the storefront, level and straight-on front elevation, zero sideways oblique angle, horizontal fascia edges parallel to image top. Show the main storefront entrance, main sign in its entirety, and small amount of pavement. Target brand text exactly \"COMPOSE COFFEE\", authentic readable letter forms, physically mounted on the fascia near upper-middle around 30 percent image height, occupying 45–70 percent of photo width. Preserve brand spelling and word spacing exactly. Plausible ordinary South Korean street architecture, natural cloudy daylight, ordinary glass reflections, small realistic signs of everyday use, no exaggerated dirt, no cinematic processing, no CGI sheen, no mockup, no text overlays, no UI, no collage or watermark. Avoid other readable text, prices and fabricated branch names. Brand-identification educational scene; invented storefront example, not documentation of an actual branch, no claim of sponsorship. One storefront only."
+  },
+  {
+    "id": "brand-paik",
+    "cardId": "brand-paik-word",
+    "word": "빽다방",
+    "en": "Paik's Coffee · coffee shop",
+    "context": "빽다방이라고 읽어요. 커피와 음료 등을 주문할 수 있는 카페예요.",
+    "newCard": true,
+    "category": "food",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/brand-paik-front.jpg",
+    "region": [
+      0.406,
+      0.201,
+      0.438,
+      0.106
+    ],
+    "hint": "정면 간판의 빽다방 표시",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 everyday smartphone photograph of a small Korean Paik’s Coffee shop, yellow fascia, bold navy Hangul brand lettering and blue trim, plain glass entrance. Strict camera position: directly opposite the storefront, level and straight-on front elevation, zero sideways oblique angle, horizontal fascia edges parallel to image top. Show the main storefront entrance, main sign in its entirety, and small amount of pavement. Target brand text exactly \"빽다방\", authentic readable letter forms, physically mounted on the fascia near upper-middle around 30 percent image height, occupying 45–70 percent of photo width. Preserve brand spelling and word spacing exactly. Plausible ordinary South Korean street architecture, natural cloudy daylight, ordinary glass reflections, small realistic signs of everyday use, no exaggerated dirt, no cinematic processing, no CGI sheen, no mockup, no text overlays, no UI, no collage or watermark. Avoid other readable text, prices and fabricated branch names. Brand-identification educational scene; invented storefront example, not documentation of an actual branch, no claim of sponsorship. One storefront only."
+  },
+  {
+    "id": "brand-touslesjours",
+    "cardId": "brand-touslesjours-word",
+    "word": "뚜레쥬르",
+    "en": "Tous les Jours · bakery",
+    "context": "TOUS les JOURS는 뚜레쥬르라고 읽어요. 빵과 케이크 등을 살 수 있는 베이커리예요.",
+    "newCard": true,
+    "category": "food",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/brand-touslesjours-front.jpg",
+    "region": [
+      0.134,
+      0.231,
+      0.755,
+      0.076
+    ],
+    "hint": "정면 간판의 TOUS les JOURS 표시",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 everyday smartphone photograph of a Korean Tous les Jours bakery, dark green fascia with cream letters, bread trays glimpsed through entrance. Strict camera position: directly opposite the storefront, level and straight-on front elevation, zero sideways oblique angle, horizontal fascia edges parallel to image top. Show the main storefront entrance, main sign in its entirety, and small amount of pavement. Target brand text exactly \"TOUS les JOURS\", authentic readable letter forms, physically mounted on the fascia near upper-middle around 30 percent image height, occupying 45–70 percent of photo width. Preserve brand spelling and word spacing exactly. Plausible ordinary South Korean street architecture, natural cloudy daylight, ordinary glass reflections, small realistic signs of everyday use, no exaggerated dirt, no cinematic processing, no CGI sheen, no mockup, no text overlays, no UI, no collage or watermark. Avoid other readable text, prices and fabricated branch names. Brand-identification educational scene; invented storefront example, not documentation of an actual branch, no claim of sponsorship. One storefront only."
+  },
+  {
+    "id": "brand-subway",
+    "cardId": "brand-subway-word",
+    "word": "써브웨이",
+    "en": "Subway · sandwich shop",
+    "context": "SUBWAY는 써브웨이라고 읽어요. 샌드위치 등을 주문할 수 있는 매장이에요.",
+    "newCard": true,
+    "category": "food",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/brand-subway-front.jpg",
+    "region": [
+      0.159,
+      0.185,
+      0.735,
+      0.116
+    ],
+    "hint": "정면 간판의 SUBWAY 표시",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 everyday smartphone photograph of a Korean Subway sandwich restaurant, well-known green and yellow lettering above a glass door, sandwich counter visible. Strict camera position: directly opposite the storefront, level and straight-on front elevation, zero sideways oblique angle, horizontal fascia edges parallel to image top. Show the main storefront entrance, main sign in its entirety, and small amount of pavement. Target brand text exactly \"SUBWAY\", authentic readable letter forms, physically mounted on the fascia near upper-middle around 30 percent image height, occupying 45–70 percent of photo width. Preserve brand spelling and word spacing exactly. Plausible ordinary South Korean street architecture, natural cloudy daylight, ordinary glass reflections, small realistic signs of everyday use, no exaggerated dirt, no cinematic processing, no CGI sheen, no mockup, no text overlays, no UI, no collage or watermark. Avoid other readable text, prices and fabricated branch names. Brand-identification educational scene; invented storefront example, not documentation of an actual branch, no claim of sponsorship. One storefront only."
+  },
+  {
+    "id": "brand-mcdonalds",
+    "cardId": "brand-mcdonalds-word",
+    "word": "맥도날드",
+    "en": "McDonald's · burger restaurant",
+    "context": "McDonald's는 맥도날드라고 읽어요. 햄버거와 간단한 식사를 주문할 수 있는 매장이에요.",
+    "newCard": true,
+    "category": "food",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/brand-mcdonalds-front.jpg",
+    "region": [
+      0.33,
+      0.264,
+      0.61,
+      0.07
+    ],
+    "hint": "정면 간판의 McDonald's 표시",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 everyday smartphone photograph of a Korean McDonald’s restaurant, simple dark charcoal fascia, yellow M emblem alongside white McDonald’s lettering, glass entrance. Strict camera position: directly opposite the storefront, level and straight-on front elevation, zero sideways oblique angle, horizontal fascia edges parallel to image top. Show the main storefront entrance, main sign in its entirety, and small amount of pavement. Target brand text exactly \"McDonald's\", authentic readable letter forms, physically mounted on the fascia near upper-middle around 30 percent image height, occupying 45–70 percent of photo width. Preserve brand spelling and word spacing exactly. Plausible ordinary South Korean street architecture, natural cloudy daylight, ordinary glass reflections, small realistic signs of everyday use, no exaggerated dirt, no cinematic processing, no CGI sheen, no mockup, no text overlays, no UI, no collage or watermark. Avoid other readable text, prices and fabricated branch names. Brand-identification educational scene; invented storefront example, not documentation of an actual branch, no claim of sponsorship. One storefront only."
+  },
+  {
+    "id": "brand-lotteria",
+    "cardId": "brand-lotteria-word",
+    "word": "롯데리아",
+    "en": "Lotteria · burger restaurant",
+    "context": "LOTTERIA는 롯데리아라고 읽어요. 햄버거와 간단한 식사를 주문할 수 있는 매장이에요.",
+    "newCard": true,
+    "category": "food",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/brand-lotteria-front.jpg",
+    "region": [
+      0.165,
+      0.253,
+      0.708,
+      0.078
+    ],
+    "hint": "정면 간판의 LOTTERIA 표시",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 everyday smartphone photograph of a Korean Lotteria burger restaurant, understated white and red fascia, clear red lettering and glazed storefront. Strict camera position: directly opposite the storefront, level and straight-on front elevation, zero sideways oblique angle, horizontal fascia edges parallel to image top. Show the main storefront entrance, main sign in its entirety, and small amount of pavement. Target brand text exactly \"LOTTERIA\", authentic readable letter forms, physically mounted on the fascia near upper-middle around 30 percent image height, occupying 45–70 percent of photo width. Preserve brand spelling and word spacing exactly. Plausible ordinary South Korean street architecture, natural cloudy daylight, ordinary glass reflections, small realistic signs of everyday use, no exaggerated dirt, no cinematic processing, no CGI sheen, no mockup, no text overlays, no UI, no collage or watermark. Avoid other readable text, prices and fabricated branch names. Brand-identification educational scene; invented storefront example, not documentation of an actual branch, no claim of sponsorship. One storefront only."
+  },
+  {
+    "id": "brand-seveneleven",
+    "cardId": "brand-seveneleven-word",
+    "word": "세븐일레븐",
+    "en": "7-Eleven · convenience store",
+    "context": "7-ELEVEN은 세븐일레븐이라고 읽어요. 음료·간식·간단한 식사를 찾을 때 들를 수 있는 편의점이에요.",
+    "newCard": true,
+    "category": "shops",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/brand-seveneleven-front.jpg",
+    "region": [
+      0.266,
+      0.266,
+      0.48,
+      0.074
+    ],
+    "hint": "정면 간판의 7-ELEVEN 표시",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 everyday smartphone photograph of a Korean 7-Eleven convenience store, recognizable orange green red stripe fascia and 7-ELEVEN sign, glass doors and shelves visible. Strict camera position: directly opposite the storefront, level and straight-on front elevation, zero sideways oblique angle, horizontal fascia edges parallel to image top. Show the main storefront entrance, main sign in its entirety, and small amount of pavement. Target brand text exactly \"7-ELEVEN\", authentic readable letter forms, physically mounted on the fascia near upper-middle around 30 percent image height, occupying 45–70 percent of photo width. Preserve brand spelling and word spacing exactly. Plausible ordinary South Korean street architecture, natural cloudy daylight, ordinary glass reflections, small realistic signs of everyday use, no exaggerated dirt, no cinematic processing, no CGI sheen, no mockup, no text overlays, no UI, no collage or watermark. Avoid other readable text, prices and fabricated branch names. Brand-identification educational scene; invented storefront example, not documentation of an actual branch, no claim of sponsorship. One storefront only."
+  },
+  {
+    "id": "travel-platform-front",
+    "cardId": "platform-sign",
+    "word": "승강장",
+    "en": "Platform",
+    "context": "열차를 타고 내리는 공간을 가리켜요. 노선과 행선지를 함께 확인하세요.",
+    "newCard": true,
+    "category": "transport",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-platform-front.jpg",
+    "region": [
+      0.374,
+      0.341,
+      0.437,
+      0.102
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 승강장",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: an overhead rectangular blue-and-white direction sign above a real Korean subway concourse stairway. Exact target text: \"승강장\". No unrelated slogans or decorative illustration."
+  },
+  {
+    "id": "travel-express-front",
+    "cardId": "express-sign",
+    "word": "급행",
+    "en": "Express train",
+    "context": "일부 역에만 정차하는 열차예요. 목적지에 정차하는지 확인하세요.",
+    "newCard": true,
+    "category": "transport",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-express-front.jpg",
+    "region": [
+      0.338,
+      0.335,
+      0.31,
+      0.095
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 급행",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a red express-service label mounted on a subway platform wall beside realistic platform screen doors. Exact target text: \"급행\". No unrelated slogans or decorative illustration."
+  },
+  {
+    "id": "travel-card-recharge-front",
+    "cardId": "card-recharge-sign",
+    "word": "교통카드 충전",
+    "en": "Transit card top-up",
+    "context": "교통카드에 사용할 금액을 추가하는 곳이에요.",
+    "newCard": true,
+    "category": "transport",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-card-recharge-front.jpg",
+    "region": [
+      0.233,
+      0.326,
+      0.546,
+      0.076
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 교통카드 충전",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a fare-card recharge machine in a Korean subway ticket hall with a large header panel. Exact target text: \"교통카드 충전\". No unrelated slogans or decorative illustration."
+  },
+  {
+    "id": "travel-taxi-stand-front",
+    "cardId": "taxi-stand-sign",
+    "word": "택시 승강장",
+    "en": "Taxi stand",
+    "context": "택시를 기다리고 타는 지정된 장소예요.",
+    "newCard": true,
+    "category": "transport",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-taxi-stand-front.jpg",
+    "region": [
+      0.213,
+      0.335,
+      0.614,
+      0.113
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 택시 승강장",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a roadside taxi-stand sign on a pole beside an ordinary Korean station plaza. Exact target text: \"택시 승강장\". No unrelated slogans or decorative illustration."
+  },
+  {
+    "id": "travel-ingredients-sold-out-front",
+    "cardId": "ingredients-sold-out-sign",
+    "word": "재료 소진",
+    "en": "Ingredients sold out",
+    "context": "준비한 재료가 다 떨어져 해당 메뉴를 주문할 수 없다는 뜻이에요.",
+    "newCard": true,
+    "category": "food",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-ingredients-sold-out-front.jpg",
+    "region": [
+      0.31,
+      0.426,
+      0.394,
+      0.068
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 재료 소진",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a small printed white paper notice taped to the glass entrance of an everyday Korean restaurant. Exact target text: \"재료 소진\". The full scene must feel candid and mundane, not a product advertisement."
+  },
+  {
+    "id": "travel-waitlist-front",
+    "cardId": "waitlist-sign",
+    "word": "대기 등록",
+    "en": "Join the waitlist",
+    "context": "자리가 날 때까지 기다릴 순서를 등록하는 안내예요.",
+    "newCard": true,
+    "category": "food",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-waitlist-front.jpg",
+    "region": [
+      0.243,
+      0.426,
+      0.496,
+      0.09
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 대기 등록",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a practical white printed sign on a small stand beside a restaurant waiting-list tablet. Exact target text: \"대기 등록\". The full scene must feel candid and mundane, not a product advertisement."
+  },
+  {
+    "id": "travel-one-menu-front",
+    "cardId": "one-menu-sign",
+    "word": "1인 1메뉴",
+    "en": "One menu item per person",
+    "context": "한 사람마다 메뉴를 하나씩 주문해 달라는 안내예요. 매장의 세부 규정을 확인하세요.",
+    "newCard": true,
+    "category": "food",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-one-menu-front.jpg",
+    "region": [
+      0.266,
+      0.449,
+      0.465,
+      0.085
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 1인 1메뉴",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a small laminated notice standing on a wooden table inside an ordinary Korean cafe. Exact target text: \"1인 1메뉴\". The full scene must feel candid and mundane, not a product advertisement."
+  },
+  {
+    "id": "travel-self-water-front",
+    "cardId": "self-water-sign",
+    "word": "물은 셀프",
+    "en": "Help yourself to water",
+    "context": "직접 물을 가져다 마시면 된다는 뜻이에요.",
+    "newCard": true,
+    "category": "food",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-self-water-front.jpg",
+    "region": [
+      0.3,
+      0.31,
+      0.44,
+      0.084
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 물은 셀프",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a printed label on the wall above a restaurant water dispenser with stacked stainless steel cups. Exact target text: \"물은 셀프\". The full scene must feel candid and mundane, not a product advertisement."
+  },
+  {
+    "id": "travel-checkout-front",
+    "cardId": "checkout-sign",
+    "word": "계산대",
+    "en": "Checkout counter",
+    "context": "물건값이나 음식값을 결제하는 곳이에요.",
+    "newCard": true,
+    "category": "shops",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-checkout-front.jpg",
+    "region": [
+      0.216,
+      0.406,
+      0.574,
+      0.129
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 계산대",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a modest hanging sign above a Korean neighborhood shop cashier counter. Exact target text: \"계산대\". Photograph of the practical physical sign in its environment, restrained and natural."
+  },
+  {
+    "id": "travel-tax-free-front",
+    "cardId": "tax-free-sign",
+    "word": "면세",
+    "en": "Tax-free",
+    "context": "세금 면제 관련 안내예요. 적용 대상과 조건은 매장에서 확인하세요.",
+    "newCard": true,
+    "category": "shops",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-tax-free-front.jpg",
+    "region": [
+      0.297,
+      0.373,
+      0.417,
+      0.175
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 면세",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a simple tax-free sign on a Korean cosmetics shop window. Exact target text: \"면세\". Photograph of the practical physical sign in its environment, restrained and natural."
+  },
+  {
+    "id": "travel-atm-front",
+    "cardId": "atm-sign",
+    "word": "현금인출기",
+    "en": "ATM / cash machine",
+    "context": "카드로 현금을 찾는 기기예요. 수수료와 해외 카드 지원 여부를 확인하세요.",
+    "newCard": true,
+    "category": "places",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-atm-front.jpg",
+    "region": [
+      0.229,
+      0.257,
+      0.557,
+      0.091
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 현금인출기",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a plain header sign above a Korean bank ATM booth without bank branding. Exact target text: \"현금인출기\". Photograph of the practical physical sign in its environment, restrained and natural."
+  },
+  {
+    "id": "travel-emergency-exit-front",
+    "cardId": "emergency-exit-sign",
+    "word": "비상구",
+    "en": "Emergency exit",
+    "context": "비상 상황에서 대피하는 출구예요. 평소에도 위치를 알아두세요.",
+    "newCard": true,
+    "category": "notices",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-emergency-exit-front.jpg",
+    "region": [
+      0.445,
+      0.159,
+      0.261,
+      0.058
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 비상구",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a green emergency exit sign on a wall above a closed fire door in an ordinary Korean building corridor. Exact target text: \"비상구\". Photograph of the practical physical sign in its environment, restrained and natural."
+  },
+  {
+    "id": "travel-slippery-front",
+    "cardId": "slippery-sign",
+    "word": "미끄럼 주의",
+    "en": "Caution: slippery floor",
+    "context": "바닥이 미끄러울 수 있으니 조심해서 걸으라는 안내예요.",
+    "newCard": true,
+    "category": "notices",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-slippery-front.jpg",
+    "region": [
+      0.327,
+      0.39,
+      0.349,
+      0.086
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 미끄럼 주의",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a yellow folding wet-floor warning board on a recently cleaned tiled Korean shopping corridor floor. Exact target text: \"미끄럼 주의\". No unrelated slogans or decorative illustration."
+  },
+  {
+    "id": "travel-temporarily-closed-front",
+    "cardId": "temporarily-closed-sign",
+    "word": "임시휴무",
+    "en": "Temporarily closed",
+    "context": "정기 휴무와 별도로 잠시 문을 닫는다는 안내예요. 다시 여는 날짜는 현장 공지를 확인하세요.",
+    "newCard": true,
+    "category": "notices",
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "file": "generated/travel-temporarily-closed-front.jpg",
+    "region": [
+      0.284,
+      0.41,
+      0.48,
+      0.096
+    ],
+    "photoZoom": 1,
+    "hint": "정면 안내판의 임시휴무",
+    "prompt": "Use case: photorealistic-natural. Create ONE portrait 3:4 ordinary unedited smartphone photograph, authentic South Korea, natural everyday lighting, restrained color, real textures, subtle wear and plausible reflections. Camera directly facing the main sign, level straight-on FRONT VIEW, no sideways oblique angle. The entire target Korean text must be sharp and correctly spelled, on ONE horizontal line centered around 40 percent image height, large enough to read and spanning 45-80 percent of width. Keep enough real surrounding environment to explain the use. No illustration, CGI, 3D render, mockup, excessive bokeh, cinematic grading, artificial perfection, watermark, collage, UI, subtitles or overlay. No identifiable faces, private information, invented brands or extra readable Korean writing. Main target text MUST be physically printed or mounted on the sign, not a digital overlay. Scene: a white paper notice taped to the glass door of a small Korean shop with a metal shutter visible behind. Exact target text: \"임시휴무\". The full scene must feel candid and mundane, not a product advertisement."
+  },
+  {
+    "id": "expansion-last-order",
+    "file": "generated/expansion-last-order.jpg",
+    "newCard": true,
+    "cardId": "last-order-sign",
+    "word": "라스트 오더",
+    "en": "Last order",
+    "category": "food",
+    "context": "영업이 끝나기 전에 마지막으로 주문을 받는 시각을 뜻해요.",
+    "region": [
+      0.19,
+      0.39,
+      0.62,
+      0.21
+    ],
+    "hint": "정면 간판의 라스트 오더",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary realistic smartphone photograph of a Korean sign, for a reading app. A modest Korean restaurant entrance window, slightly faded cream paper notice in dark black Hangul, warm interior glimpsed beyond glass. Exact sign text verbatim: \"라스트 오더\". Correct large legible Hangul, ONLY this readable text, no English. Strict straight-on frontal eye-level view, no tilted perspective. Entire sign visible near center, text occupies about 60% of image width within x=.18..82 y=.32..58. Landscape 4:3 composition. Real paper/acrylic material texture, natural everyday ambient lighting, small scratches and authentic wear, believable shop surroundings. No people, logos, watermark, collage, overlay caption, illustration, CGI, artificial glossy perfection, fake bokeh or cinematic grade. A fictional learning example, not an existing business."
+  },
+  {
+    "id": "expansion-order-here",
+    "file": "generated/expansion-order-here.jpg",
+    "newCard": true,
+    "cardId": "order-here-sign",
+    "word": "주문하는 곳",
+    "en": "Order here",
+    "category": "food",
+    "context": "원하는 음식이나 음료를 직원에게 말하거나 주문 기기를 이용하는 곳이에요.",
+    "region": [
+      0.2,
+      0.4,
+      0.62,
+      0.18
+    ],
+    "hint": "정면 간판의 주문하는 곳",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary realistic smartphone photograph of a Korean sign, for a reading app. A small Korean cafe ordering counter, a navy acrylic sign fixed to worn wood, espresso equipment subtly in background. Exact sign text verbatim: \"주문하는 곳\". Correct large legible Hangul, ONLY this readable text, no English. Strict straight-on frontal eye-level view, no tilted perspective. Entire sign visible near center, text occupies about 60% of image width within x=.18..82 y=.32..58. Landscape 4:3 composition. Real paper/acrylic material texture, natural everyday ambient lighting, small scratches and authentic wear, believable shop surroundings. No people, logos, watermark, collage, overlay caption, illustration, CGI, artificial glossy perfection, fake bokeh or cinematic grade. A fictional learning example, not an existing business."
+  },
+  {
+    "id": "expansion-food-pickup",
+    "file": "generated/expansion-food-pickup.jpg",
+    "newCard": true,
+    "cardId": "food-pickup-sign",
+    "word": "음식 받는 곳",
+    "en": "Food pickup",
+    "category": "food",
+    "context": "주문한 음식이 준비되면 찾아가는 곳이에요. 주문하거나 반납하는 곳과 구분해요.",
+    "region": [
+      0.25,
+      0.4,
+      0.52,
+      0.16
+    ],
+    "hint": "정면 간판의 음식 받는 곳",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary realistic smartphone photograph of a Korean sign, for a reading app. A casual Korean food-court pickup counter, a green rectangular overhead sign, stainless steel pass and trays below. Exact sign text verbatim: \"음식 받는 곳\". Correct large legible Hangul, ONLY this readable text, no English. Strict straight-on frontal eye-level view, no tilted perspective. Entire sign visible near center, text occupies about 60% of image width within x=.18..82 y=.32..58. Landscape 4:3 composition. Real paper/acrylic material texture, natural everyday ambient lighting, small scratches and authentic wear, believable shop surroundings. No people, logos, watermark, collage, overlay caption, illustration, CGI, artificial glossy perfection, fake bokeh or cinematic grade. A fictional learning example, not an existing business."
+  },
+  {
+    "id": "expansion-tray-return",
+    "file": "generated/expansion-tray-return.jpg",
+    "newCard": true,
+    "cardId": "tray-return-sign",
+    "word": "반납하는 곳",
+    "en": "Tray return",
+    "category": "food",
+    "context": "사용한 식기나 쟁반을 돌려놓는 곳이에요.",
+    "region": [
+      0.25,
+      0.31,
+      0.49,
+      0.14
+    ],
+    "hint": "정면 간판의 반납하는 곳",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary realistic smartphone photograph of a Korean sign, for a reading app. A Korean casual restaurant tray-return shelf, a dark brown rectangular sign above a practical metal shelf. Exact sign text verbatim: \"반납하는 곳\". Correct large legible Hangul, ONLY this readable text, no English. Strict straight-on frontal eye-level view, no tilted perspective. Entire sign visible near center, text occupies about 60% of image width within x=.18..82 y=.32..58. Landscape 4:3 composition. Real paper/acrylic material texture, natural everyday ambient lighting, small scratches and authentic wear, believable shop surroundings. No people, logos, watermark, collage, overlay caption, illustration, CGI, artificial glossy perfection, fake bokeh or cinematic grade. A fictional learning example, not an existing business."
+  },
+  {
+    "id": "expansion-additional-order",
+    "file": "generated/expansion-additional-order.jpg",
+    "newCard": true,
+    "cardId": "additional-order-sign",
+    "word": "추가 주문",
+    "en": "Additional orders",
+    "category": "food",
+    "context": "처음 주문한 것 외에 음식이나 음료를 더 주문하는 일이에요.",
+    "region": [
+      0.2,
+      0.39,
+      0.6,
+      0.21
+    ],
+    "hint": "정면 간판의 추가 주문",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A small Korean restaurant table-order counter. A slightly worn white upright menu notice with bold dark Korean letters. Exact target text verbatim: \"추가 주문\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-reserved-seat",
+    "file": "generated/expansion-reserved-seat.jpg",
+    "newCard": true,
+    "cardId": "reserved-seat-sign",
+    "word": "예약석",
+    "en": "Reserved seat",
+    "category": "food",
+    "context": "다른 손님이 미리 예약해 둔 자리예요. 비어 있어도 바로 앉으면 안 될 수 있어요.",
+    "region": [
+      0.28,
+      0.43,
+      0.39,
+      0.19
+    ],
+    "hint": "정면 간판의 예약석",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A real-looking Korean restaurant wooden table with a small burgundy tent-card reserved sign, modest dining room behind. Exact target text verbatim: \"예약석\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-card-payment",
+    "file": "generated/expansion-card-payment.jpg",
+    "newCard": true,
+    "cardId": "card-payment-sign",
+    "word": "카드 결제 가능",
+    "en": "Card payments accepted",
+    "category": "shops",
+    "context": "현금 대신 카드로 값을 낼 수 있다는 안내예요.",
+    "region": [
+      0.19,
+      0.4,
+      0.59,
+      0.14
+    ],
+    "hint": "정면 간판의 카드 결제 가능",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean shop glass entrance, rectangular white vinyl payment notice near the handle, normal soft daylight reflections. Exact target text verbatim: \"카드 결제 가능\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-exchange-refund",
+    "file": "generated/expansion-exchange-refund.jpg",
+    "newCard": true,
+    "cardId": "exchange-refund-sign",
+    "word": "교환·환불",
+    "en": "Exchanges and refunds",
+    "category": "shops",
+    "context": "산 물건을 다른 것으로 바꾸거나 낸 돈을 돌려받는 일이에요.",
+    "region": [
+      0.2,
+      0.37,
+      0.63,
+      0.21
+    ],
+    "hint": "정면 간판의 교환·환불",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A small clothing shop customer counter, plain cream paper notice with bold dark Hangul, clothing shelves softly visible. Exact target text verbatim: \"교환·환불\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-discount",
+    "file": "generated/expansion-discount.jpg",
+    "newCard": true,
+    "cardId": "discount-sign",
+    "word": "할인",
+    "en": "Discount",
+    "category": "shops",
+    "context": "정해진 가격에서 금액을 낮춰 판매한다는 뜻이에요.",
+    "region": [
+      0.24,
+      0.35,
+      0.53,
+      0.3
+    ],
+    "hint": "정면 간판의 할인",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A modest Korean household-goods shop window, a real red paper sale placard with white block Hangul, practical display in background. Exact target text verbatim: \"할인\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-bag-fee",
+    "file": "generated/expansion-bag-fee.jpg",
+    "newCard": true,
+    "cardId": "bag-fee-sign",
+    "word": "봉투 유료",
+    "en": "Bags cost extra",
+    "category": "shops",
+    "context": "물건을 담는 봉투를 받으면 별도 비용이 든다는 안내예요.",
+    "region": [
+      0.25,
+      0.38,
+      0.52,
+      0.19
+    ],
+    "hint": "정면 간판의 봉투 유료",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Photorealistic frontal shop counter notice. Exact Korean text: 봉투 유료. Natural smartphone photograph, real paper texture and everyday wear, no other readable text."
+  },
+  {
+    "id": "expansion-bus-stop",
+    "file": "generated/expansion-bus-stop.jpg",
+    "newCard": true,
+    "cardId": "bus-stop-sign",
+    "word": "버스 정류장",
+    "en": "Bus stop",
+    "category": "transport",
+    "context": "버스가 서고 승객이 타거나 내리는 장소예요.",
+    "region": [
+      0.33,
+      0.4,
+      0.48,
+      0.14
+    ],
+    "hint": "정면 간판의 버스 정류장",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean city bus shelter, a rectangular blue-and-white bus stop nameplate seen perfectly straight-on, street behind it. Exact target text verbatim: \"버스 정류장\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-airport-railroad",
+    "file": "generated/expansion-airport-railroad.jpg",
+    "newCard": true,
+    "cardId": "airport-railroad-sign",
+    "word": "공항철도",
+    "en": "Airport Railroad",
+    "category": "transport",
+    "context": "공항과 도시를 연결하는 철도 노선이에요.",
+    "region": [
+      0.35,
+      0.36,
+      0.47,
+      0.19
+    ],
+    "hint": "정면 간판의 공항철도",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: An indoor Korean railway station corridor with a navy blue overhead wayfinding sign with white Hangul and a simple train pictogram. Exact target text verbatim: \"공항철도\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-first-train",
+    "file": "generated/expansion-first-train.jpg",
+    "newCard": true,
+    "cardId": "first-train-sign",
+    "word": "첫차",
+    "en": "First service",
+    "category": "transport",
+    "context": "그날 해당 노선이나 방향에서 처음 운행하는 차예요. 막차와 반대예요.",
+    "region": [
+      0.29,
+      0.37,
+      0.43,
+      0.29
+    ],
+    "hint": "정면 간판의 첫차",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean subway station timetable notice frame, one large simple dark blue heading on off-white paper. Avoid timetable numbers and all other readable text. Exact target text verbatim: \"첫차\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-local-train",
+    "file": "generated/expansion-local-train.jpg",
+    "newCard": true,
+    "cardId": "local-train-sign",
+    "word": "일반열차",
+    "en": "Regular train",
+    "category": "transport",
+    "context": "특별한 급행이나 직통 운행과 구분하는 보통 열차라는 표시예요. 정확한 정차 방식은 노선마다 달라요.",
+    "region": [
+      0.24,
+      0.33,
+      0.51,
+      0.16
+    ],
+    "hint": "정면 간판의 일반열차",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean railway station boarding corridor, an overhead deep-blue rectangular sign with crisp white Hangul, regular rail services context. Exact target text verbatim: \"일반열차\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-customer-service",
+    "file": "generated/expansion-customer-service.jpg",
+    "newCard": true,
+    "cardId": "customer-service-sign",
+    "word": "고객센터",
+    "en": "Customer service center",
+    "category": "places",
+    "context": "시설이나 매장 이용 중 궁금한 점과 불편한 점을 문의하는 곳이에요.",
+    "region": [
+      0.23,
+      0.32,
+      0.54,
+      0.16
+    ],
+    "hint": "정면 간판의 고객센터",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean department store service counter, a brushed metal wall sign with raised dark Hangul behind a modest counter. Exact target text verbatim: \"고객센터\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-hospital",
+    "file": "generated/expansion-hospital.jpg",
+    "newCard": true,
+    "cardId": "hospital-sign",
+    "word": "병원",
+    "en": "Hospital",
+    "category": "places",
+    "context": "의료진에게 진료를 받는 의료기관이에요. 약을 구입하는 약국과 구분해요.",
+    "region": [
+      0.25,
+      0.3,
+      0.48,
+      0.26
+    ],
+    "hint": "정면 간판의 병원",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A modest Korean neighborhood medical building, a large white rectangular facade sign with deep blue Hangul, real aluminum window frames below. No official logo. Exact target text verbatim: \"병원\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-emergency-room",
+    "file": "generated/expansion-emergency-room.jpg",
+    "newCard": true,
+    "cardId": "emergency-room-sign",
+    "word": "응급실",
+    "en": "Emergency department",
+    "category": "places",
+    "context": "긴급한 상태의 환자를 진료하는 의료 공간이에요.",
+    "region": [
+      0.26,
+      0.13,
+      0.5,
+      0.18
+    ],
+    "hint": "정면 간판의 응급실",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A fictional Korean hospital emergency entrance, large red rectangular illuminated fascia sign with white Hangul, automatic glass doors below, no ambulances or people. Exact target text verbatim: \"응급실\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-police-station",
+    "file": "generated/expansion-police-station.jpg",
+    "newCard": true,
+    "cardId": "police-station-sign",
+    "word": "경찰서",
+    "en": "Police station",
+    "category": "places",
+    "context": "사건 신고나 경찰 업무와 관련된 도움을 요청하는 곳이에요.",
+    "region": [
+      0.29,
+      0.26,
+      0.44,
+      0.15
+    ],
+    "hint": "정면 간판의 경찰서",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A modest fictional Korean police station building entrance, a navy blue horizontal sign with large white Hangul. No official emblem, crest, real department name, people or vehicles. Exact target text verbatim: \"경찰서\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-lost-property",
+    "file": "generated/expansion-lost-property.jpg",
+    "newCard": true,
+    "cardId": "lost-property-sign",
+    "word": "분실물센터",
+    "en": "Lost property office",
+    "category": "places",
+    "context": "잃어버린 물건이나 습득한 물건에 대해 문의하는 곳이에요.",
+    "region": [
+      0.26,
+      0.19,
+      0.51,
+      0.14
+    ],
+    "hint": "정면 간판의 분실물센터",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean railway station lost property service window, an off-white rectangular wall sign with dark Hangul above a closed counter. Exact target text verbatim: \"분실물센터\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-information-desk",
+    "file": "generated/expansion-information-desk.jpg",
+    "newCard": true,
+    "cardId": "information-desk-sign",
+    "word": "안내데스크",
+    "en": "Information desk",
+    "category": "places",
+    "context": "시설 안에서 위치나 이용 방법을 물어보는 안내 창구예요.",
+    "region": [
+      0.31,
+      0.36,
+      0.53,
+      0.14
+    ],
+    "hint": "정면 간판의 안내데스크",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean public building information counter, a horizontal dark-gray wall sign with white Hangul and a small simple information symbol. Exact target text verbatim: \"안내데스크\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-coin-laundry",
+    "file": "generated/expansion-coin-laundry.jpg",
+    "newCard": true,
+    "cardId": "coin-laundry-sign",
+    "word": "코인세탁소",
+    "en": "Self-service laundromat",
+    "category": "places",
+    "context": "손님이 세탁기와 건조기를 직접 이용하는 가게예요. 세탁을 맡기는 일반 세탁소와 달라요.",
+    "region": [
+      0.22,
+      0.21,
+      0.57,
+      0.14
+    ],
+    "hint": "정면 간판의 코인세탁소",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A modest Korean self-service laundromat storefront, simple blue fascia with white Hangul, real washing-machine doors visible through storefront glass. Exact target text verbatim: \"코인세탁소\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-push-door",
+    "file": "generated/expansion-push-door.jpg",
+    "newCard": true,
+    "cardId": "push-door-sign",
+    "word": "미세요",
+    "en": "Push to open",
+    "category": "notices",
+    "context": "문을 내 몸에서 멀어지는 쪽으로 밀어 열라는 안내예요. 당기세요와 반대예요.",
+    "region": [
+      0.31,
+      0.41,
+      0.32,
+      0.16
+    ],
+    "hint": "정면 간판의 미세요",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean cafe glass door viewed straight-on, small rectangular cream printed push sticker with clear dark Hangul, realistic metal handle, subtle glass reflections. Exact target text verbatim: \"미세요\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-construction",
+    "file": "generated/expansion-construction.jpg",
+    "newCard": true,
+    "cardId": "construction-sign",
+    "word": "공사 중",
+    "en": "Construction in progress",
+    "category": "notices",
+    "context": "시설을 만들거나 고치는 작업이 진행 중이라는 안내예요.",
+    "region": [
+      0.17,
+      0.35,
+      0.67,
+      0.28
+    ],
+    "hint": "정면 간판의 공사 중",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean pedestrian walkway construction barrier, a scuffed yellow notice panel with large dark black Hangul and narrow diagonal caution edges. No worker or danger scene. Exact target text verbatim: \"공사 중\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-no-photography",
+    "file": "generated/expansion-no-photography.jpg",
+    "newCard": true,
+    "cardId": "no-photography-sign",
+    "word": "촬영 금지",
+    "en": "No photography",
+    "category": "notices",
+    "context": "사진이나 영상을 찍으면 안 된다는 안내예요.",
+    "region": [
+      0.4,
+      0.4,
+      0.49,
+      0.19
+    ],
+    "hint": "정면 간판의 촬영 금지",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: An indoor Korean exhibition entrance, matte white wall-mounted sign with black Hangul and a small crossed-camera pictogram. Exact target text verbatim: \"촬영 금지\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-regular-closing",
+    "file": "generated/expansion-regular-closing.jpg",
+    "newCard": true,
+    "cardId": "regular-closing-sign",
+    "word": "정기휴무",
+    "en": "Regular closing day",
+    "category": "notices",
+    "context": "매주 또는 정해진 주기에 반복해서 쉬는 날을 뜻해요. 갑작스러운 임시휴무와 구분해요.",
+    "region": [
+      0.19,
+      0.39,
+      0.59,
+      0.19
+    ],
+    "hint": "정면 간판의 정기휴무",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A neighborhood Korean shop glass door, a slightly creased white paper regular-closing notice with dark blue Hangul. Do not include a weekday or hours. Exact target text verbatim: \"정기휴무\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-opening-hours",
+    "file": "generated/expansion-opening-hours.jpg",
+    "newCard": true,
+    "cardId": "opening-hours-sign",
+    "word": "이용 시간",
+    "en": "Hours of use",
+    "category": "notices",
+    "context": "시설이나 서비스를 사용할 수 있는 시간 범위예요.",
+    "region": [
+      0.25,
+      0.4,
+      0.51,
+      0.17
+    ],
+    "hint": "정면 간판의 이용 시간",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A Korean public facility entrance wall, brushed metal framed white notice with large navy Hangul heading. No extra numbers or opening hours. Exact target text verbatim: \"이용 시간\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "expansion-reservation-required",
+    "file": "generated/expansion-reservation-required.jpg",
+    "newCard": true,
+    "cardId": "reservation-required-sign",
+    "word": "예약 필수",
+    "en": "Reservation required",
+    "category": "notices",
+    "context": "방문하거나 이용하기 전에 미리 예약해야 한다는 안내예요.",
+    "region": [
+      0.22,
+      0.36,
+      0.59,
+      0.19
+    ],
+    "hint": "정면 간판의 예약 필수",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. ONE ordinary unedited-looking smartphone photograph of a Korean sign for a sign-reading learning app. Scene: A small Korean restaurant entrance, a tasteful dark wood framed cream notice with large dark Hangul, normal daylight. Exact target text verbatim: \"예약 필수\". The complete Korean phrase must be physically printed on the sign, accurate Hangul and exact spacing, large and legible. Only this readable text; no English or gibberish. Strict front-facing straight-on eye-level camera, entire sign rectangular and visible, no perspective tilt or angled side view. Center target text around x=.20..80 y=.32..58, about 60 percent image width. Landscape 4:3. Authentic material grain, slight everyday wear, believable surrounding building surfaces, natural overcast daylight or normal indoor lighting, realistic reflections. Do not make a sterile studio mockup, ad, illustration, CGI, digital overlay, collage, watermark, cinematic photo or fake bokeh. One image only. Fictional learning example, no real business identity."
+  },
+  {
+    "id": "replacement-receipt",
+    "file": "generated/replacement-receipt.jpg",
+    "newCard": true,
+    "cardId": "receipt-sign",
+    "word": "영수증",
+    "en": "Receipt",
+    "category": "shops",
+    "context": "물건이나 서비스의 값을 냈다는 내역을 보여 주는 증빙이에요. 상품 이름과 금액 등이 적혀 있어요.",
+    "region": [
+      0.22,
+      0.36,
+      0.46,
+      0.23
+    ],
+    "hint": "정면 간판의 영수증",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Use case: photorealistic-natural. Create ONE documentary smartphone photograph of a physical Korean sign for a reading learning app. An everyday Korean neighborhood shop checkout counter, a small slightly worn off-white printed sign in a clear acrylic holder next to an ordinary receipt printer. The paper receipt emerging from the printer has no readable letters or numbers. The sign is the clear focal point, real scratches on acrylic and natural matte paper texture. Exact Korean sign text, verbatim: \"영수증\". Only this word is readable anywhere. Large correct Hangul, physically printed in bold dark navy ink, no digital text overlay. STRICTLY front-facing straight-on eye-level view, no tilted or side angle. Entire rectangular sign visible around the image center; target text approximately x=.24..76 and y=.36..57. Landscape 4:3. Ordinary store lighting, believable grain, subtle wear and imperfect reflections. Natural photography, not illustration, CGI, glossy stock advertising, fake bokeh, cinema grading, collage or watermark. A fictional learning example, no brand names."
+  },
+  {
+    "id": "replacement-one-way",
+    "file": "generated/replacement-one-way.jpg",
+    "newCard": true,
+    "cardId": "one-way-sign",
+    "word": "일방통행",
+    "en": "One-way traffic",
+    "category": "transport",
+    "context": "차량이 표시된 화살표 방향으로만 통행할 수 있는 도로라는 뜻이에요.",
+    "region": [
+      0.18,
+      0.55,
+      0.64,
+      0.15
+    ],
+    "hint": "파란 표지판 아래의 흰 글자",
+    "photoZoom": 1,
+    "kind": "generated",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Photorealistic natural documentary photograph for a Korean sign learning app. Straight-on eye-level close photograph of a real Korean blue rectangular one-way traffic sign mounted on a galvanized street pole in an ordinary quiet Korean neighborhood. Sign centered, entire rectangle visible, occupies 70 percent of width, between 25 and 70 percent of image height. Blue reflective metal with subtle weathering, bolt heads, white right-pointing arrow on upper half and exact bold white Hangul \"일방통행\" on lower half, correctly spelled 일 방 통 행. Soft overcast daylight, everyday muted buildings softly blurred behind, authentic smartphone photograph, no illustration, no CGI, no extra text, no watermark. Square composition."
+  }
+]

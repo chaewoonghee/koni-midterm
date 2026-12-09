@@ -1,0 +1,21 @@
+{
+ "web_shared_reviews":["공개 후기","Public reviews","公開レビュー","公开评价","公開評論","Đánh giá công khai"],
+ "web_review_write":["공개 후기 작성","Write a public review","公開レビューを書く","撰写公开评价","撰寫公開評論","Viết đánh giá công khai"],
+ "web_review_edit":["공개 후기 수정","Edit public review","公開レビューを編集","修改公开评价","編輯公開評論","Sửa đánh giá công khai"],
+ "web_review_empty":["아직 공개 후기가 없어요.","No public reviews yet.","公開レビューはまだありません。","暂无公开评价。","尚無公開評論。","Chưa có đánh giá công khai."],
+ "web_publish":["공개하기","Publish","公開する","发布","發布","Đăng công khai"],
+ "web_public_text":["공개할 내용","Review text","公開する内容","评价内容","評論內容","Nội dung đánh giá"],
+ "web_delete_review":["내 공개 후기 삭제","Delete my public review","自分の公開レビューを削除","删除我的公开评价","刪除我的公開評論","Xóa đánh giá công khai của tôi"],
+ "web_rating":["평점","Rating","評価","评分","評分","Xếp hạng"],
+ "web_report":["신고","Report","報告","举报","檢舉","Báo cáo"],
+ "web_more":["더 보기","Load more","もっと見る","加载更多","載入更多","Xem thêm"],
+ "web_loading":["불러오는 중…","Loading…","読み込み中…","加载中…","載入中…","Đang tải…"],
+ "web_private_note":["나의 메모","My notes","自分用メモ","我的备忘","我的備忘","Ghi chú của tôi"],
+ "web_more_title":["학습과 설정","Learning & settings","学習と設定","学习与设置","學習與設定","Học tập và cài đặt"],
+ "web_library":["사진 보관함","Photo library","写真ライブラリ","照片库","照片庫","Thư viện ảnh"],
+ "web_visited":["다녀온 곳으로 이동","Move to visited","訪問済みに移動","移至已去过","移至已去過","Chuyển sang đã đến"],
+ "web_planned":["가볼 곳으로 이동","Move to saved places","行きたい場所に移動","移至想去的地方","移至想去的地方","Chuyển sang muốn đến"],
+ "web_review_intro":["장소 경험과 표현 활용 팁을 다른 사용자와 나눠 보세요.","Share place experiences and tips for using Korean expressions.","場所での体験や韓国語表現の使い方を共有しましょう。","分享地点体验和韩语表达的使用心得。","分享地點體驗和韓語表達的使用心得。","Chia sẻ trải nghiệm và mẹo sử dụng các câu tiếng Hàn."],
+ "web_review_privacy":["공개 후기는 인터넷에 저장되며 다른 사용자에게 표시됩니다. 개인 메모는 공개되지 않아요. 브라우저 데이터를 삭제하면 후기 수정·삭제 권한을 복구할 수 없어요.","Public reviews are shared online. Personal notes stay private. Clearing browser data permanently removes your ability to edit or delete your reviews.","公開レビューはオンラインで共有されます。個人メモは公開されません。ブラウザのデータを消去すると、レビューの編集・削除権限は復元できません。","公开评价会在线共享，个人备忘不会公开。清除浏览器数据后，无法恢复评价的修改或删除权限。","公開評論會在線上分享，個人備忘不會公開。清除瀏覽器資料後，無法恢復評論的編輯或刪除權限。","Đánh giá được chia sẻ trực tuyến. Ghi chú cá nhân không công khai. Xóa dữ liệu trình duyệt sẽ làm mất quyền sửa hoặc xóa đánh giá."],
+ "web_keep_notes":["목록에서 삭제해도 공개 후기와 나의 메모는 유지돼요.","Removing a saved place keeps its public reviews and your notes.","一覧から削除しても公開レビューと自分用メモは残ります。","从列表删除后，公开评价和个人备忘仍会保留。","從清單刪除後，公開評論和個人備忘仍會保留。","Xóa khỏi danh sách không xóa đánh giá và ghi chú của bạn."]
+}
